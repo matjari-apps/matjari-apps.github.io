@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>متجري — تطبيقات أندرويد بالعربية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0e14; --bg2:#10141f; --card:#151a28; --card2:#1a2033;
+  --line:#262e45; --gold:#d4af6a; --gold2:#f0d48a; --gold-dim:#8a744a;
+  --text:#f2efe8; --muted:#a8adbd; --muted2:#7d8499;
+  --green:#3ecf8e; --red:#ff5a5a; --amber:#ffb340;
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Tajawal",system-ui,sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Cairo",sans-serif;line-height:1.35;margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+button{font-family:inherit;cursor:pointer;min-height:44px}
+
+/* stars bg */
+.stars{position:fixed;inset:0;pointer-events:none;z-index:0;background:
+ radial-gradient(1.5px 1.5px at 12% 18%,#fff9 50%,transparent 51%),
+ radial-gradient(1px 1px at 82% 9%,#fff7 50%,transparent 51%),
+ radial-gradient(1.2px 1.2px at 64% 28%,#fff6 50%,transparent 51%),
+ radial-gradient(1px 1px at 33% 6%,#fff8 50%,transparent 51%),
+ radial-gradient(1.4px 1.4px at 91% 34%,#fff5 50%,transparent 51%),
+ radial-gradient(1px 1px at 47% 14%,#fff6 50%,transparent 51%),
+ radial-gradient(1px 1px at 22% 42%,#fff4 50%,transparent 51%),
+ radial-gradient(1.3px 1.3px at 73% 48%,#fff4 50%,transparent 51%);
+ opacity:.7}
+main,header,footer{position:relative;z-index:1}
+
+/* HEADER */
+header{padding:52px 0 10px;text-align:center}
+.logo-mark{width:72px;height:72px;margin:0 auto 16px;background:linear-gradient(145deg,#1e2638,#121826);border:1px solid var(--gold-dim);border-radius:20px;display:grid;place-items:center;font-size:34px;box-shadow:0 12px 32px #0008, inset 0 1px 0 #ffffff14}
+header h1{font-size:52px;font-weight:900;letter-spacing:-.5px}
+header h1 span{color:var(--gold)}
+.tagline{font-size:19px;color:var(--muted);margin:8px 0 6px;font-weight:500}
+.subline{font-size:15px;color:var(--muted2);max-width:560px;margin:0 auto}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:24px 0 8px}
+.chip{display:inline-flex;align-items:center;gap:7px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:13.5px;font-weight:700;color:#ddd6c2;min-height:38px}
+.chip i{font-style:normal;color:var(--gold)}
+.divider{height:1px;background:linear-gradient(90deg,transparent,var(--gold-dim),transparent);margin:34px auto 0;max-width:720px;opacity:.6}
+
+/* APP SECTION */
+.app{padding:44px 0 10px}
+.app-head{display:flex;gap:18px;align-items:flex-start}
+.app-icon{width:64px;height:64px;flex:0 0 64px;border-radius:16px;display:grid;place-items:center;font-size:30px;border:1px solid var(--line)}
+.icon-shield{background:linear-gradient(145deg,#232c1e,#151d12);border-color:#3a4a2e}
+.icon-star{background:linear-gradient(145deg,#2b2413,#1a160b);border-color:var(--gold-dim)}
+.app-head h2{font-size:30px;font-weight:800}
+.app-head p{margin:4px 0 0;color:var(--muted);font-size:16px}
+.badge{display:inline-block;font-size:12px;font-weight:800;background:#d4af6a1f;color:var(--gold2);border:1px solid #d4af6a44;padding:2px 10px;border-radius:999px;margin-inline-start:8px;vertical-align:middle}
+
+.features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.feat h3{font-size:16.5px;font-weight:800;display:flex;gap:9px;align-items:center}
+.feat h3 .fi{font-size:20px}
+.feat p{margin:5px 0 0;color:var(--muted);font-size:14.5px;line-height:1.7}
+
+/* PHONES */
+.phones{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin:28px 0 8px}
+.phone-wrap{text-align:center}
+.phone{width:196px;height:398px;background:#05070c;border:2px solid #2e364d;border-radius:30px;padding:9px;box-shadow:0 20px 40px #0009, inset 0 0 0 1px #000;margin:0 auto}
+.screen{height:100%;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;font-size:12px;position:relative}
+.phone-cap{margin-top:10px;font-size:13px;color:var(--muted);font-weight:700}
+.notch{width:64px;height:14px;background:#05070c;border-radius:0 0 10px 10px;margin:0 auto;flex:0 0 auto;position:relative;z-index:2}
+.scr-head{padding:10px 12px 6px;text-align:center}
+.scr-head b{font-family:"Cairo";font-size:13px;display:block}
+.scr-head small{color:#ffffff88;font-size:10.5px}
+
+/* shield screens */
+.scr-green{background:linear-gradient(180deg,#12251a,#0a1710)}
+.scr-red{background:linear-gradient(180deg,#3a1212,#1c0808)}
+.scr-dark{background:linear-gradient(180deg,#171c2a,#0e121d)}
+.big-shield{font-size:52px;margin:16px 0 4px}
+.status-pill{display:inline-block;background:#3ecf8e22;color:var(--green);border:1px solid #3ecf8e55;padding:3px 12px;border-radius:999px;font-weight:800;font-size:11px}
+.toggle-row{display:flex;justify-content:space-between;align-items:center;background:#ffffff0d;border-radius:10px;padding:8px 10px;margin:7px 10px;text-align:right;font-size:11px}
+.tog{width:30px;height:17px;border-radius:999px;background:var(--green);position:relative;flex:0 0 30px}
+.tog::after{content:"";position:absolute;width:13px;height:13px;background:#fff;border-radius:50%;top:2px;inset-inline-start:2px}
+.tog.off{background:#555}
+.scr-foot{margin-top:auto;padding:10px;font-size:10px;color:#ffffff66;text-align:center}
+.alarm-icon{font-size:54px;margin:22px 0 2px;animation:pulse 1.1s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+@media (prefers-reduced-motion: reduce){.alarm-icon{animation:none}}
+.alarm-title{font-family:"Cairo";font-weight:900;font-size:17px;color:#ff8080}
+.alarm-sub{color:#ffb3b3;font-size:11px;padding:0 16px}
+.alarm-btn{margin:14px 16px 0;background:#ff5a5a;color:#fff;border:none;border-radius:10px;padding:9px;font-weight:800;font-size:12px;width:calc(100% - 32px)}
+.face-box{margin:14px 18px 8px;background:#232a3d;border:1px solid #39415c;border-radius:14px;padding:16px 8px 10px}
+.face{font-size:46px}
+.face-box small{display:block;color:#aab;margin-top:4px;font-size:10.5px}
+.meta-list{text-align:right;margin:4px 14px;font-size:11px;color:#c6cad6}
+.meta-list div{display:flex;justify-content:space-between;border-bottom:1px dashed #ffffff14;padding:5px 0}
+.meta-list span{color:#7d8499}
+
+/* musaidi screens */
+.scr-gold{background:linear-gradient(180deg,#1d1a10,#100e07)}
+.tools-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;padding:10px}
+.tool{background:#ffffff0e;border:1px solid #ffffff14;border-radius:12px;padding:9px 2px 7px;text-align:center;font-size:9.5px;line-height:1.4}
+.tool .ti{font-size:19px;display:block;margin-bottom:2px}
+.ba{margin:12px 12px 0;border-radius:12px;overflow:hidden;border:1px solid #ffffff1f}
+.ba-row{display:flex}
+.ba-half{flex:1;padding:18px 4px 6px;text-align:center;font-size:22px}
+.ba-old{background:linear-gradient(180deg,#4a4033,#2c261c);filter:sepia(.5)}
+.ba-new{background:linear-gradient(180deg,#3d5a78,#22364c)}
+.ba-labels{display:flex}
+.ba-labels div{flex:1;text-align:center;font-size:10px;padding:4px;background:#00000055;font-weight:700}
+.ba-note{padding:10px 14px;font-size:11px;color:#d8d2bd;text-align:center}
+.chat{padding:10px;display:flex;flex-direction:column;gap:8px;text-align:right}
+.bubble{border-radius:13px;padding:8px 11px;font-size:11px;line-height:1.6;max-width:88%}
+.b-user{background:#2a3350;align-self:flex-start;border-start-start-radius:4px}
+.b-ai{background:#d4af6a1c;border:1px solid #d4af6a33;align-self:flex-end;border-start-end-radius:4px}
+.chat-input{margin-top:auto;margin: auto 10px 10px;background:#ffffff0d;border:1px solid #ffffff1a;border-radius:999px;padding:7px 12px;font-size:10.5px;color:#888;display:flex;justify-content:space-between}
+
+/* DOWNLOAD */
+.dl-box{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:linear-gradient(145deg,var(--card2),var(--card));border:1px solid var(--gold-dim);border-radius:var(--radius);padding:18px 20px;margin:22px 0 6px}
+.dl-info b{font-family:"Cairo";font-size:16px;display:block}
+.dl-info span{color:var(--muted);font-size:13.5px}
+.dl-btn{background:var(--gold);color:#191204;border:none;border-radius:12px;padding:12px 26px;font-size:16px;font-weight:800;font-family:"Cairo";box-shadow:0 8px 22px #d4af6a33;transition:transform .15s, background .15s;min-height:48px}
+.dl-btn:hover{background:var(--gold2);transform:translateY(-1px)}
+.dl-btn:active{transform:scale(.98)}
+.dl-actions{display:flex;flex-direction:column;gap:9px}
+.dl-btns{display:flex;gap:10px;flex-wrap:wrap}
+.dl-btn-alt{background:transparent;color:var(--gold2);border:1px solid var(--gold-dim);box-shadow:none}
+.dl-btn-alt:hover{background:#d4af6a1c;transform:translateY(-1px)}
+.dl-hint{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+
+/* STEPS + FAQ */
+.section{padding:46px 0 6px}
+.section h2{font-size:27px;font-weight:800;text-align:center}
+.section .lead{text-align:center;color:var(--muted);margin:6px auto 26px;max-width:520px;font-size:15.5px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px;text-align:center}
+.step-num{width:38px;height:38px;margin:0 auto 10px;border-radius:50%;background:#d4af6a1c;border:1px solid var(--gold-dim);color:var(--gold2);display:grid;place-items:center;font-family:"Cairo";font-weight:900;font-size:17px}
+.step h3{font-size:15.5px;margin-bottom:5px}
+.step p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.7}
+.step p b{color:#e8e2cf}
+.faq{display:grid;gap:10px;max-width:760px;margin:0 auto}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 18px}
+summary{cursor:pointer;font-weight:800;font-family:"Cairo";font-size:16px;padding:12px 0;min-height:44px;display:flex;align-items:center;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-inline-start:auto;color:var(--gold);font-size:22px;font-weight:400}
+details[open ] summary::after{content:"−"}
+details p{margin:0 0 14px;color:var(--muted);font-size:15px}
+
+footer{margin-top:56px;border-top:1px solid var(--line);padding:28px 0 40px;text-align:center;color:var(--muted2);font-size:14px}
+footer b{color:var(--gold);font-family:"Cairo"}
+
+/* TOAST */
+.toast{position:fixed;bottom:22px;inset-inline:0;margin:0 auto;width:fit-content;max-width:calc(100vw - 32px);background:#232a3d;border:1px solid var(--gold-dim);color:var(--text);padding:13px 20px;border-radius:12px;font-weight:700;font-size:14.5px;box-shadow:0 16px 40px #000a;opacity:0;transform:translateY(14px);pointer-events:none;transition:.3s;z-index:50;text-align:center}
+.toast.show{opacity:1;transform:none}
+
+@media(max-width:820px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){
+  header{padding-top:38px} header h1{font-size:42px} .tagline{font-size:17px}
+  .features{grid-template-columns:1fr}
+  .app-head h2{font-size:25px}
+  .phones{gap:22px}
+  .dl-box{justify-content:center;text-align:center}
+  .steps{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap">
+    <div class="logo-mark" aria-hidden="true">🛍️</div>
+    <h1>متجـ<span>ري</span></h1>
+    <p class="tagline">تطبيقات أندرويد عملية، بالعربية</p>
+    <p class="subline">تطبيقان صُنعا بعناية ليخدما هاتفك كل يوم: واحد يحرسه من السرقة، وآخر يساعدك بذكاء في دراستك وصورك وكتاباتك — تحميل مباشر وسريع، بلا حسابات ولا تعقيد.</p>
+    <div class="chips">
+      <span class="chip"><i>⬇</i> تحميل مباشر</span>
+      <span class="chip"><i>📱</i> أندرويد 7 فأحدث</span>
+      <span class="chip"><i>🔄</i> تحديثات مستمرة</span>
+      <span class="chip"><i>🌙</i> واجهة عربية كاملة</span>
+    </div>
+    <div class="divider"></div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- APP 1 -->
+  <section class="app" aria-labelledby="app1-title">
+    <div class="app-head">
+      <div class="app-icon icon-shield" aria-hidden="true">🛡️</div>
+      <div>
+        <h2 id="app1-title">حماية الهاتف من السرقة <span class="badge">حارس هاتفك</span></h2>
+        <p>حارس صامت يعمل وهو مقفل: إذا تحرّك هاتفك من مكانه، أو فُصل عنه الشاحن، أو أخطأ أحدهم في رمز فتحه — يصرخ وينبّهك فوراً.</p>
+      </div>
+    </div>
+
+    <div class="features">
+      <article class="feat"><h3><span class="fi">🚨</span> إنذار الحركة</h3><p>فعّل الحراسة وضع هاتفك؛ إن حرّكه أي شخص وهو مقفل انطلق صفير عالٍ لا يتوقف إلا برمزك.</p></article>
+      <article class="feat"><h3><span class="fi">🔌</span> إنذار الشاحن</h3><p>أثناء الشحن في مكان عام أو في العمل: إن فُصل الشاحن عن هاتفك المقفل، يصرخ في الحال.</p></article>
+      <article class="feat"><h3><span class="fi">📸</span> صورة المخطئ</h3><p>بعد 3 محاولات خاطئة لفتح الهاتف، تلتقط الكاميرا الأمامية صورة من حاول العبث بهاتفك.</p></article>
+      <article class="feat"><h3><span class="fi">📶</span> تنبيه تغيير الشريحة</h3><p>إذا بُدّلت شريحة الاتصال، يُقفل الهاتف وينطلق الإنذار — خطوة أولى تربك السارق وتكسبك الوقت.</p></article>
+      <article class="feat"><h3><span class="fi">📍</span> آخر موقع معروف</h3><p>يعرض آخر مكان سجّله هاتفك قبل أن يفرغ أو ينقطع، لتبدأ البحث من نقطة صحيحة.</p></article>
+      <article class="feat"><h3><span class="fi">🔋</span> خفيف على البطارية</h3><p>مصمم ليعمل في الخلفية باستهلاك قليل، فتبقى الحراسة مفعّلة طوال اليوم دون قلق.</p></article>
+    </div>
+
+    <div class="phones">
+      <div class="phone-wrap">
+        <div class="phone"><div class="screen scr-green">
+          <div class="notch"></div>
+          <div class="scr-head"><b>حماية الهاتف</b><small>حارسك الشخصي</small></div>
+          <div style="text-align:center"><div class="big-shield">🛡️</div><span class="status-pill">● الحراسة مفعّلة</span></div>
+          <div style="margin-top:10px">
+            <div class="toggle-row"><span>🚨 إنذار الحركة</span><span class="tog"></span></div>
+            <div class="toggle-row"><span>🔌 إنذار الشاحن</span><span class="tog"></span></div>
+            <div class="toggle-row"><span>📸 صورة المخطئ</span><span class="tog off"></span></div>
+          </div>
+          <div class="scr-foot">هاتفك تحت الحراسة الآن<br>أغلق الشاشة واطمئن</div>
+        </div></div>
+        <div class="phone-cap">شاشة الحالة — محمي</div>
+      </div>
+
+      <div class="phone-wrap">
+        <div class="phone"><div class="screen scr-red">
+          <div class="notch"></div>
+          <div class="scr-head"><b>تنبيه أمني</b><small>تم رصد حركة</small></div>
+          <div style="text-align:center"><div class="alarm-icon">🚨</div>
+            <div class="alarm-title">تحذير! الهاتف تحرّك</div>
+            <p class="alarm-sub">انطلق الإنذار لأن الهاتف تحرّك وهو مقفل. أدخل رمزك لإيقافه.</p>
+          </div>
+          <button class="alarm-btn" type="button">إيقاف الإنذار برمزي</button>
+          <div class="scr-foot">يستمر الصفير حتى إدخال الرمز الصحيح</div>
+        </div></div>
+        <div class="phone-cap">شاشة الإنذار</div>
+      </div>
+
+      <div class="phone-wrap">
+        <div class="phone"><div class="screen scr-dark">
+          <div class="notch"></div>
+          <div class="scr-head"><b>محاولة فتح فاشلة</b><small>سجلّ الحماية</small></div>
+          <div class="face-box"><div class="face">🧑</div><small>صورة التُقطت تلقائياً بالكاميرا الأمامية</small></div>
+          <div class="meta-list">
+            <div><span>المحاولات الخاطئة</span><b>3 مرات</b></div>
+            <div><span>الوقت</span><b>قبل 12 دقيقة</b></div>
+            <div><span>الإجراء</span><b>حُفظت الصورة في سجلّك</b></div>
+          </div>
+          <div class="scr-foot">لا يراها إلا أنت داخل التطبيق</div>
+        </div></div>
+        <div class="phone-cap">صورة المخطئ في الرمز</div>
+      </div>
+    </div>
+
+    <div class="dl-box">
+      <div class="dl-info"><b>جاهز لحماية هاتفك؟</b><span>الحجم التقريبي: 45 ميغابايت · أندرويد 7 فأحدث · تثبيت مباشر</span></div>
+      <div class="dl-actions">
+        <div class="dl-btns">
+          <a class="dl-btn" href="https://github.com/hychou2026-glitch/family-guard/releases/download/v1.0-20261201-2039/app-debug.apk">⬇ تحميل نسخة 64 بت</a>
+          <a class="dl-btn dl-btn-alt" href="https://github.com/hychou2026-glitch/family-guard/releases/download/v1.0-32bit-20261201-2034/app-debug.apk">⬇ تحميل نسخة 32 بت</a>
+        </div>
+        <p class="dl-hint">معظم الهواتف تأخذ نسخة 64 بت؛ إن رفض هاتفك التثبيت جرّب نسخة 32 بت.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- APP 2 -->
+  <section class="app" aria-labelledby="app2-title">
+    <div class="app-head">
+      <div class="app-icon icon-star" aria-hidden="true">✨</div>
+      <div>
+        <h2 id="app2-title">مساعدي <span class="badge">أدوات ذكية مجانية</span></h2>
+        <p>صندوق أدوات ذكاء اصطناعي في جيبك، بالعربية: يشرح ويلخّص ويترجم، يرمّم صورك القديمة، ويساعدك في التمارين والمراجعة — دون أن تكون خبيراً في التقنية.</p>
+      </div>
+    </div>
+
+    <div class="features">
+      <article class="feat"><h3><span class="fi">📷</span> حلّ التمارين بالتصوير</h3><p>صوّر التمرين واحصل على حلّ مشروح خطوة بخطوة، مع مراجعة مركّزة لشهادتي التعليم المتوسط والبكالوريا.</p></article>
+      <article class="feat"><h3><span class="fi">🖼️</span> ترميم الصور القديمة</h3><p>أعد الحياة لصور العائلة القديمة: توضيح الوجوه، إصلاح الخدوش، وتلوين الصور الأبيض والأسود.</p></article>
+      <article class="feat"><h3><span class="fi">✂️</span> إزالة الخلفية</h3><p>امسح خلفية أي صورة بلمسة واحدة — تعمل على هاتفك مباشرة، دون إنترنت ودون رفع صورك لأي مكان.</p></article>
+      <article class="feat"><h3><span class="fi">🎨</span> اصنع صورة</h3><p>اكتب وصفاً بالعربية واحصل على صورة مرسومة خصيصاً لك: للمناسبات، للمشاريع، أو لمجرد المتعة.</p></article>
+      <article class="feat"><h3><span class="fi">✍️</span> كتابة وتصحيح</h3><p>طلبات رسمية، تصحيح إملائي، وتلخيص الدروس الطويلة في نقاط واضحة تحفظها بسرعة.</p></article>
+      <article class="feat"><h3><span class="fi">🌐</span> ترجمة فورية</h3><p>ترجم النصوص بين العربية والفرنسية والإنجليزية وغيرها، مع شرح بسيط للكلمات الصعبة.</p></article>
+    </div>
+
+    <div class="phones">
+      <div class="phone-wrap">
+        <div class="phone"><div class="screen scr-gold">
+          <div class="notch"></div>
+          <div class="scr-head"><b>✨ مساعدي</b><small>ماذا تريد أن تنجز اليوم؟</small></div>
+          <div class="tools-grid">
+            <div class="tool"><span class="ti">📷</span>حلّ التمارين</div>
+            <div class="tool"><span class="ti">🖼️</span>رمّم صورة</div>
+            <div class="tool"><span class="ti">✂️</span>امسح الخلفية</div>
+            <div class="tool"><span class="ti">🎨</span>اصنع صورة</div>
+            <div class="tool"><span class="ti">✍️</span>اكتب لي</div>
+            <div class="tool"><span class="ti">🌐</span>ترجم لي</div>
+            <div class="tool"><span class="ti">📚</span>لخّص درسي</div>
+            <div class="tool"><span class="ti">🎓</span>راجع معي</div>
+            <div class="tool"><span class="ti">💬</span>اسألني</div>
+          </div>
+          <div class="scr-foot">أدوات جديدة تُضاف باستمرار</div>
+        </div></div>
+        <div class="phone-cap">شبكة الأدوات</div>
+      </div>
+
+      <div class="phone-wrap">
+        <div class="phone"><div class="screen scr-dark">
+          <div class="notch"></div>
+          <div class="scr-head"><b>ترميم الصور</b><small>قبل / بعد</small></div>
+          <div class="ba">
+            <div class="ba-row">
+              <div class="ba-half ba-old">👴🏽</div>
+              <div class="ba-half ba-new">👴🏽</div>
+            </div>
+            <div class="ba-labels"><div>قبل — قديمة باهتة</div><div>بعد — واضحة ملوّنة</div></div>
+          </div>
+          <p class="ba-note">وجه أوضح، ألوان طبيعية، وخدوش أقل — في ثوانٍ معدودة.</p>
+          <div class="scr-foot">جرّبها على أقدم صورة عندك</div>
+        </div></div>
+        <div class="phone-cap">ترميم صورة قديمة</div>
+      </div>
+
+      <div class="phone-wrap">
+        <div class="phone"><div class="screen scr-dark">
+          <div class="notch"></div>
+          <div class="scr-head"><b>اسأل مساعدي</b><small>يجيب بالعربية</small></div>
+          <div class="chat">
+            <div class="bubble b-user">لخّص لي درس الجغرافيا في خمس نقاط</div>
+            <div class="bubble b-ai">بكل سرور! إليك أهم خمس نقاط في الدرس، مرتّبة من الأهم إلى الأقل أهمية، مع مثال لكل نقطة…</div>
+            <div class="bubble b-user">والآن ترجمها إلى الفرنسية</div>
+            <div class="bubble b-ai">تم! هذه الترجمة كاملة، وحفظت لك الكلمات الصعبة في قائمة صغيرة أسفلها.</div>
+          </div>
+          <div class="chat-input"><span>اكتب سؤالك هنا…</span><span>➤</span></div>
+        </div></div>
+        <div class="phone-cap">المساعد الحواري</div>
+      </div>
+    </div>
+
+    <div class="dl-box">
+      <div class="dl-info"><b>جرّب مساعدي مجاناً</b><span>الحجم التقريبي: 50 ميغابايت · أندرويد 7 فأحدث · تثبيت مباشر</span></div>
+      <div class="dl-actions">
+        <div class="dl-btns">
+          <a class="dl-btn" href="https://github.com/hychou2026-glitch/family-guard/releases/download/v1.0-20261201-2039/app-debug.apk">⬇ تحميل نسخة 64 بت</a>
+          <a class="dl-btn dl-btn-alt" href="https://github.com/hychou2026-glitch/family-guard/releases/download/v1.0-32bit-20261201-2034/app-debug.apk">⬇ تحميل نسخة 32 بت</a>
+        </div>
+        <p class="dl-hint">معظم الهواتف تأخذ نسخة 64 بت؛ إن رفض هاتفك التثبيت جرّب نسخة 32 بت.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTALL -->
+  <section class="section" aria-labelledby="install-title">
+    <h2 id="install-title">طريقة التثبيت</h2>
+    <p class="lead">أربعة خطوات بسيطة، ولا تستغرق أكثر من دقيقة. التطبيقان يُحمّلان مباشرة من هنا، لا من متجر بلاي — لذلك قد ترى تنبيهاً معتاداً من أندرويد، وهذا طبيعي.</p>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><h3>حمّل الملف</h3><p>اضغط زر التحميل وانتظر اكتمال تنزيل ملف التطبيق (APK) على هاتفك.</p></div>
+      <div class="step"><div class="step-num">2</div><h3>افتح الملف</h3><p>من الإشعارات أو من مجلد «التنزيلات»، اضغط الملف لبدء التثبيت، واسمح بالتثبيت من هذا المصدر إن طُلب منك.</p></div>
+      <div class="step"><div class="step-num">3</div><h3>تنبيه Play Protect</h3><p>إن ظهر تحذير الحماية، اضغط <b>«المزيد من التفاصيل»</b> ثم <b>«التثبيت على أي حال»</b>. يظهر هذا التنبيه مع كل تطبيق جديد يُثبّت من خارج المتجر.</p></div>
+      <div class="step"><div class="step-num">4</div><h3>افتح واستمتع</h3><p>ستجد أيقونة التطبيق على شاشتك. عند صدور تحديث لاحقاً، ثبّته فوق النسخة الحالية مباشرة — بياناتك وإعداداتك تبقى كما هي.</p></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" aria-labelledby="faq-title">
+    <h2 id="faq-title">أسئلة شائعة</h2>
+    <p class="lead">كل ما قد يخطر ببالك قبل التحميل.</p>
+    <div class="faq">
+      <details>
+        <summary>هل التطبيقان مجانيان؟</summary>
+        <p>نعم. «حماية الهاتف من السرقة» مجاني بالكامل، وأدوات «مساعدي» الأساسية مجانية — وبعض أدوات الصور الذكية تعمل بعدد محدود يومياً بحسب الخدمة.</p>
+      </details>
+      <details>
+        <summary>هل يعملان دون إنترنت؟</summary>
+        <p>«حماية الهاتف» يعمل دون إنترنت تماماً، فالحراسة والإنذارات محلية على هاتفك. في «مساعدي»، أدوات مثل إزالة الخلفية وتحرير الصور تعمل على الجهاز دون اتصال، بينما تحتاج أدوات الذكاء الاصطناعي (الحلّ والترجمة والترميم) إلى إنترنت.</p>
+      </details>
+      <details>
+        <summary>كيف تصلني التحديثات؟</summary>
+        <p>عند صدور نسخة جديدة تُنشر هنا في «متجري». حمّلها وثبّتها فوق النسخة الموجودة على هاتفك مباشرة — لن تفقد شيئاً من بياناتك أو إعداداتك.</p>
+      </details>
+      <details>
+        <summary>لماذا يظهر تحذير Play Protect عند التثبيت؟</summary>
+        <p>لأن التطبيق جديد ويُثبّت من خارج متجر بلاي، وأندرويد يحذّر من كل تطبيق لا يعرفه بعد مهما كان مصدره. اضغط «المزيد من التفاصيل» ثم «التثبيت على أي حال» لإتمام التثبيت.</p>
+      </details>
+      <details>
+        <summary>أي نسخة أحمّل؟</summary>
+        <p>معظم الهواتف تأخذ نسخة 64 بت، وهي النسخة الأساسية. إن رفض هاتفك التثبيت أو أخبرك أن التطبيق غير متوافق، جرّب نسخة 32 بت — فهي مخصصة للهواتف القديمة أو ذات المعالجات 32 بت مثل Galaxy F13، وتعمل عليها بكل المميزات.</p>
+      </details>
+      <details>
+        <summary>ما الهواتف المدعومة؟</summary>
+        <p>أي هاتف أندرويد بإصدار 7.0 أو أحدث — أي الغالبية العظمى من الهواتف المستعملة اليوم، الحديثة والمتوسطة على حدّ سواء.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>متجري</b> · تطبيقات أندرويد عملية، بالعربية</p>
+    <p>حماية الهاتف من السرقة · مساعدي — صُنعا ليخدما هاتفك كل يوم.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">يبدأ التحميل الآن…</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),timer=null;
+  function show(){
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2600);
+  }
+  var btns=document.querySelectorAll('[data-dl]');
+  for(var i=0;i<btns.length;i++){ btns[i].addEventListener('click',show); }
+})();
+</script>
+</body>
+</html>
