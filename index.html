@@ -55,6 +55,7 @@ header h1 span{color:var(--gold)}
 .app-icon{width:64px;height:64px;flex:0 0 64px;border-radius:16px;display:grid;place-items:center;font-size:30px;border:1px solid var(--line)}
 .icon-shield{background:linear-gradient(145deg,#232c1e,#151d12);border-color:#3a4a2e}
 .icon-star{background:linear-gradient(145deg,#2b2413,#1a160b);border-color:var(--gold-dim)}
+.icon-pot{background:linear-gradient(145deg,#33200f,#1d1207);border-color:#6b4a26}
 .app-head h2{font-size:30px;font-weight:800}
 .app-head p{margin:4px 0 0;color:var(--muted);font-size:16px}
 .badge{display:inline-block;font-size:12px;font-weight:800;background:#d4af6a1f;color:var(--gold2);border:1px solid #d4af6a44;padding:2px 10px;border-radius:999px;margin-inline-start:8px;vertical-align:middle}
@@ -119,6 +120,31 @@ header h1 span{color:var(--gold)}
 .b-ai{background:#d4af6a1c;border:1px solid #d4af6a33;align-self:flex-end;border-start-end-radius:4px}
 .chat-input{margin-top:auto;margin: auto 10px 10px;background:#ffffff0d;border:1px solid #ffffff1a;border-radius:999px;padding:7px 12px;font-size:10.5px;color:#888;display:flex;justify-content:space-between}
 
+/* matbakhi screens */
+.scr-warm{background:linear-gradient(180deg,#241708,#120b04)}
+.scr-cook{background:linear-gradient(180deg,#1c1410,#0e0a07)}
+.recipe-list{padding:4px 10px;display:flex;flex-direction:column;gap:7px}
+.recipe-row{display:flex;gap:9px;align-items:center;background:#ffffff0d;border:1px solid #ffffff10;border-radius:12px;padding:7px 9px;text-align:right}
+.recipe-row .ri{font-size:24px;flex:0 0 auto}
+.recipe-row b{display:block;font-size:11.5px;font-family:"Cairo";line-height:1.45}
+.recipe-row small{color:#cbbfa5;font-size:10px}
+.live-dot{display:inline-block;background:#ff5a5a;color:#fff;font-size:8.5px;font-weight:800;border-radius:5px;padding:0 5px;margin-inline-start:5px;vertical-align:middle}
+.fridge-box{margin:12px 12px 0;background:#2a2013;border:1px solid #57431f;border-radius:14px;padding:14px 8px 10px;text-align:center}
+.fridge-box .fr{font-size:44px}
+.fridge-box small{display:block;color:#d8c9a3;margin-top:4px;font-size:10.5px}
+.ing-list{text-align:right;margin:8px 14px;font-size:11px;color:#e6ddc8}
+.ing-list div{display:flex;justify-content:space-between;border-bottom:1px dashed #ffffff14;padding:5px 0}
+.ing-list span{color:#a5936f}
+.video-frame{margin:12px 12px 0;border-radius:12px;overflow:hidden;border:1px solid #ffffff24;background:#000}
+.video-thumb{position:relative;padding:26px 0 20px;text-align:center;font-size:40px;background:linear-gradient(135deg,#4a2c10,#241505)}
+.play-btn{position:absolute;inset:0;display:grid;place-items:center}
+.play-btn i{font-style:normal;width:44px;height:44px;border-radius:50%;background:#ff5a5acc;color:#fff;display:grid;place-items:center;font-size:17px;box-shadow:0 6px 18px #000a}
+.video-meta{display:flex;justify-content:space-between;padding:6px 10px;font-size:10px;color:#cbbfa5;background:#0c0906}
+.voice-row{display:flex;align-items:center;gap:9px;background:#ffb3401a;border:1px solid #ffb34044;border-radius:12px;padding:9px 11px;margin:10px 12px 0;text-align:right;font-size:11px}
+.voice-row .mic{font-size:22px;flex:0 0 auto}
+.step-line{margin:8px 14px 0;font-size:11px;color:#d8d2bd;text-align:right;line-height:1.7}
+.step-line b{color:var(--gold2)}
+
 /* DOWNLOAD */
 .dl-box{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:linear-gradient(145deg,var(--card2),var(--card));border:1px solid var(--gold-dim);border-radius:var(--radius);padding:18px 20px;margin:22px 0 6px}
 .dl-info b{font-family:"Cairo";font-size:16px;display:block}
@@ -176,7 +202,7 @@ footer b{color:var(--gold);font-family:"Cairo"}
     <div class="logo-mark" aria-hidden="true">🛍️</div>
     <h1>متجـ<span>ري</span></h1>
     <p class="tagline">تطبيقات أندرويد عملية، بالعربية</p>
-    <p class="subline">تطبيقان صُنعا بعناية ليخدما هاتفك كل يوم: واحد يحرسه من السرقة، وآخر يساعدك بذكاء في دراستك وصورك وكتاباتك — تحميل مباشر وسريع، بلا حسابات ولا تعقيد.</p>
+    <p class="subline">تطبيقات صُنعت بعناية لتخدم هاتفك وبيتك كل يوم: حارس يحمي هاتفك من السرقة، ومساعد ذكي لدراستك وصورك وكتاباتك، و«مطبخي» بوصفات عربية وفيديوهات طبخ تتجدد باستمرار — تحميل مباشر وسريع، بلا حسابات ولا تعقيد.</p>
     <div class="chips">
       <span class="chip"><i>⬇</i> تحميل مباشر</span>
       <span class="chip"><i>📱</i> أندرويد 7 فأحدث</span>
@@ -258,8 +284,8 @@ footer b{color:var(--gold);font-family:"Cairo"}
       <div class="dl-info"><b>جاهز لحماية هاتفك؟</b><span>الحجم التقريبي: 45 ميغابايت · أندرويد 7 فأحدث · تثبيت مباشر</span></div>
       <div class="dl-actions">
         <div class="dl-btns">
-          <a class="dl-btn" href="https://github.com/hychou2026-glitch/family-guard/releases/download/v1.0-20261201-2039/app-debug.apk">⬇ تحميل نسخة 64 بت</a>
-          <a class="dl-btn dl-btn-alt" href="https://github.com/hychou2026-glitch/family-guard/releases/download/v1.0-32bit-20261201-2034/app-debug.apk">⬇ تحميل نسخة 32 بت</a>
+          <a class="dl-btn" href="https://github.com/hychou2026-glitch/family-guard/releases/download/v1.0-20261202-1013/app-debug.apk">⬇ تحميل نسخة 64 بت</a>
+          <a class="dl-btn dl-btn-alt" href="https://github.com/hychou2026-glitch/family-guard/releases/download/v1.0-32bit-20261202-1016/app-debug.apk">⬇ تحميل نسخة 32 بت</a>
         </div>
         <p class="dl-hint">معظم الهواتف تأخذ نسخة 64 بت؛ إن رفض هاتفك التثبيت جرّب نسخة 32 بت.</p>
       </div>
@@ -345,8 +371,89 @@ footer b{color:var(--gold);font-family:"Cairo"}
       <div class="dl-info"><b>جرّب مساعدي مجاناً</b><span>الحجم التقريبي: 50 ميغابايت · أندرويد 7 فأحدث · تثبيت مباشر</span></div>
       <div class="dl-actions">
         <div class="dl-btns">
-          <a class="dl-btn" href="https://github.com/hychou2026-glitch/family-guard/releases/download/v1.0-20261201-2039/app-debug.apk">⬇ تحميل نسخة 64 بت</a>
-          <a class="dl-btn dl-btn-alt" href="https://github.com/hychou2026-glitch/family-guard/releases/download/v1.0-32bit-20261201-2034/app-debug.apk">⬇ تحميل نسخة 32 بت</a>
+          <a class="dl-btn" href="https://github.com/hychou2026-glitch/family-guard/releases/download/v1.0-20261202-1013/app-debug.apk">⬇ تحميل نسخة 64 بت</a>
+          <a class="dl-btn dl-btn-alt" href="https://github.com/hychou2026-glitch/family-guard/releases/download/v1.0-32bit-20261202-1016/app-debug.apk">⬇ تحميل نسخة 32 بت</a>
+        </div>
+        <p class="dl-hint">معظم الهواتف تأخذ نسخة 64 بت؛ إن رفض هاتفك التثبيت جرّب نسخة 32 بت.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- APP 3 -->
+  <section class="app" aria-labelledby="app3-title">
+    <div class="app-head">
+      <div class="app-icon icon-pot" aria-hidden="true">🍳</div>
+      <div>
+        <h2 id="app3-title">مطبخي <span class="badge">وصفات وفيديو حيّ</span></h2>
+        <p>مطبخ عربي حيّ في جيبك: وصفات مختارة بعناية، وأحدث فيديوهات قنوات الطبخ المشهورة تصلك جديداً بجديد — صوّر ثلاجتك واطبخ بصوتك دون أن تلمس الشاشة.</p>
+      </div>
+    </div>
+
+    <div class="features">
+      <article class="feat"><h3><span class="fi">📺</span> جديد بجديد</h3><p>أحدث فيديوهات قناتي «أم وليد» و«فتافيت» وغيرهما تظهر تلقائياً فور نشرها — محتوى حيّ يتجدد وحده، لا مكتبة قديمة ثابتة.</p></article>
+      <article class="feat"><h3><span class="fi">📸</span> صوّر ثلاجتك</h3><p>صوّر ما عندك في الثلاجة، فيتعرّف التطبيق على المكوّنات ويقترح عليك طبقاً يمكن تحضيره بها الآن.</p></article>
+      <article class="feat"><h3><span class="fi">🎙️</span> اطبخ دون يدين</h3><p>أثناء الطبخ ويداك مشغولتان، تحكّم بصوتك: الخطوة التالية، إعادة الشرح، تشغيل الفيديو وإيقافه.</p></article>
+      <article class="feat"><h3><span class="fi">📖</span> وصفات عربية مختارة</h3><p>28 وصفة عربية ومغربية منتقاة: كسكسي، شخشوخة، طاجين وغيرها — بالمقادير الدقيقة والخطوات المرتبة.</p></article>
+      <article class="feat"><h3><span class="fi">🎬</span> الفيديو داخل الوصفة</h3><p>فيديو التحضير مدمج في صفحة الوصفة نفسها، ويُعرض بملء الشاشة أفقياً لترى كل خطوة بوضوح أثناء التنفيذ.</p></article>
+      <article class="feat"><h3><span class="fi">🌍</span> وصفات حية مترجمة</h3><p>إلى جانب المختارات، وصفات من مصدر حيّ تُترجم إلى العربية — أفكار جديدة لأطباق لم تجرّبها من قبل.</p></article>
+    </div>
+
+    <div class="phones">
+      <div class="phone-wrap">
+        <div class="phone"><div class="screen scr-warm">
+          <div class="notch"></div>
+          <div class="scr-head"><b>🍳 مطبخي</b><small>ماذا نطبخ اليوم؟</small></div>
+          <div class="recipe-list">
+            <div class="recipe-row"><span class="ri">🍲</span><div><b>كسكسي بالخضار واللحم</b><small>من الوصفات المختارة · 28 وصفة</small></div></div>
+            <div class="recipe-row"><span class="ri">🍳</span><div><b>شخشوخة حارة</b><small>من الوصفات المختارة</small></div></div>
+            <div class="recipe-row"><span class="ri">🥘</span><div><b>طاجين الزيتون</b><small>من الوصفات المختارة</small></div></div>
+            <div class="recipe-row"><span class="ri">🎥</span><div><b>أحدث حلقات أم وليد<span class="live-dot">جديد</span></b><small>تصل تلقائياً عند نشرها</small></div></div>
+            <div class="recipe-row"><span class="ri">📺</span><div><b>جديد فتافيت<span class="live-dot">جديد</span></b><small>فيديوهات محدّثة باستمرار</small></div></div>
+          </div>
+          <div class="scr-foot">وصفات وفيديوهات تتجدد كل يوم</div>
+        </div></div>
+        <div class="phone-cap">الوصفات والفيديوهات الجديدة</div>
+      </div>
+
+      <div class="phone-wrap">
+        <div class="phone"><div class="screen scr-cook">
+          <div class="notch"></div>
+          <div class="scr-head"><b>صوّر ثلاجتك</b><small>واقتراح طبق فوري</small></div>
+          <div class="fridge-box"><div class="fr">🧺</div><small>تعرّف التطبيق على مكوّنات صورتك</small></div>
+          <div class="ing-list">
+            <div><span>طماطم وبصل</span><b>متوفرة</b></div>
+            <div><span>بيض وفلفل</span><b>متوفرة</b></div>
+            <div><span>الاقتراح</span><b>شكشوكة سريعة</b></div>
+          </div>
+          <div class="scr-foot">طبق بمكوّنات عندك فعلاً — دون شراء شيء</div>
+        </div></div>
+        <div class="phone-cap">من صورة الثلاجة إلى طبق</div>
+      </div>
+
+      <div class="phone-wrap">
+        <div class="phone"><div class="screen scr-cook">
+          <div class="notch"></div>
+          <div class="scr-head"><b>وضع الطبخ</b><small>فيديو + تحكّم بالصوت</small></div>
+          <div class="video-frame">
+            <div class="video-thumb">🥘<span class="play-btn"><i>▶</i></span></div>
+            <div class="video-meta"><span>تحضير الكسكسي خطوة بخطوة</span><span>⛶ ملء الشاشة</span></div>
+          </div>
+          <p class="step-line"><b>الخطوة 3:</b> أضف الخضار واتركها على نار هادئة…</p>
+          <div class="voice-row"><span class="mic">🎙️</span><span>قل «التالي» للخطوة الموالية — دون لمس الشاشة</span></div>
+          <div class="scr-foot">يداك للطبخ، وصوتك للتحكّم</div>
+        </div></div>
+        <div class="phone-cap">الطبخ دون يدين</div>
+      </div>
+    </div>
+
+    <div class="dl-box">
+      <div class="dl-info"><b>جاهز لطبق اليوم؟</b><span>يأتي ضمن نفس حزمة «مساعدي» · أندرويد 7 فأحدث · تثبيت مباشر</span></div>
+      <div class="dl-actions">
+        <div class="dl-btns">
+          <a class="dl-btn" href="https://github.com/hychou2026-glitch/family-guard/releases/download/v1.0-20261202-1013/app-debug.apk">⬇ تحميل نسخة 64 بت</a>
+          <a class="dl-btn dl-btn-alt" href="https://github.com/hychou2026-glitch/family-guard/releases/download/v1.0-32bit-20261202-1016/app-debug.apk">⬇ تحميل نسخة 32 بت</a>
         </div>
         <p class="dl-hint">معظم الهواتف تأخذ نسخة 64 بت؛ إن رفض هاتفك التثبيت جرّب نسخة 32 بت.</p>
       </div>
@@ -356,7 +463,7 @@ footer b{color:var(--gold);font-family:"Cairo"}
   <!-- INSTALL -->
   <section class="section" aria-labelledby="install-title">
     <h2 id="install-title">طريقة التثبيت</h2>
-    <p class="lead">أربعة خطوات بسيطة، ولا تستغرق أكثر من دقيقة. التطبيقان يُحمّلان مباشرة من هنا، لا من متجر بلاي — لذلك قد ترى تنبيهاً معتاداً من أندرويد، وهذا طبيعي.</p>
+    <p class="lead">أربعة خطوات بسيطة، ولا تستغرق أكثر من دقيقة. التطبيقات تُحمّل مباشرة من هنا، لا من متجر بلاي — لذلك قد ترى تنبيهاً معتاداً من أندرويد، وهذا طبيعي.</p>
     <div class="steps">
       <div class="step"><div class="step-num">1</div><h3>حمّل الملف</h3><p>اضغط زر التحميل وانتظر اكتمال تنزيل ملف التطبيق (APK) على هاتفك.</p></div>
       <div class="step"><div class="step-num">2</div><h3>افتح الملف</h3><p>من الإشعارات أو من مجلد «التنزيلات»، اضغط الملف لبدء التثبيت، واسمح بالتثبيت من هذا المصدر إن طُلب منك.</p></div>
@@ -371,12 +478,16 @@ footer b{color:var(--gold);font-family:"Cairo"}
     <p class="lead">كل ما قد يخطر ببالك قبل التحميل.</p>
     <div class="faq">
       <details>
-        <summary>هل التطبيقان مجانيان؟</summary>
-        <p>نعم. «حماية الهاتف من السرقة» مجاني بالكامل، وأدوات «مساعدي» الأساسية مجانية — وبعض أدوات الصور الذكية تعمل بعدد محدود يومياً بحسب الخدمة.</p>
+        <summary>هل التطبيقات مجانية؟</summary>
+        <p>نعم. «حماية الهاتف من السرقة» مجاني بالكامل، وأدوات «مساعدي» الأساسية ووصفات «مطبخي» وفيديوهاته مجانية — وبعض أدوات الصور الذكية تعمل بعدد محدود يومياً بحسب الخدمة.</p>
       </details>
       <details>
         <summary>هل يعملان دون إنترنت؟</summary>
-        <p>«حماية الهاتف» يعمل دون إنترنت تماماً، فالحراسة والإنذارات محلية على هاتفك. في «مساعدي»، أدوات مثل إزالة الخلفية وتحرير الصور تعمل على الجهاز دون اتصال، بينما تحتاج أدوات الذكاء الاصطناعي (الحلّ والترجمة والترميم) إلى إنترنت.</p>
+        <p>«حماية الهاتف» يعمل دون إنترنت تماماً، فالحراسة والإنذارات محلية على هاتفك. في «مساعدي»، أدوات مثل إزالة الخلفية وتحرير الصور تعمل على الجهاز دون اتصال، بينما تحتاج أدوات الذكاء الاصطناعي (الحلّ والترجمة والترميم) إلى إنترنت. وفي «مطبخي» تبقى الوصفات المختارة محفوظة على هاتفك، بينما تحتاج الفيديوهات والوصفات الحية إلى اتصال.</p>
+      </details>
+      <details>
+        <summary>من أين تأتي فيديوهات «مطبخي»؟ وكيف تبقى جديدة؟</summary>
+        <p>من قنوات طبخ عربية مشهورة على يوتيوب، في مقدمتها «أم وليد» و«فتافيت». يجلب التطبيق أحدث فيديوهاتها تلقائياً كلما نُشر جديد — فلا تحتاج إلى تحديث التطبيق لتصلك الحلقات الجديدة، عكس التطبيقات ذات المكتبات الثابتة التي تهرم مع الوقت.</p>
       </details>
       <details>
         <summary>كيف تصلني التحديثات؟</summary>
@@ -402,11 +513,11 @@ footer b{color:var(--gold);font-family:"Cairo"}
 <footer>
   <div class="wrap">
     <p><b>متجري</b> · تطبيقات أندرويد عملية، بالعربية</p>
-    <p>حماية الهاتف من السرقة · مساعدي — صُنعا ليخدما هاتفك كل يوم.</p>
+    <p>حماية الهاتف من السرقة · مساعدي · مطبخي — صُنعت لتخدم هاتفك وبيتك كل يوم.</p>
   </div>
 </footer>
 
-<div class="toast" id="toast" role="status" aria-live="polite">يبدأ التحميل الآن…</div>
+<div class="toast" id="toast" role="status" aria-live="polite">معاينة: هنا يبدأ التحميل في النسخة المنشورة</div>
 
 <script>
 (function(){
