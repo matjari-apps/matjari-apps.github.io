@@ -38,6 +38,19 @@ a.alt{background:transparent!important;color:#6fd3ff;border:1.5px solid #6fd3ff8
 .safe b{color:#fff}
 footer{text-align:center;color:#77879c;font-size:13px;padding:26px 16px 10px}
 footer b{color:#6fd3ff}
+
+.fiche{margin-top:26px;background:#0a1220;border:1px solid #ffffff1c;border-radius:22px;padding:20px 18px}
+.fiche h3{font-size:19px;margin:16px 0 6px;color:#fff}
+.fiche h3:first-child{margin-top:0}
+.fiche p{font-size:14px;color:#c6d4e4}
+.fiche ol{padding-inline-start:22px;margin:6px 0}
+.fiche ol li,.fiche .faq li{border-bottom:none;padding:3px 0;font-size:14px;color:#c6d4e4}
+.fiche ol li::before,.fiche .faq li::before{content:""}
+.perm{display:flex;gap:10px;padding:8px 0;border-bottom:1px dashed #ffffff12;font-size:14px;color:#c6d4e4}
+.perm:last-child{border-bottom:none}
+.perm .pi{font-size:19px;flex:none}
+.perm b{color:#fff}
+.fiche .faq b{color:#fff}
 </style>
 </head>
 <body>
@@ -61,6 +74,7 @@ footer b{color:#6fd3ff}
   </div>
   <div class="qrbig"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAADwAQMAAAAEm3vRAAAABlBMVEX///8AAABVwtN+AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABoklEQVRYheWYwbWEIAxF43Hh0hIshdKkNEqhBJcuPOTnJYD+mWmAmIVn4M6GkOQlEL3VWO2i5dTlhlXabXdoXLA5XwufKx9C85ZC2qOe2TWexCmzuIWFrpyJgrglimNegeGWQ8NB/kCOMNFy6IXn327xh2ucnwuum9Ur9J0G7nCta8DrsebN8vuz7PnDD5NwkGiQip7olw2G9dQzvji31OscUogS6HrdfnGhiZHdfAt0CvKJLQ2cYjF1ylOgwW4bFKNg28FVgQVbmLf7dotpkjDvAq1KBb7bbbvFXKBT86kCjfRWge5x7hZPXGbUtadAhyheMbeMi8tUyHgVKmAtXOwam1su/ETnUeMcrSa5xq2uSZxjKR2XVneOdwPuExOEDE8DNlignAfDNDa2OJfCVWfgLWF7/58GLjHS+1SBxoVbwyVusbcer7ganrisLWGdLHYeHVu6XtpCQ6g499mfPOM6++PbElzdEsk57m9ct1BZnL8D26Sos6KMyJYHTnAfFe3g3Ccqn9jiXOo1hAqjA9kjFvnGva41ocqYFJs++8XvtD+Gv1QW2CcSEAAAAABJRU5ErkJggg==" alt="QR حمايتي"><span>امسح بكاميرا هاتفك لفتح هذه الصفحة</span></div>
   <div class="safe">🔒 <b>آمن وخاص:</b> التحميل مباشرة من GitHub — الملف الأصلي دون وسطاء. لا حساب ولا تسجيل، وبياناتك تبقى على هاتفك. قد تظهر رسالة «Play Protect» لأن التطبيق من خارج متجر Google — هذا طبيعي، اختر «التثبيت على أي حال».</div>
+<section class="fiche" id="fiche"><h3>📋 البطاقة الفنية — كيف يعمل؟</h3><p>تفعّل الحماية من داخل التطبيق ثم تترك هاتفك — الحارس يعمل وهو مقفل: حساسات الهاتف تراقب الحركة وفصل الشاحن ومحاولات الفتح، وعند أي حدث مشبوه ينطلق صفير عالٍ ويصلك تنبيه فوراً.</p><h3>🔐 الأذونات ولماذا يحتاجها؟</h3><div class="perm"><div class="pi">🖲️</div><div><b>زر «تفعيل الحماية» داخل التطبيق</b> — الإنذار لا يعمل إلا بعد أن تفعّله أنت بنفسك من داخل التطبيق — لا شيء يعمل من تلقاء نفسه.</div></div><div class="perm"><div class="pi">📷</div><div><b>الكاميرا</b> — لتصوير من أخطأ في رمز فتح هاتفك 3 مرات، لتعرف من حاول العبث به.</div></div><div class="perm"><div class="pi">📍</div><div><b>الموقع</b> — لحفظ آخر موقع معروف لهاتفك عند وقوع الحدث.</div></div><div class="perm"><div class="pi">🔔</div><div><b>الإشعارات</b> — لتنبيهك فوراً عند الحركة أو فصل الشاحن أو محاولات الفتح.</div></div><div class="perm"><div class="pi">🔋</div><div><b>الاستثناء من توفير البطارية</b> — ليبقى الحارس مستيقظاً والهاتف مقفل طوال اليوم — بدونه يوقف أندرويد التطبيق لتوفير البطارية فيتوقف الإنذار.</div></div><div class="perm"><div class="pi">🗂️</div><div><b>الملفات والصور</b> — لحفظ صور الأحداث وسجلّها على هاتفك أنت فقط.</div></div><h3>🚀 خطوات التفعيل الأولى</h3><ol><li>ثبّت التطبيق وافتحه من متجري.</li><li>امنح الأذونات — تظهر لك رسالة بسيطة تشرح فائدة كل إذن قبل طلبه.</li><li>اضغط زر «تفعيل الحماية» داخل التطبيق.</li><li>اقفل الهاتف وجرّب تحريكه بنفسك لتسمع الإنذار وتتأكد أنه يعمل.</li></ol><h3>❓ أسئلة شائعة</h3><ul class="faq"><li><b>هل يعمل دون إنترنت؟</b> نعم — الحماية كلها تتم على هاتفك.</li><li><b>هل يستهلك البطارية؟</b> مصمم ليكون خفيفاً: يراقب بالحساسات دون تشغيل الشاشة.</li><li><b>كيف أوقف الإنذار؟</b> افتح التطبيق وأوقف الحماية من داخله.</li></ul></section>
 </main>
 <footer><b>متجري</b> · حمايتي · مساعدي · مطبخي · قماشي · دروس أولادي</footer>
 </body>
