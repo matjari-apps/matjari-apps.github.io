@@ -1,0 +1,2557 @@
+{
+ "facade": "awladi",
+ "version": 1,
+ "videos": {
+  "1": [
+   {
+    "subject": "arabic",
+    "lesson": "أحافظ على أسناني",
+    "video": "zWwz50HrnQU"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أحمد في المدرسة",
+    "video": "kEB5SqH4l-s"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أحمد يرحب بكم",
+    "video": "iLRgvMPcuzg"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أدواتي المدرسية",
+    "video": "OXycgQsyaac"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أل الشمسية",
+    "video": "B5_zw-ZOWGA"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أل القمرية",
+    "video": "B5_zw-ZOWGA"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أنشودة: أنا أحب الشجرة",
+    "video": "FqAKs4Cv7WA"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أنشودة: العيد",
+    "video": "VbFz8suR_KQ"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أنشودة: حاسوبي",
+    "video": "klfxvPXUKWs"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أنشودة: رفيقي الأرنب",
+    "video": "_aGOK3XElq4"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أنشودة: قسما",
+    "video": "KhOVqPK0YhU"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أنشودة: لعبة الغميضة",
+    "video": "5jsevVZWQK8"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أنشودة: مدرستي",
+    "video": "0JQrnl1eQF4"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أنشودة: نظافة الأبدان",
+    "video": "Y4TlbbZVsEI"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أنواع الرياضة",
+    "video": "AT99ua2AcjY"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أول يوم في رمضان",
+    "video": "DqKjpd4C_oE"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "التعجب والاستفهام",
+    "video": "k9X_hsfdqG8"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "التنوين (1)",
+    "video": "arqC_5MPMCc"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "التنوين (2)",
+    "video": "53LB9Ag9Hg0"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "العائلة مجتمعة",
+    "video": "Xro8UtvLArw"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الغذاء الصحي",
+    "video": "Ut-9zVnT7Ak"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الفحص الطبي",
+    "video": "TKhs-72hLIc"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الهمزة والشدة",
+    "video": "EaTCQHWaJKk"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "بلادنا الجميلة",
+    "video": "ip7gYrJ_xXQ"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "تعرف على عائلتي",
+    "video": "FoDhX9d6UWM"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "جولة ممتعة",
+    "video": "SaRRqytHpzs"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرف الفاء",
+    "video": "-3tH7S9YoiM"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا التاء والدال (1)",
+    "video": "Pw28kYVXU_Y"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا التاء والدال (2)",
+    "video": "Pn_2DoDAbbA"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا الثاء والذال (1)",
+    "video": "5z1_c0U_mPk"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا الثاء والذال (2)",
+    "video": "HLXnw1YTTEA"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا الجيم والحاء (1)",
+    "video": "LyRYc-nCj_k"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا الجيم والحاء (2)",
+    "video": "H5cv3Et1xC0"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا الراء واللام",
+    "video": "SHQ9QRXjRvU"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا السين والشين (1)",
+    "video": "A66ECwK16WQ"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا السين والشين (2)",
+    "video": "FyYm0mIzz00"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا الصاد والضاد (1)",
+    "video": "R9QgPXzU3T0"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا الصاد والضاد (2)",
+    "video": "KMY5bQs6ztU"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا الطاء والظاء (1)",
+    "video": "4nNHAaR9vCA"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا الطاء والظاء (2)",
+    "video": "u1-IvF6K32k"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا العين والهاء (1)",
+    "video": "UuYM_OXBFn0"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا العين والهاء (2)",
+    "video": "eYgv-yBeISs"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا الغين والخاء (1)",
+    "video": "qFB4mqRK0K8"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا الغين والخاء (2)",
+    "video": "p3fbOHMWPuQ"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا القاف والكاف (1)",
+    "video": "1JSqvwWLTks"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا القاف والكاف (2)",
+    "video": "caHmuCdDes8"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا الميم والباء (1)",
+    "video": "qyyOz7pTRU8"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا الميم والباء (2)",
+    "video": "ntEdJJ4Av9g"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا النون والزاي (1)",
+    "video": "R44ge5kAmTI"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا النون والزاي (2)",
+    "video": "YeHz3tnDBho"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا الواو والياء (1)",
+    "video": "0ayGcM-Angw"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حرفا الواو والياء (2)",
+    "video": "emFP5Mr0acg"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "رسم الخطوط والأشكال الممهدة للكتابة",
+    "video": "eQO_p_PmdZo"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "علامات الوقف",
+    "video": "RzY8otOBs-I"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "عودة أبي من السفر",
+    "video": "Hb3pZoA9DV0"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "عيد الأضحى",
+    "video": "cUsh59yR8iY"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "عيد الاستقلال",
+    "video": "QjQK9RwTG-Q"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "في الحقل",
+    "video": "MI53EgDwlEU"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "في القرية",
+    "video": "HQX-YmQ2PcA"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "في حديقة المنزل",
+    "video": "EEqvcmdToRU"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "في ساحة المدرسة",
+    "video": "yj63djUQRhg"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "في معرض الكتاب",
+    "video": "kGcppZlAmBk"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "في منزلنا",
+    "video": "zJMbxpLL7s0"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "ما أعجب الحاسوب",
+    "video": "58dE1SOUW20"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "مباراة في كرة القدم",
+    "video": "bvCQTZSvM4U"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "مدينتنا",
+    "video": "Wfv3BA5o8b8"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "معلمتي الفراشة",
+    "video": "yFt5F4BqdCI"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "من أنا",
+    "video": "rBLFA8YV2mE"
+   },
+   {
+    "subject": "art",
+    "lesson": "أدواتي تترك أثرا",
+    "video": "XaFERpFnYFo"
+   },
+   {
+    "subject": "art",
+    "lesson": "أنواع الخطوط",
+    "video": "e1hCDa3sNp0"
+   },
+   {
+    "subject": "art",
+    "lesson": "التمييز بين الصوت الحاد والصوت الغليظ",
+    "video": "GOPgRCb6Jng"
+   },
+   {
+    "subject": "art",
+    "lesson": "التمييز بين الصوت الصاعد والصوت النازل",
+    "video": "SuIkUI6ftzY"
+   },
+   {
+    "subject": "art",
+    "lesson": "التمييز بين الصوت الطويل والصوت القصير",
+    "video": "g1WHUMw3PuY"
+   },
+   {
+    "subject": "art",
+    "lesson": "التمييز بين الصوت الكلامي والصوت المغنى",
+    "video": "eAOm_9GVQpI"
+   },
+   {
+    "subject": "art",
+    "lesson": "الخامات الطبيعية القابلة للتشكيل",
+    "video": "WDkAvSaSpaQ"
+   },
+   {
+    "subject": "art",
+    "lesson": "الخصائص الاصطناعية القابلة للتشكيل",
+    "video": "GYdGQnPjHu0"
+   },
+   {
+    "subject": "art",
+    "lesson": "النشيد الوطني (المقطع الأول)",
+    "video": "o9cvredd1J0"
+   },
+   {
+    "subject": "art",
+    "lesson": "تصنيف الآلات الموسيقية إلى عائلات",
+    "video": "tGIAAPrab-s"
+   },
+   {
+    "subject": "art",
+    "lesson": "تقنيات الخامات",
+    "video": "uFElurLh-Pk"
+   },
+   {
+    "subject": "art",
+    "lesson": "تمييز وتصنيف أصوات من البيئة المحيطة",
+    "video": "czXyGacU1g4"
+   },
+   {
+    "subject": "art",
+    "lesson": "تمييز وتصنيف أصوات من الطبيعة",
+    "video": "czXyGacU1g4"
+   },
+   {
+    "subject": "art",
+    "lesson": "خامات المواد المسترجعة",
+    "video": "UD0-aAFduaM"
+   },
+   {
+    "subject": "art",
+    "lesson": "خصائص الخامات الطبيعية",
+    "video": "sUwDukMeTyw"
+   },
+   {
+    "subject": "art",
+    "lesson": "خصائص ومميزات الخامات",
+    "video": "cG8Fq2O8rKU"
+   },
+   {
+    "subject": "art",
+    "lesson": "محاكاة أصوات من البيئة المحيطة",
+    "video": "1SZASwz7fOQ"
+   },
+   {
+    "subject": "art",
+    "lesson": "محاكاة أصوات من الطبيعة",
+    "video": "HW2C1SA6eIk"
+   },
+   {
+    "subject": "civic",
+    "lesson": "أتعرف على النشيد الوطني",
+    "video": "o9cvredd1J0"
+   },
+   {
+    "subject": "civic",
+    "lesson": "أعطف على الصغار",
+    "video": "PxSxF8bmrPc"
+   },
+   {
+    "subject": "civic",
+    "lesson": "احترم الكبير",
+    "video": "Dnznczykj4U"
+   },
+   {
+    "subject": "civic",
+    "lesson": "التحية وردها",
+    "video": "8eYESdzUMNA"
+   },
+   {
+    "subject": "civic",
+    "lesson": "العملة الوطنية",
+    "video": "8vC3plR2gtI"
+   },
+   {
+    "subject": "civic",
+    "lesson": "بطاقتي المدرسية",
+    "video": "29uRFkp-jmg"
+   },
+   {
+    "subject": "civic",
+    "lesson": "علم وطني",
+    "video": "Ob3Zt6DURfE"
+   },
+   {
+    "subject": "civic",
+    "lesson": "وثائق هويتي",
+    "video": "KkFNjLPyY2I"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "آداب الأكل",
+    "video": "14t6VgJIPJQ"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "آداب التحية",
+    "video": "QDdOJGQAfMQ"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "آداب النوم",
+    "video": "eTS9nph5K_Y"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "آية الاستئذان",
+    "video": "6dyvAaGWdkw"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "آية التحية",
+    "video": "MUAwpYqktSY"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "أتعاون مع غيري",
+    "video": "zDx6czgecvA"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "أحب عائلتي",
+    "video": "CyWZSifonis"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "أرفق بالحيوان",
+    "video": "leHrlc73loo"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "أستأذن",
+    "video": "4Cf6HwpWDj0"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "أطهر ثوبي",
+    "video": "fpPoYt_MMqQ"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "أطهر جسمي",
+    "video": "bb2bJ0rN77g"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "أطهر مكاني",
+    "video": "vBKYvnYc_GU"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "أطيع والدي",
+    "video": "frn5boz96X4"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "إبعاد الأذى عن الطريق",
+    "video": "xxly21Iz9X4"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "الحمد لله",
+    "video": "tco_-Mw711o"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "الشهادتان",
+    "video": "iG7yTo7oJsE"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "الصدق",
+    "video": "lbPWfzGXF14"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "الصلوات الخمس",
+    "video": "UZXnFHLFEv8"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "بسم الله",
+    "video": "RHOnk7YzCJ8"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "سورة الإخلاص",
+    "video": "c6yaSVQTPbQ"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "سورة الفاتحة",
+    "video": "0TAtUG6zQKo"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "سورة الفلق",
+    "video": "UYc_0bD6C-g"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "سورة الكوثر",
+    "video": "l1BcXkr9iGY"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "سورة الناس",
+    "video": "ar-0VwP-xU8"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "سورة النصر",
+    "video": "j2-SRWWGwz4"
+   },
+   {
+    "subject": "math",
+    "lesson": "إتمام جدول",
+    "video": "-B0Q5wRHb68"
+   },
+   {
+    "subject": "math",
+    "lesson": "إضافة أو طرح أعداد صغيرة (1)",
+    "video": "r2wdX2WQB3E"
+   },
+   {
+    "subject": "math",
+    "lesson": "إضافة أو طرح أعداد صغيرة (2)",
+    "video": "g5OqDjDgQwM"
+   },
+   {
+    "subject": "math",
+    "lesson": "استخراج معلومات",
+    "video": "gkyPhFQ5_I0"
+   },
+   {
+    "subject": "math",
+    "lesson": "استعمال العدد لتذكر كمية",
+    "video": "W2SyEpoNXJo"
+   },
+   {
+    "subject": "math",
+    "lesson": "استعمال العدد لتعيين رتبة",
+    "video": "D6c5vOf174U"
+   },
+   {
+    "subject": "math",
+    "lesson": "استعمال جدول لحل مشكل",
+    "video": "FMreBw8WqVU"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد إلى 19 (1)",
+    "video": "b6m3MaVnaf8"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد إلى 19 (2)",
+    "video": "t9J8VVwqL8s"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد إلى 19 (3)",
+    "video": "Lb1KDzDwWcA"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد إلى 39 (1)",
+    "video": "R3ly1mWj9bg"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد إلى 39 (2)",
+    "video": "D9Iu30YHd8w"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد إلى 39 (3)",
+    "video": "EUBlkiIQ5aA"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد إلى 69 (1)",
+    "video": "uRPcMndTkBk"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد إلى 69 (2)",
+    "video": "sUqwnD5c-PQ"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد إلى 69 (3)",
+    "video": "c0vDzW32X4o"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد إلى 99 (1)",
+    "video": "SvCiKocijAA"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد إلى 99 (2)",
+    "video": "2xvb9sLL5X8"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد من 1 إلى 5 (1)",
+    "video": "8wQ5DnvMMU0"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد من 1 إلى 5 (2)",
+    "video": "KJuCt-282nY"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد من 1 إلى 9",
+    "video": "d_Y2erU8p3Q"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد من 6 إلى 9 (1)",
+    "video": "ySj3Qy-s0ko"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد من 6 إلى 9 (2)",
+    "video": "uJzJqfn6LHQ"
+   },
+   {
+    "subject": "math",
+    "lesson": "الاستقامية",
+    "video": "VyI07Z8PpM4"
+   },
+   {
+    "subject": "math",
+    "lesson": "التجميع والاستبدال",
+    "video": "Y6vvkZa36sE"
+   },
+   {
+    "subject": "math",
+    "lesson": "التعرف على أشكال مستوية",
+    "video": "akmYYQu0FvI"
+   },
+   {
+    "subject": "math",
+    "lesson": "التعرف على مجسمات مألوفة",
+    "video": "-7enFnUYbw8"
+   },
+   {
+    "subject": "math",
+    "lesson": "التعليم على مرصوفة (1)",
+    "video": "ntd8iDlJ0Wc"
+   },
+   {
+    "subject": "math",
+    "lesson": "التنقل على مرصوفة (2)",
+    "video": "KMd12EAoQ08"
+   },
+   {
+    "subject": "math",
+    "lesson": "الجمع دون احتفاظ",
+    "video": "IH-Ttu_0ts8"
+   },
+   {
+    "subject": "math",
+    "lesson": "الحاسبة (1)",
+    "video": "cPP1t4GjxEo"
+   },
+   {
+    "subject": "math",
+    "lesson": "الحاسبة (2)",
+    "video": "gUQACeq9JUs"
+   },
+   {
+    "subject": "math",
+    "lesson": "الحساب بتمعن (1)",
+    "video": "YlyS3vky9zM"
+   },
+   {
+    "subject": "math",
+    "lesson": "الحساب بتمعن (2)",
+    "video": "XlgJDy2z2vU"
+   },
+   {
+    "subject": "math",
+    "lesson": "الحساب بتمعن (3)",
+    "video": "EhwoI7-42Ao"
+   },
+   {
+    "subject": "math",
+    "lesson": "الرسم على مرصوفة",
+    "video": "FZoW7Wn2yxI"
+   },
+   {
+    "subject": "math",
+    "lesson": "الرمزان + و =",
+    "video": "fuhNuSkaFfk"
+   },
+   {
+    "subject": "math",
+    "lesson": "الرمزان – و =",
+    "video": "XviVd3LD3xM"
+   },
+   {
+    "subject": "math",
+    "lesson": "العدد 0",
+    "video": "P1UQ2V-UW0E"
+   },
+   {
+    "subject": "math",
+    "lesson": "العدد 10",
+    "video": "-b3f4bRq2T4"
+   },
+   {
+    "subject": "math",
+    "lesson": "العملة الوطنية",
+    "video": "8vC3plR2gtI"
+   },
+   {
+    "subject": "math",
+    "lesson": "الكتابات المختلفة لعدد",
+    "video": "mjm05E6dBVo"
+   },
+   {
+    "subject": "math",
+    "lesson": "المدة الزمنية",
+    "video": "k7M_VCAHlg0"
+   },
+   {
+    "subject": "math",
+    "lesson": "المرور إلى العشرة",
+    "video": "LtcXKd2voWw"
+   },
+   {
+    "subject": "math",
+    "lesson": "المسالك (1)",
+    "video": "Q9svHZCT2x8"
+   },
+   {
+    "subject": "math",
+    "lesson": "المسالك (2)",
+    "video": "nK9dfvJ8KWE"
+   },
+   {
+    "subject": "math",
+    "lesson": "المكعب والبلاط القائم",
+    "video": "wycfTJLHdxw"
+   },
+   {
+    "subject": "math",
+    "lesson": "تشكيل كميات (1)",
+    "video": "w1ulwLRLgNw"
+   },
+   {
+    "subject": "math",
+    "lesson": "تشكيل كميات (2)",
+    "video": "RZc18WaewA0"
+   },
+   {
+    "subject": "math",
+    "lesson": "تعليم أوقات في اليوم",
+    "video": "W4mwPNnslOE"
+   },
+   {
+    "subject": "math",
+    "lesson": "تعيين موقع في الفضاء (1)",
+    "video": "CFDA4haIbXs"
+   },
+   {
+    "subject": "math",
+    "lesson": "تعيين موقع في الفضاء (2)",
+    "video": "el7bzCZo2BI"
+   },
+   {
+    "subject": "math",
+    "lesson": "تعيين موقع في الفضاء (3)",
+    "video": "X6yoPRgXTDo"
+   },
+   {
+    "subject": "math",
+    "lesson": "تموضع الأحداث في الزمن",
+    "video": "ILhTaAQbxVg"
+   },
+   {
+    "subject": "math",
+    "lesson": "حصر عدد",
+    "video": "abCOft6r_Hc"
+   },
+   {
+    "subject": "math",
+    "lesson": "رسم خطوط مستقيمة",
+    "video": "LTsubxaCGlY"
+   },
+   {
+    "subject": "math",
+    "lesson": "ضعف عدد أصغر من 10",
+    "video": "k5BXapznbJE"
+   },
+   {
+    "subject": "math",
+    "lesson": "عد كميات صغيرة",
+    "video": "S0rVb8ijfcI"
+   },
+   {
+    "subject": "math",
+    "lesson": "قراءة الساعة (1)",
+    "video": "GEVHRlSOPYA"
+   },
+   {
+    "subject": "math",
+    "lesson": "قراءة الساعة (2)",
+    "video": "D4q_TSUy5OY"
+   },
+   {
+    "subject": "math",
+    "lesson": "قراءة جدول",
+    "video": "vZmSl2uS440"
+   },
+   {
+    "subject": "math",
+    "lesson": "كتابة معلومات في جدول",
+    "video": "7zSg4Df5oRI"
+   },
+   {
+    "subject": "math",
+    "lesson": "متتالية الأعداد إلى 10",
+    "video": "k_1v2nQ_w_o"
+   },
+   {
+    "subject": "math",
+    "lesson": "متتالية الأعداد الأصغر من 100",
+    "video": "hat3YwHtkco"
+   },
+   {
+    "subject": "math",
+    "lesson": "متمم عدد إلى العشرة الموالية",
+    "video": "L6sgpfIct9c"
+   },
+   {
+    "subject": "math",
+    "lesson": "مقارنة أطوال (1)",
+    "video": "A88FN7_PjiM"
+   },
+   {
+    "subject": "math",
+    "lesson": "مقارنة أطوال (2)",
+    "video": "0asJqrLifZU"
+   },
+   {
+    "subject": "math",
+    "lesson": "مقارنة أطوال (3)",
+    "video": "almxwBO3GM0"
+   },
+   {
+    "subject": "math",
+    "lesson": "نصف عدد أصغر من 20",
+    "video": "zGxmntgzfEc"
+   },
+   {
+    "subject": "math",
+    "lesson": "وصف شكل بسيط أو مركب",
+    "video": "cotWFpSTrdo"
+   },
+   {
+    "subject": "math",
+    "lesson": "وضعيات جمع أو طرح (1)",
+    "video": "cENhGcd_hEM"
+   },
+   {
+    "subject": "math",
+    "lesson": "وضعيات جمع أو طرح (2)",
+    "video": "p5mTM-QI6co"
+   },
+   {
+    "subject": "science",
+    "lesson": "أتحرك وأحافظ على صحتي",
+    "video": "72q7x0oLQ7M"
+   },
+   {
+    "subject": "science",
+    "lesson": "أجسام متنوعة في محيطي (1)",
+    "video": "LVcGiWFI2ak"
+   },
+   {
+    "subject": "science",
+    "lesson": "أجسام متنوعة في محيطي (2)",
+    "video": "STtdN63-PrM"
+   },
+   {
+    "subject": "science",
+    "lesson": "أدوات الكتابة والرسم",
+    "video": "71IqpWHN3uY"
+   },
+   {
+    "subject": "science",
+    "lesson": "أصنف أغذيتي",
+    "video": "yiUb5_lZq3g"
+   },
+   {
+    "subject": "science",
+    "lesson": "أغذيتي صحية",
+    "video": "Spz2jhev5cs"
+   },
+   {
+    "subject": "science",
+    "lesson": "أغذيتي متنوعة",
+    "video": "sK8rEGQ_j9o"
+   },
+   {
+    "subject": "science",
+    "lesson": "أنا أتحرك وأتنقل",
+    "video": "1mbq86gJJOA"
+   },
+   {
+    "subject": "science",
+    "lesson": "أنا أتنفس (1)",
+    "video": "umtVlMuwOik"
+   },
+   {
+    "subject": "science",
+    "lesson": "أنا أتنفس (2)",
+    "video": "zvLtCar-i7U"
+   },
+   {
+    "subject": "science",
+    "lesson": "الثلج يتحول إلى ماء",
+    "video": "fIRp-j39iwI"
+   },
+   {
+    "subject": "science",
+    "lesson": "الحواس (1)",
+    "video": "VzImp39XZ64"
+   },
+   {
+    "subject": "science",
+    "lesson": "الحواس (2)",
+    "video": "HLyfY4DjknE"
+   },
+   {
+    "subject": "science",
+    "lesson": "حيوانات تعيش معنا (1)",
+    "video": "kVf-lPGLP-I"
+   },
+   {
+    "subject": "science",
+    "lesson": "حيوانات تعيش معنا (2)",
+    "video": "V7Abvuxei3g"
+   },
+   {
+    "subject": "science",
+    "lesson": "قلبي ينبض (1)",
+    "video": "AUg4Fux5kH0"
+   },
+   {
+    "subject": "science",
+    "lesson": "قلبي ينبض (2)",
+    "video": "AUg4Fux5kH0"
+   },
+   {
+    "subject": "science",
+    "lesson": "مواد النظافة والتطهير (1)",
+    "video": "XLcjIm5mbjc"
+   },
+   {
+    "subject": "science",
+    "lesson": "مواد النظافة والتطهير (2)",
+    "video": "RA3bJbwOpRg"
+   },
+   {
+    "subject": "science",
+    "lesson": "مواد النظافة والتطهير (3)",
+    "video": "XLcjIm5mbjc"
+   },
+   {
+    "subject": "science",
+    "lesson": "نباتات تعيش معنا (1)",
+    "video": "wJpe4BbUz4Q"
+   },
+   {
+    "subject": "science",
+    "lesson": "نباتات تعيش معنا (2)",
+    "video": "Si1ld5bY9QQ"
+   }
+  ],
+  "2": [
+   {
+    "subject": "arabic",
+    "lesson": "أحافظ على صحة أسناني",
+    "video": "X3oYUHNawPE"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أسماء الأفعال",
+    "video": "McGbf63jq9g"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أسماء الإشارة: ذلك، تلك، هذان، هاتان",
+    "video": "DQ3dcB_jAZc"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أسماء الإشارة: هذا، هذه، هؤلاء",
+    "video": "YcT2hS1FsDQ"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أصحاب الحرف",
+    "video": "FqXGFO0GKyo"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أصدقاء الكتاب",
+    "video": "p5_sYzTYo4A"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أل الشمسية والقمرية",
+    "video": "OLYiD23kQZA"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أهمية الغذاء في حفظ الصحة",
+    "video": "JQR3IaoHhzw"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أوقات الفراغ",
+    "video": "HcsaoflMyd4"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "إعداد جرد للتراث الوطني",
+    "video": "Zf8Hv2Fm8lk"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الاحتفال بالعام الأمازيغي",
+    "video": "pLDT3ilchF8"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "التاء المربوطة في الاسم المؤنث",
+    "video": "cdI79uzIJOE"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "التاء المفتوحة في الأسماء",
+    "video": "xihiaj1eLXg"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "التاء المفتوحة في الأفعال",
+    "video": "xihiaj1eLXg"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "التنوين",
+    "video": "uD9I5orUdvY"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الجملة الاسمية: الخبر المفرد",
+    "video": "4bBI8g6UZ84"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الجملة الفعلية: الجار والمجرور (حروف الجر)",
+    "video": "uiu17AZGEDE"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الجملة الفعلية: الحال",
+    "video": "RJ5mhvfXQr0"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الجملة الفعلية: المفعول به (أنا في المضارع)",
+    "video": "3aUA95Ikm6Y"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الجملة الفعلية: المفعول به (نحن في المضارع)",
+    "video": "3aUA95Ikm6Y"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الجملة الفعلية: المفعول فيه",
+    "video": "YyvO--y6Ed8"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الحاسوب",
+    "video": "xkca3XcV3cQ"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الذي والتي",
+    "video": "f9I6vHX-v2U"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الشدة",
+    "video": "XJnL4G3JNfE"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الضمائر المتصلة",
+    "video": "3ziqEnEncUo"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الطبيعة في بلادي",
+    "video": "VFKShH1LZOY"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "العائلة الجزائرية أيام الثورة",
+    "video": "HOBwapIj2Yk"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "العدو المدرسي",
+    "video": "sYl3QtKqb6U"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الملابس التقليدية",
+    "video": "4JEki3t-5Oc"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "النداء: يا، أيها، أيتها",
+    "video": "1mFUxXAoJ1Q"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "النفي بـ «لا» و«لم»",
+    "video": "VmunyeoH7tY"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الهاتف",
+    "video": "nmg0mAR50uU"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "اليوم نعود إلى المدرسة",
+    "video": "BWNKRHv1Jb0"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "اليوم ننظف بيتنا",
+    "video": "kW65Op0XGoE"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "انتهت العطلة",
+    "video": "u4QQ082vr7I"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "بحث في الإنترنت",
+    "video": "OqG6cGFJNMI"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "بيئة سليمة",
+    "video": "4WWjS8Ho8tw"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "بين المدينة والريف",
+    "video": "hR9YuVuqwLE"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "توازن الغذاء",
+    "video": "CXiWJ5Q3xUk"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "جرة من الفخار",
+    "video": "6rqZ4pBu8AI"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "جني الزيتون",
+    "video": "9vupIL1Gk1w"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "جولة في أرجاء المدينة",
+    "video": "whW0w0ybsyA"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حروف الجر: الكاف، الباء، اللام مع الـ",
+    "video": "SSrkxXLWF7o"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حروف العطف",
+    "video": "uiu17AZGEDE"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حصة في المذياع",
+    "video": "Zvvd_ZPW_Fo"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حصتي المفضلة",
+    "video": "VyEeqpNXwOA"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "رحلة إلى تيكجدة",
+    "video": "TobozAEIXbQ"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "رحلة سنونوة",
+    "video": "-KM-IIBoqHs"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "زفاف أختي",
+    "video": "u__wJ0z9xQ4"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "زيارة المتحف",
+    "video": "k5CZEZJ9DRU"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "سد بني هارون",
+    "video": "EvUBPnOiYME"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "صحة الفم والأسنان",
+    "video": "GDFUBIjl3a8"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "صحتي في غذائي",
+    "video": "VAaN_AX455E"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "صديقي الحاسوب",
+    "video": "NV4mBrgtgO8"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "ضمائر الغائب في الماضي",
+    "video": "0PzKLG-V7uc"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "ضمائر الغائب مع المضارع",
+    "video": "E9HeX6FydbY"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "ضمائر المتكلم: أنا، نحن مع الماضي",
+    "video": "d1fyNuQrkDw"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "ضمائر المخاطب مع الأمر",
+    "video": "F81orVDSvuc"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "ضمائر المخاطب مع النهي",
+    "video": "McGbf63jq9g"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "ضمائر المخاطب: أنتما، أنتم، أنتن مع الماضي",
+    "video": "ZJS_Xyu5Foc"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "ضمائر المخاطب: أنتما، أنتم، أنتن مع المضارع",
+    "video": "ZJS_Xyu5Foc"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "ضمائر المخاطب: أنتَ، أنتِ مع الماضي",
+    "video": "ZJS_Xyu5Foc"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "ضمائر المخاطب: أنتَ، أنتِ مع المضارع",
+    "video": "zYtxBGjte7k"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "طاعة الوالدين",
+    "video": "cSL6UnJT_0c"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "عائلتي تحتفل بالاستقلال",
+    "video": "FW8eVqBy0As"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "عيد الزربية",
+    "video": "k7VI29uzg4M"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "عيد الفطر",
+    "video": "ofqkK7qnbOo"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "فطور الصباح",
+    "video": "TkVTCCYA8xE"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "في القسم",
+    "video": "buY7wa6IR-c"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "في المحلات الكبرى",
+    "video": "FBVEnznEpy4"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "في حديقة التسلية",
+    "video": "ke6lS1W_z6U"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "في ساحة المدرسة",
+    "video": "M0qmOzozb8s"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "لا أبذر الماء",
+    "video": "A_tceZGgvQQ"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "مباراة حاسمة",
+    "video": "UuXgCPvYtjs"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "مدرستي",
+    "video": "aUiUmMjIbQE"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "مع معلمتي",
+    "video": "kOgmOvZol78"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "مفاجأة سارة",
+    "video": "kRPkA_fzJeY"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "من خيرات الريف",
+    "video": "f9QSufXNgU8"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "موعد الاستراحة",
+    "video": "DEK7RuQng9g"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "هل يمكننا العيش بلا مسكن؟",
+    "video": "WtubNmetTYc"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "همزة الوصل والقطع",
+    "video": "ssU8D5BKoAk"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "هوايتي المفضلة",
+    "video": "uj3gTmyFcyc"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "واحة ساحرة",
+    "video": "VVfmIvbjnH8"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "وجبة الصباح",
+    "video": "UVagrH0tQpU"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "يا النداء",
+    "video": "1mFUxXAoJ1Q"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "يوم بلا سيارات",
+    "video": "HCh5uNJoBFs"
+   },
+   {
+    "subject": "art",
+    "lesson": "أحسب وألون",
+    "video": "sScgmEqFqmo"
+   },
+   {
+    "subject": "art",
+    "lesson": "أصوات من البيئة المحيطة",
+    "video": "CWzep3aUptY"
+   },
+   {
+    "subject": "art",
+    "lesson": "الألوان الأساسية",
+    "video": "lnC1Ohff51c"
+   },
+   {
+    "subject": "art",
+    "lesson": "الألوان الثانوية",
+    "video": "E_RjNVdUrZg"
+   },
+   {
+    "subject": "art",
+    "lesson": "التركيب المتناظر",
+    "video": "mBunFOAL8Ig"
+   },
+   {
+    "subject": "art",
+    "lesson": "الخامات المسترجعة",
+    "video": "ztiGYXpr_NQ"
+   },
+   {
+    "subject": "art",
+    "lesson": "النشيد الوطني (المقطع الثاني)",
+    "video": "pD357_3iBqg"
+   },
+   {
+    "subject": "art",
+    "lesson": "تقنيات خامات الرسم والتلوين",
+    "video": "ZZjm0ZmZJpw"
+   },
+   {
+    "subject": "art",
+    "lesson": "خامات الرسم والتلوين",
+    "video": "YPcGZdGcNos"
+   },
+   {
+    "subject": "civic",
+    "lesson": "آداب الحوار",
+    "video": "MbU7i2NGAkY"
+   },
+   {
+    "subject": "civic",
+    "lesson": "أتحاور مع غيري",
+    "video": "ge-j23MX8hk"
+   },
+   {
+    "subject": "civic",
+    "lesson": "أتضامن مع جاري",
+    "video": "CztQuh4qGNQ"
+   },
+   {
+    "subject": "civic",
+    "lesson": "أتقن عملي",
+    "video": "oqj7XO9jKv4"
+   },
+   {
+    "subject": "civic",
+    "lesson": "أطيع المسنين وأحترمهم",
+    "video": "xP9YHsjtEoA"
+   },
+   {
+    "subject": "civic",
+    "lesson": "أقبل الرأي الآخر",
+    "video": "UAyWXlCi3hg"
+   },
+   {
+    "subject": "civic",
+    "lesson": "أقرأ البطاقة الغذائية",
+    "video": "kU7KTNKKTOA"
+   },
+   {
+    "subject": "civic",
+    "lesson": "أنا تلميذ مطيع",
+    "video": "VNt1mWRRZ_Y"
+   },
+   {
+    "subject": "civic",
+    "lesson": "أنا نظيف",
+    "video": "NRlPLa46uu0"
+   },
+   {
+    "subject": "civic",
+    "lesson": "أنظم أوقات راحتي",
+    "video": "gnmgU9TyVKM"
+   },
+   {
+    "subject": "civic",
+    "lesson": "الحديقة العامة",
+    "video": "rQkrQpuzKIE"
+   },
+   {
+    "subject": "civic",
+    "lesson": "الحق في الراحة",
+    "video": "LJZEVjZIfEU"
+   },
+   {
+    "subject": "civic",
+    "lesson": "الحق في اللعب والترفيه",
+    "video": "ZtFDqPuQlgQ"
+   },
+   {
+    "subject": "civic",
+    "lesson": "الشجرة صديقة الإنسان",
+    "video": "1pxZrhyDKYw"
+   },
+   {
+    "subject": "civic",
+    "lesson": "الماء ثروة",
+    "video": "K88kMWxILOs"
+   },
+   {
+    "subject": "civic",
+    "lesson": "الممتلكات الخاصة والممتلكات العامة",
+    "video": "XQGWPHAe6cc"
+   },
+   {
+    "subject": "civic",
+    "lesson": "تراثنا ملك للجميع",
+    "video": "3HJ_xD6-zkQ"
+   },
+   {
+    "subject": "civic",
+    "lesson": "من حقي أن أتعلم",
+    "video": "hKBPwvt3nj8"
+   },
+   {
+    "subject": "civic",
+    "lesson": "من واجبي الانضباط",
+    "video": "jaj0Dw-gTxI"
+   },
+   {
+    "subject": "civic",
+    "lesson": "نظافة الغذاء",
+    "video": "WgqyZpRbuDI"
+   },
+   {
+    "subject": "civic",
+    "lesson": "نظافة المحيط",
+    "video": "CD0ykNPQ4-o"
+   },
+   {
+    "subject": "civic",
+    "lesson": "نظافة المدرسة",
+    "video": "ZvdKWpSmsCU"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "أتعلم الصلاة",
+    "video": "WNsY8yEO1H0"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "أتعلم الوضوء",
+    "video": "sf4zjHoyA3E"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "أحفظ الأمانة",
+    "video": "l3xdrMiQKFU"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "أصلي خمس صلوات في اليوم",
+    "video": "D6wL8paIYf8"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "الإسلام يحث على العلم",
+    "video": "MYkz0weWLsg"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "الصدق في القول",
+    "video": "tci71wACpNs"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "الصلاة ركن من أركان الإسلام",
+    "video": "JgHUDVXXMpk"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "الله الخالق الرازق",
+    "video": "9KWIB2DTN28"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "الله الواحد القهار",
+    "video": "1jhzFyx0B3M"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "الوضوء عبادة",
+    "video": "WXyIZHUhpiQ"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "زيارة الأقارب",
+    "video": "PQnt7VtRM0Q"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "سورة العصر",
+    "video": "OaSIVASOExg"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "سورة الفيل",
+    "video": "2nRvgZLESrE"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "سورة الكافرون",
+    "video": "dQZdtPgaPU0"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "سورة الماعون",
+    "video": "CgTNHAW_zYA"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "سورة المسد",
+    "video": "fVq9VjU_KBo"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "سورة قريش",
+    "video": "EbK9Lx8NoDk"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "فضل العلم",
+    "video": "A11THlqB7nM"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "من آداب المسجد (1)",
+    "video": "-z4n28IDhPY"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "من آداب المسجد (2)",
+    "video": "3_GcYQXEeoc"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "من أركان الإيمان 1",
+    "video": "GLHu-b32IQY"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "من أركان الإيمان 2",
+    "video": "alTwYOrA9NY"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "مولد الرسول صلى الله عليه وسلم",
+    "video": "GWBUXHwcQ5g"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "نسب وطفولة الرسول صلى الله عليه وسلم",
+    "video": "ibNjg0D_j7I"
+   },
+   {
+    "subject": "math",
+    "lesson": "إتمام شكل بالتناظر المحوري على مرصوفة",
+    "video": "SgbYQ7sdpbw"
+   },
+   {
+    "subject": "math",
+    "lesson": "إتمام عدد إلى العشرة الموالية",
+    "video": "s6ZsktHJgUs"
+   },
+   {
+    "subject": "math",
+    "lesson": "استخراج معطيات (1)",
+    "video": "DuD7yGjGZuE"
+   },
+   {
+    "subject": "math",
+    "lesson": "استخراج معطيات (2)",
+    "video": "fLPd8k3CDLY"
+   },
+   {
+    "subject": "math",
+    "lesson": "استعمال مرصوفة",
+    "video": "Z6ncBtljuzo"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد إلى 69",
+    "video": "yes12VzHzZ4"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد إلى 99",
+    "video": "m-qsBV-GRtw"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد من 70 إلى 99",
+    "video": "ge4SI9a08Qw"
+   },
+   {
+    "subject": "math",
+    "lesson": "التعرف على استقامية أشياء",
+    "video": "Q6KddnQbBgE"
+   },
+   {
+    "subject": "math",
+    "lesson": "التعرف على استقامية نقط",
+    "video": "zb3hS8ptEEA"
+   },
+   {
+    "subject": "math",
+    "lesson": "التعرف على الزاوية القائمة",
+    "video": "fwx4VEfc73o"
+   },
+   {
+    "subject": "math",
+    "lesson": "التعرف على المضلعات",
+    "video": "FN6C3IboV6A"
+   },
+   {
+    "subject": "math",
+    "lesson": "التعرف على بعض المجسمات (1)",
+    "video": "4fp43FWYnJc"
+   },
+   {
+    "subject": "math",
+    "lesson": "التعرف على بعض المجسمات (2)",
+    "video": "RuTqz0Nc2vc"
+   },
+   {
+    "subject": "math",
+    "lesson": "التعرف على شكل مستوٍ",
+    "video": "hHSn3C4AOVM"
+   },
+   {
+    "subject": "math",
+    "lesson": "التعرف على محور تناظر شكل",
+    "video": "-8sIoakrhcI"
+   },
+   {
+    "subject": "math",
+    "lesson": "التمثيل البياني",
+    "video": "KMl_dwhDpFI"
+   },
+   {
+    "subject": "math",
+    "lesson": "الجدول ذو المدخلين",
+    "video": "15Ado5X_R2g"
+   },
+   {
+    "subject": "math",
+    "lesson": "الجمع بالاحتفاظ (وضع العملية)",
+    "video": "6MUS5cAXMRU"
+   },
+   {
+    "subject": "math",
+    "lesson": "الجمع دون احتفاظ (وضع العملية)",
+    "video": "G35UugwhdXk"
+   },
+   {
+    "subject": "math",
+    "lesson": "الحاسبة (1)",
+    "video": "k0h51sXLolk"
+   },
+   {
+    "subject": "math",
+    "lesson": "الحاسبة (2)",
+    "video": "dSQW3PQB0YM"
+   },
+   {
+    "subject": "math",
+    "lesson": "الرزنامة",
+    "video": "B3RNafuHGo0"
+   },
+   {
+    "subject": "math",
+    "lesson": "الساعة (تحديد أوقات)",
+    "video": "p22mJtnnIpY"
+   },
+   {
+    "subject": "math",
+    "lesson": "الضرب في مضاعفات 10",
+    "video": "-SKoMG48lXI"
+   },
+   {
+    "subject": "math",
+    "lesson": "الضعف والنصف",
+    "video": "tGDuUFBMXb8"
+   },
+   {
+    "subject": "math",
+    "lesson": "العدد 100",
+    "video": "Jf5r82t2qCk"
+   },
+   {
+    "subject": "math",
+    "lesson": "العملة (الدينار الجزائري)",
+    "video": "2MOdF8FvVrU"
+   },
+   {
+    "subject": "math",
+    "lesson": "الوحدات والعشرات في الأعداد إلى 69",
+    "video": "k3pn-L-VPcc"
+   },
+   {
+    "subject": "math",
+    "lesson": "تعيين مواقع في الفضاء",
+    "video": "HyVUnPV6Fjw"
+   },
+   {
+    "subject": "math",
+    "lesson": "تفكيك جمعي للأعداد إلى 69",
+    "video": "dufOhCArQ34"
+   },
+   {
+    "subject": "math",
+    "lesson": "تكبير رسم على مرصوفة",
+    "video": "Qxvy9zpBZhM"
+   },
+   {
+    "subject": "math",
+    "lesson": "جدول الضرب في 10",
+    "video": "B6IUl1LArnA"
+   },
+   {
+    "subject": "math",
+    "lesson": "جدول الضرب في 3 وفي 4",
+    "video": "pitfDoMD14A"
+   },
+   {
+    "subject": "math",
+    "lesson": "جدول الضرب في 5",
+    "video": "DbmXZLsVEjw"
+   },
+   {
+    "subject": "math",
+    "lesson": "جمع عددين",
+    "video": "CNgO_ylZadU"
+   },
+   {
+    "subject": "math",
+    "lesson": "جمع وطرح كميات صغيرة — استعمال الرمزين «+» و«-»",
+    "video": "tzC5GMSrjik"
+   },
+   {
+    "subject": "math",
+    "lesson": "رسم أو إتمام شكل هندسي",
+    "video": "m__KagCGdHw"
+   },
+   {
+    "subject": "math",
+    "lesson": "شريط الأعداد الأصغر من 100",
+    "video": "qLs3OM4QTtU"
+   },
+   {
+    "subject": "math",
+    "lesson": "ضرب عدد ذي رقمين في عدد ذي رقم واحد",
+    "video": "ddCXsanxJPU"
+   },
+   {
+    "subject": "math",
+    "lesson": "ضرب عدد ذي رقمين في عدد ذي رقم واحد (وضع العملية)",
+    "video": "OMpTF9JEcpk"
+   },
+   {
+    "subject": "math",
+    "lesson": "ضرب عددين (1)",
+    "video": "huVr1Pfxr6g"
+   },
+   {
+    "subject": "math",
+    "lesson": "ضرب عددين (2)",
+    "video": "I6Xc8agnxrc"
+   },
+   {
+    "subject": "math",
+    "lesson": "ضرب عددين (3)",
+    "video": "PuNNk_Vf3sk"
+   },
+   {
+    "subject": "math",
+    "lesson": "ضرب عددين — بين التعبير اللغوي والترميز",
+    "video": "9y1PSRXFySo"
+   },
+   {
+    "subject": "math",
+    "lesson": "طرح عدد ذي رقمين",
+    "video": "yZs6yIbvKUI"
+   },
+   {
+    "subject": "math",
+    "lesson": "عدّ كميات صغيرة",
+    "video": "quMNd0Kl_wM"
+   },
+   {
+    "subject": "math",
+    "lesson": "قياس أطوال (1)",
+    "video": "AjIzQI4dgdk"
+   },
+   {
+    "subject": "math",
+    "lesson": "قياس أطوال (2)",
+    "video": "WDSzGY7m13k"
+   },
+   {
+    "subject": "math",
+    "lesson": "قياس أطوال (3)",
+    "video": "fQOFfqJHK5I"
+   },
+   {
+    "subject": "math",
+    "lesson": "قياس كتل",
+    "video": "iRs-rVPINfs"
+   },
+   {
+    "subject": "math",
+    "lesson": "قياس مدد",
+    "video": "RNqUrnvSgSI"
+   },
+   {
+    "subject": "math",
+    "lesson": "متتالية الأعداد إلى 199",
+    "video": "2p8kSJUJoTk"
+   },
+   {
+    "subject": "math",
+    "lesson": "متتالية الأعداد إلى 999 (1)",
+    "video": "VheKB7y4S10"
+   },
+   {
+    "subject": "math",
+    "lesson": "متتالية الأعداد إلى 999 (2)",
+    "video": "4zaGewj4Nik"
+   },
+   {
+    "subject": "math",
+    "lesson": "متتالية الأعداد إلى 999 (3)",
+    "video": "CCJrYCZWMv0"
+   },
+   {
+    "subject": "math",
+    "lesson": "متتالية الأعداد إلى 999 (4)",
+    "video": "w6icUvP4qzs"
+   },
+   {
+    "subject": "math",
+    "lesson": "متتالية الأعداد من 0 إلى 29",
+    "video": "5AGhLRaGfjU"
+   },
+   {
+    "subject": "math",
+    "lesson": "مشكلات جمعية",
+    "video": "vzHxkeBX0JQ"
+   },
+   {
+    "subject": "math",
+    "lesson": "مشكلات جمعية أو طرحية",
+    "video": "v7VJse7GpRE"
+   },
+   {
+    "subject": "math",
+    "lesson": "مشكلات ضربية",
+    "video": "GfdBkqTXgrI"
+   },
+   {
+    "subject": "math",
+    "lesson": "مشكلات ضربية وجمعية وطرحية",
+    "video": "K000hl9B7PA"
+   },
+   {
+    "subject": "math",
+    "lesson": "مقارنة الأعداد من 0 إلى 29",
+    "video": "cIKWaSnQurw"
+   },
+   {
+    "subject": "math",
+    "lesson": "مقارنة كتل",
+    "video": "D5nKFSsCHFc"
+   },
+   {
+    "subject": "math",
+    "lesson": "مقارنة وقياس أطوال",
+    "video": "jQzj45oy2X4"
+   },
+   {
+    "subject": "math",
+    "lesson": "نقل رسم على مرصوفة",
+    "video": "cpCzMeuk0S4"
+   },
+   {
+    "subject": "math",
+    "lesson": "وضع عملية الطرح",
+    "video": "cTqUFiAihPI"
+   },
+   {
+    "subject": "math",
+    "lesson": "وضع عملية الطرح بالاستعارة",
+    "video": "YZcxNDvMgUo"
+   },
+   {
+    "subject": "math",
+    "lesson": "وضعيات جمعية و/أو طرحية",
+    "video": "TN6tA3x4iLI"
+   },
+   {
+    "subject": "science",
+    "lesson": "أجسام تطفو وأخرى تغوص",
+    "video": "isMSWKaSrsw"
+   },
+   {
+    "subject": "science",
+    "lesson": "أدوات الاستعمال البسيطة (1)",
+    "video": "B9IvrjLUkyk"
+   },
+   {
+    "subject": "science",
+    "lesson": "أدوات الاستعمال البسيطة (2)",
+    "video": "B9IvrjLUkyk"
+   },
+   {
+    "subject": "science",
+    "lesson": "أدوات قياس الزمن",
+    "video": "ZzCDm1XNc-Q"
+   },
+   {
+    "subject": "science",
+    "lesson": "أشياء مصنوعة بطي المادة (1)",
+    "video": "Pw0h6vHFzV4"
+   },
+   {
+    "subject": "science",
+    "lesson": "أشياء مصنوعة بطي المادة (2)",
+    "video": "4qTh2YuDxf4"
+   },
+   {
+    "subject": "science",
+    "lesson": "أنا أنمو وجسمي يتطور (1)",
+    "video": "_rzjxBvNOIM"
+   },
+   {
+    "subject": "science",
+    "lesson": "أنا أنمو وجسمي يتطور (2)",
+    "video": "QAjoznVproU"
+   },
+   {
+    "subject": "science",
+    "lesson": "التكاثر عند الحيوانات (1)",
+    "video": "5MnfMgudgKI"
+   },
+   {
+    "subject": "science",
+    "lesson": "التكاثر عند الحيوانات (2)",
+    "video": "RjO4t6e1WmI"
+   },
+   {
+    "subject": "science",
+    "lesson": "الحاجات الغذائية للنبات الأخضر",
+    "video": "qkwmMCGAZDU"
+   },
+   {
+    "subject": "science",
+    "lesson": "الحيوانات تتغذى",
+    "video": "hQaRHVMBPE8"
+   },
+   {
+    "subject": "science",
+    "lesson": "الزمن الذي يمر",
+    "video": "a-48icpg4AA"
+   },
+   {
+    "subject": "science",
+    "lesson": "النبات الأخضر يمتص الماء (1)",
+    "video": "XfpqfmBfL7c"
+   },
+   {
+    "subject": "science",
+    "lesson": "النبات الأخضر يمتص الماء (2)",
+    "video": "HS9Ggy212Lc"
+   },
+   {
+    "subject": "science",
+    "lesson": "الهواء موجود في محيطنا",
+    "video": "QwqIC_08OS0"
+   },
+   {
+    "subject": "science",
+    "lesson": "الهواء موجود في محيطي",
+    "video": "eBAVkQp6M9g"
+   },
+   {
+    "subject": "science",
+    "lesson": "بعض الأجسام تذوب في الماء",
+    "video": "xdcf4Xoc1ek"
+   },
+   {
+    "subject": "science",
+    "lesson": "تحولات المادة (1)",
+    "video": "gKa26hVlGgI"
+   },
+   {
+    "subject": "science",
+    "lesson": "تحولات المادة (2)",
+    "video": "c80Iq6UPFxQ"
+   },
+   {
+    "subject": "science",
+    "lesson": "تعاقب وتزامن الأحداث",
+    "video": "GGDHMJDWrts"
+   },
+   {
+    "subject": "science",
+    "lesson": "عائلة الحيوان",
+    "video": "5MnfMgudgKI"
+   },
+   {
+    "subject": "science",
+    "lesson": "كيف يتحصل الحيوان على غذائه؟",
+    "video": "iQie--PQyVk"
+   },
+   {
+    "subject": "science",
+    "lesson": "مشروع زراعة بذور (1)",
+    "video": "xFfOmMicZkE"
+   },
+   {
+    "subject": "science",
+    "lesson": "مشروع زراعة بذور (2)",
+    "video": "A5Oi2mpIWQM"
+   },
+   {
+    "subject": "science",
+    "lesson": "مشروع زراعة بذور (3)",
+    "video": "pj5J0fy6EjQ"
+   },
+   {
+    "subject": "science",
+    "lesson": "مظاهر التنفس",
+    "video": "ba9o0Qk23KM"
+   }
+  ],
+  "3": [
+   {
+    "subject": "arabic",
+    "lesson": "أسماء الإشارة",
+    "video": "g7qMq0TRtO0"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الإنتاج الكتابي: ترتيب جمل وكتابة فقرة",
+    "video": "YPVDr5fHcBA"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "التاء المربوطة والتاء المفتوحة",
+    "video": "2StopQn0mHs"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "التنوين",
+    "video": "tJ-2JCEujJY"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الجملة الاسمية والجملة الفعلية",
+    "video": "967R4SbG0YA"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الضمائر المنفصلة",
+    "video": "W02pQ94gfek"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الفعل والفاعل",
+    "video": "49x4OySU79E"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "اللام الشمسية واللام القمرية",
+    "video": "70wjYHVN0DI"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "المبتدأ والخبر",
+    "video": "967R4SbG0YA"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الهمزة في أول الكلمة",
+    "video": "ugwuYfnlaXM"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حروف الجر",
+    "video": "CI8gbxzzyhk"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "قراءة نص وفهمه",
+    "video": "dPo_nfEahDo"
+   },
+   {
+    "subject": "art",
+    "lesson": "الألوان الأساسية",
+    "video": "5jRkLamxZgU"
+   },
+   {
+    "subject": "civic",
+    "lesson": "المحافظة على البيئة والممتلكات العامة",
+    "video": "i-oAL1aDbHU"
+   },
+   {
+    "subject": "civic",
+    "lesson": "علم بلادي الجزائر ونشيدها",
+    "video": "uPvpe6nGcFc"
+   },
+   {
+    "subject": "english",
+    "lesson": "أفراد العائلة",
+    "video": "Qa5DpDIk7EQ"
+   },
+   {
+    "subject": "english",
+    "lesson": "الألوان والأرقام",
+    "video": "34V5oIulN_U"
+   },
+   {
+    "subject": "english",
+    "lesson": "التحية والتعارف",
+    "video": "zVFHtmRPrAE"
+   },
+   {
+    "subject": "english",
+    "lesson": "الحروف الإنجليزية",
+    "video": "Sg8HVAKOEcs"
+   },
+   {
+    "subject": "french",
+    "lesson": "الأعداد من 1 إلى 20",
+    "video": "L7xq6q9WASQ"
+   },
+   {
+    "subject": "french",
+    "lesson": "الألوان",
+    "video": "f57H7R4SKEE"
+   },
+   {
+    "subject": "french",
+    "lesson": "التحية وتقديم النفس",
+    "video": "FfnJEludMmY"
+   },
+   {
+    "subject": "french",
+    "lesson": "الحروف والأصوات",
+    "video": "QvZYYZgFuPo"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "أركان الإسلام الخمسة",
+    "video": "EDf7IGh0f24"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "الصلاة",
+    "video": "_Onmp3X7Oy8"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "الوضوء",
+    "video": "6GDCZ5RmhRE"
+   },
+   {
+    "subject": "islamic",
+    "lesson": "حفظ سورة قصيرة وشرحها",
+    "video": "gq6aM9VxVZY"
+   },
+   {
+    "subject": "math",
+    "lesson": "الآحاد والعشرات والمئات",
+    "video": "b-sOcUsPtw8"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأشكال المستوية: المربع والمستطيل والمثلث والدائرة",
+    "video": "WY9ApjraJ6U"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد الزوجية والفردية",
+    "video": "cZsiFrG19RA"
+   },
+   {
+    "subject": "math",
+    "lesson": "الجمع بالاحتفاظ",
+    "video": "fY7qPK5JF4I"
+   },
+   {
+    "subject": "math",
+    "lesson": "الجمع دون احتفاظ",
+    "video": "hGH0B3qyP6A"
+   },
+   {
+    "subject": "math",
+    "lesson": "الزاوية القائمة",
+    "video": "tvF9FB0ZMaM"
+   },
+   {
+    "subject": "math",
+    "lesson": "الطرح بالاستلاف",
+    "video": "f4iiD1biy0U"
+   },
+   {
+    "subject": "math",
+    "lesson": "الطرح دون استلاف",
+    "video": "LkKQx4i7-CA"
+   },
+   {
+    "subject": "math",
+    "lesson": "الكسور المتكافئة",
+    "video": "eqdlTO6NB8A"
+   },
+   {
+    "subject": "math",
+    "lesson": "النصف والربع",
+    "video": "Fb8dGZXdLcY"
+   },
+   {
+    "subject": "math",
+    "lesson": "جدول ضرب 2",
+    "video": "b8zuWUBBnVU"
+   },
+   {
+    "subject": "math",
+    "lesson": "جدول ضرب 3 و4",
+    "video": "Y9Nhv2INB48"
+   },
+   {
+    "subject": "math",
+    "lesson": "جدول ضرب 5 و10",
+    "video": "2xxrVZxUefc"
+   },
+   {
+    "subject": "math",
+    "lesson": "حل مسائل بالجمع والطرح",
+    "video": "AezbzCBna7k"
+   },
+   {
+    "subject": "math",
+    "lesson": "قراءة الأعداد وكتابتها إلى 999",
+    "video": "XDbeq4vXGz4"
+   },
+   {
+    "subject": "math",
+    "lesson": "قراءة الساعة والدقائق",
+    "video": "p9_mKjO1DX0"
+   },
+   {
+    "subject": "math",
+    "lesson": "قياس الأطوال: السنتيمتر والمتر",
+    "video": "k6RIQM7wFYA"
+   },
+   {
+    "subject": "math",
+    "lesson": "قياس السعات: اللتر",
+    "video": "hKX8IgnNE4k"
+   },
+   {
+    "subject": "math",
+    "lesson": "قياس الكتل: الغرام والكيلوغرام",
+    "video": "i1qE4oYTozw"
+   },
+   {
+    "subject": "math",
+    "lesson": "ما هو الكسر؟",
+    "video": "fdr90WtPMhw"
+   },
+   {
+    "subject": "math",
+    "lesson": "مراجعة: الأعداد والعمليات",
+    "video": "iSX0mSWa25Q"
+   },
+   {
+    "subject": "math",
+    "lesson": "مفهوم الضرب",
+    "video": "nC8sc5Hti1c"
+   },
+   {
+    "subject": "math",
+    "lesson": "مقارنة الأعداد وترتيبها",
+    "video": "xZffHrZ-pAA"
+   },
+   {
+    "subject": "math",
+    "lesson": "مقارنة الكسور",
+    "video": "XwMEMkbTado"
+   },
+   {
+    "subject": "science",
+    "lesson": "أجزاء النبتة ونموها",
+    "video": "pm9OZP0rSWE"
+   },
+   {
+    "subject": "science",
+    "lesson": "الحواس الخمس",
+    "video": "QwNt0HK1RKo"
+   },
+   {
+    "subject": "science",
+    "lesson": "الماء في حياتنا",
+    "video": "gQA6KtALhrA"
+   },
+   {
+    "subject": "science",
+    "lesson": "الهواء من حولنا",
+    "video": "Q6at0WkLZ-g"
+   },
+   {
+    "subject": "science",
+    "lesson": "حالات المادة الثلاث",
+    "video": "erMdF1-j3Uo"
+   },
+   {
+    "subject": "science",
+    "lesson": "حيوانات أليفة وحيوانات برية",
+    "video": "MkqlJ7QBWsU"
+   },
+   {
+    "subject": "sport",
+    "lesson": "ألعاب الكرة",
+    "video": "_zz0-jW7nCI"
+   },
+   {
+    "subject": "sport",
+    "lesson": "الجري والقفز",
+    "video": "FBy7Hk7XPYc"
+   }
+  ]
+ }
+}
