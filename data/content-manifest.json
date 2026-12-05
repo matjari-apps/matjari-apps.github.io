@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "facades": {
+    "qumashi": {
+      "version": 1,
+      "required": false,
+      "url": "https://matjari-apps.github.io/data/qumashi-v1.json"
+    },
+    "awladi": {
+      "version": 1,
+      "required": false,
+      "url": "https://matjari-apps.github.io/data/awladi-v1.json"
+    },
+    "matbakh": {
+      "version": 1,
+      "required": false,
+      "url": "https://matjari-apps.github.io/data/matbakh-v1.json"
+    }
+  }
+}
