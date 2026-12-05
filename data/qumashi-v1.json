@@ -1,0 +1,4081 @@
+{
+ "facade": "qumashi",
+ "version": 1,
+ "models": [
+  {
+   "id": "dz-gandoura-velvet",
+   "name": "قندورة مخملية مطرزة",
+   "style": "قندورة",
+   "query_style": "قندورة جزائرية",
+   "country": "dz",
+   "emoji": "👗",
+   "meters": 3.0,
+   "video_id": "6hkkdTDbCfQ",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "velvet": 98,
+    "satin": 84,
+    "crepe": 78,
+    "silk": 82,
+    "wool": 64
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-gandoura-cotton",
+   "name": "قندورة صيفية خفيفة",
+   "style": "قندورة",
+   "query_style": "قندورة جزائرية",
+   "country": "dz",
+   "emoji": "🌸",
+   "meters": 2.5,
+   "video_id": "qUOyeMYQs9M",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 88,
+    "crepe": 80,
+    "chiffon": 72
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "printed",
+    "plain"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "dz-gandoura-satin",
+   "name": "قندورة ساتان للمناسبات",
+   "style": "قندورة",
+   "query_style": "قندورة جزائرية",
+   "country": "dz",
+   "emoji": "✨",
+   "meters": 3.0,
+   "video_id": "iQ11axqhPQg",
+   "difficulty": "متوسطة",
+   "hours": 4,
+   "fabrics": {
+    "satin": 95,
+    "silk": 90,
+    "organza": 76,
+    "chiffon": 74
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-caftan",
+   "name": "قفطان جزائري مطرز بالذهبي",
+   "style": "قفطان جزائري",
+   "query_style": "قفطان جزائري",
+   "country": "dz",
+   "emoji": "👑",
+   "meters": 3.5,
+   "video_id": "oJT5PN2v2LY",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "satin": 92,
+    "silk": 90,
+    "velvet": 86,
+    "organza": 78
+   },
+   "weights": [
+    "medium",
+    "heavy"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-blouse-oranaise",
+   "name": "بلوزة وهرانية أنيقة",
+   "style": "بلوزة وهرانية",
+   "query_style": "بلوزة وهرانية",
+   "country": "dz",
+   "emoji": "🌺",
+   "meters": 2.0,
+   "video_id": "0HGa6GJNItk",
+   "difficulty": "متوسطة",
+   "hours": 4,
+   "fabrics": {
+    "lace": 90,
+    "chiffon": 86,
+    "satin": 82,
+    "organza": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-melhafa",
+   "name": "ملحفة تقليدية",
+   "style": "ملحفة",
+   "query_style": "ملحفة جزائرية",
+   "country": "dz",
+   "emoji": "🧕",
+   "meters": 4.0,
+   "video_id": "PpVAomHAkiQ",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "linen": 92,
+    "cotton": 90,
+    "crepe": 84,
+    "chiffon": 76
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-karako",
+   "name": "كاراكو عصري",
+   "style": "كاراكو",
+   "query_style": "كاراكو جزائري",
+   "country": "dz",
+   "emoji": "💃",
+   "meters": 2.5,
+   "video_id": "wH0COS7xDak",
+   "difficulty": "متقدمة",
+   "hours": 7,
+   "fabrics": {
+    "velvet": 94,
+    "satin": 80,
+    "silk": 78
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-jebba-fergani",
+   "name": "جبة فرقاني مطرزة",
+   "style": "جبة فرقاني",
+   "query_style": "جبة فرقاني",
+   "country": "dz",
+   "emoji": "🌷",
+   "meters": 3.0,
+   "video_id": "EooDPk05sfQ",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 86,
+    "cotton": 84,
+    "linen": 80,
+    "satin": 76
+   },
+   "weights": [
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "ma-takchita",
+   "name": "تكشيطة فاخرة",
+   "video_id": "VyH10ZIcQmk",
+   "style": "تكشيطة",
+   "query_style": "تكشيطة مغربية",
+   "country": "ma",
+   "emoji": "👑",
+   "meters": 4.0,
+   "difficulty": "متقدمة",
+   "hours": 9,
+   "fabrics": {
+    "satin": 94,
+    "silk": 92,
+    "organza": 84,
+    "velvet": 82
+   },
+   "weights": [
+    "medium",
+    "heavy"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "ma-caftan",
+   "name": "قفطان مغربي مطرز",
+   "style": "قفطان مغربي",
+   "query_style": "قفطان مغربي",
+   "country": "ma",
+   "emoji": "✨",
+   "meters": 3.5,
+   "video_id": "vw1q0WPBccU",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "velvet": 90,
+    "satin": 90,
+    "silk": 86,
+    "lace": 78
+   },
+   "weights": [
+    "medium",
+    "heavy"
+   ],
+   "patterns": [
+    "embroidered"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "ma-jalaba-summer",
+   "name": "جلابة مغربية صيفية",
+   "style": "جلابة مغربية",
+   "query_style": "جلابة مغربية",
+   "country": "ma",
+   "emoji": "🌸",
+   "meters": 3.0,
+   "video_id": "nufraaXxwdo",
+   "difficulty": "سهلة",
+   "hours": 4,
+   "fabrics": {
+    "cotton": 94,
+    "linen": 90,
+    "crepe": 82,
+    "denim": 76
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "ma-jalaba-winter",
+   "name": "جلابة مغربية شتوية",
+   "style": "جلابة مغربية",
+   "query_style": "جلابة مغربية شتوية",
+   "country": "ma",
+   "emoji": "🧥",
+   "meters": 3.0,
+   "video_id": "zUPm4Mpg0M0",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "wool": 95,
+    "denim": 78,
+    "velvet": 76
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "ma-takchita-chiffon",
+   "name": "تكشيطة شيفون خفيفة",
+   "hidden": true,
+   "style": "تكشيطة",
+   "query_style": "تكشيطة مغربية",
+   "country": "ma",
+   "emoji": "💐",
+   "meters": 3.5,
+   "difficulty": "متوسطة",
+   "hours": 6,
+   "fabrics": {
+    "chiffon": 92,
+    "organza": 88,
+    "lace": 82,
+    "silk": 80
+   },
+   "weights": [
+    "light"
+   ],
+   "patterns": [
+    "plain",
+    "embroidered"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "eg-jalabiya-cotton",
+   "name": "جلابية بلدي قطنية",
+   "style": "جلابية بلدي",
+   "query_style": "جلابية مصرية بلدي",
+   "country": "eg",
+   "emoji": "🌼",
+   "meters": 3.0,
+   "video_id": "chYQKiqIpKw",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 97,
+    "linen": 86,
+    "crepe": 78
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "printed",
+    "plain"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "eg-jalabiya-embroidered",
+   "name": "جلابية بلدي مطرزة",
+   "hidden": true,
+   "style": "جلابية بلدي",
+   "query_style": "جلابية مصرية مطرزة",
+   "country": "eg",
+   "emoji": "🌺",
+   "meters": 3.0,
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "cotton": 88,
+    "linen": 84,
+    "crepe": 86,
+    "satin": 74
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "embroidered"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "eg-soiree-satin",
+   "name": "فستان سواريه ساتان",
+   "style": "فستان سواريه",
+   "query_style": "فستان سواريه",
+   "country": "eg",
+   "emoji": "💃",
+   "meters": 3.0,
+   "video_id": "0S-i5hqmYYY",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "satin": 97,
+    "silk": 90,
+    "organza": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "eg-soiree-lace",
+   "name": "فستان سواريه دانتيل",
+   "style": "فستان سواريه",
+   "query_style": "فستان سواريه دانتيل",
+   "country": "eg",
+   "emoji": "🌹",
+   "meters": 2.5,
+   "video_id": "MqVekPqrtkI",
+   "difficulty": "متقدمة",
+   "hours": 7,
+   "fabrics": {
+    "lace": 95,
+    "chiffon": 84,
+    "satin": 82,
+    "organza": 86
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "eg-soiree-chiffon",
+   "name": "فستان سواريه شيفون",
+   "style": "فستان سواريه",
+   "query_style": "فستان سواريه شيفون",
+   "country": "eg",
+   "emoji": "🦋",
+   "meters": 3.5,
+   "video_id": "mHGAAxHT7nI",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "chiffon": 94,
+    "organza": 86,
+    "silk": 82
+   },
+   "weights": [
+    "light"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "gulf-abaya-classic",
+   "name": "عباية سوداء كلاسيكية",
+   "style": "عباية",
+   "query_style": "عباية خليجية",
+   "country": "gulf",
+   "emoji": "🖤",
+   "meters": 3.5,
+   "video_id": "3Eb7Pd0eH_Y",
+   "difficulty": "سهلة",
+   "hours": 4,
+   "fabrics": {
+    "crepe": 96,
+    "chiffon": 80,
+    "satin": 72
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "gulf-abaya-embroidered",
+   "name": "عباية مطرزة فاخرة",
+   "hidden": true,
+   "style": "عباية",
+   "query_style": "عباية خليجية مطرزة",
+   "country": "gulf",
+   "emoji": "✨",
+   "meters": 3.5,
+   "difficulty": "متوسطة",
+   "hours": 6,
+   "fabrics": {
+    "crepe": 92,
+    "lace": 84,
+    "satin": 80,
+    "organza": 76
+   },
+   "weights": [
+    "medium"
+   ],
+   "patterns": [
+    "embroidered"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "gulf-abaya-chiffon",
+   "name": "عباية شيفون صيفية",
+   "style": "عباية",
+   "query_style": "عباية شيفون",
+   "country": "gulf",
+   "emoji": "🌙",
+   "meters": 3.5,
+   "video_id": "Q9lABNTb86w",
+   "difficulty": "سهلة",
+   "hours": 4,
+   "fabrics": {
+    "chiffon": 93,
+    "crepe": 86,
+    "organza": 78
+   },
+   "weights": [
+    "light"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "gulf-daraa",
+   "name": "دراعة بيتية مريحة",
+   "hidden": true,
+   "style": "دراعة",
+   "query_style": "دراعة خليجية",
+   "country": "gulf",
+   "emoji": "🏠",
+   "meters": 3.0,
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 95,
+    "linen": 84,
+    "crepe": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "printed",
+    "plain"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "gulf-evening-satin",
+   "name": "فستان سهرة ساتان",
+   "style": "فستان سهرة",
+   "query_style": "فستان سهرة ساتان",
+   "country": "gulf",
+   "emoji": "💎",
+   "meters": 3.0,
+   "video_id": "XMhhbXtI2pE",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "satin": 98,
+    "silk": 92,
+    "organza": 82,
+    "lace": 78
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "gulf-evening-velvet",
+   "name": "فستان سهرة مخملي",
+   "style": "فستان سهرة",
+   "query_style": "فستان سهرة مخمل",
+   "country": "gulf",
+   "emoji": "🍷",
+   "meters": 3.0,
+   "video_id": "u3L-P_WPUmM",
+   "difficulty": "متوسطة",
+   "hours": 6,
+   "fabrics": {
+    "velvet": 96,
+    "satin": 82,
+    "lace": 76
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "embroidered"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-abaya-embroidered",
+   "name": "عباية شامية مطرزة",
+   "hidden": true,
+   "style": "عباية شامية",
+   "query_style": "عباية شامية مطرزة",
+   "country": "levant",
+   "emoji": "🕊️",
+   "meters": 3.5,
+   "difficulty": "متوسطة",
+   "hours": 6,
+   "fabrics": {
+    "crepe": 90,
+    "cotton": 82,
+    "linen": 80,
+    "lace": 78
+   },
+   "weights": [
+    "medium"
+   ],
+   "patterns": [
+    "embroidered"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-abaya-plain",
+   "name": "عباية شامية سادة",
+   "style": "عباية شامية",
+   "query_style": "عباية شامية",
+   "country": "levant",
+   "emoji": "🌿",
+   "meters": 3.5,
+   "video_id": "v3s4Di3aKtU",
+   "difficulty": "سهلة",
+   "hours": 4,
+   "fabrics": {
+    "crepe": 93,
+    "cotton": 84,
+    "chiffon": 78
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-dress-embroidered",
+   "name": "فستان شامي مطرز",
+   "style": "فستان",
+   "query_style": "فستان شامي مطرز",
+   "country": "levant",
+   "emoji": "🌹",
+   "meters": 3.0,
+   "video_id": "euIQXKCG0Sc",
+   "difficulty": "متوسطة",
+   "hours": 6,
+   "fabrics": {
+    "cotton": 86,
+    "linen": 84,
+    "crepe": 88,
+    "satin": 76
+   },
+   "weights": [
+    "medium"
+   ],
+   "patterns": [
+    "embroidered"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-dress-summer",
+   "name": "فستان صيفي خفيف",
+   "style": "فستان",
+   "query_style": "فستان صيفي",
+   "country": "levant",
+   "emoji": "☀️",
+   "meters": 2.5,
+   "video_id": "EMDAALQtJdA",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 93,
+    "linen": 90,
+    "chiffon": 84,
+    "crepe": 80
+   },
+   "weights": [
+    "light"
+   ],
+   "patterns": [
+    "printed",
+    "plain"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "levant-dress-evening",
+   "name": "فستان سهرة أنيق",
+   "style": "فستان",
+   "query_style": "فستان سهرة",
+   "country": "levant",
+   "emoji": "🌙",
+   "meters": 3.0,
+   "video_id": "7wetHD4UTQE",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "satin": 94,
+    "silk": 88,
+    "chiffon": 82,
+    "lace": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-gandoura-fetla",
+   "name": "قندورة الفتلة للعروس",
+   "style": "قندورة",
+   "query_style": "قندورة جزائرية",
+   "country": "dz",
+   "emoji": "🌸",
+   "meters": 3.0,
+   "video_id": "pobnw8kTTnI",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "velvet": 96,
+    "satin": 88
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-gandoura-daily",
+   "name": "قندورة بيتية يومية",
+   "style": "قندورة",
+   "query_style": "قندورة جزائرية",
+   "country": "dz",
+   "emoji": "🌸",
+   "meters": 3.0,
+   "video_id": "58nG6ylM4vo",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "crepe": 88,
+    "linen": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "dz-jebba-kabyle",
+   "name": "جبة قبائلية",
+   "style": "جبة فرقاني",
+   "query_style": "جبة قبائلية",
+   "country": "dz",
+   "emoji": "🌷",
+   "meters": 3.0,
+   "video_id": "EaRbgDL0abk",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "cotton": 96,
+    "satin": 88,
+    "linen": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-melhafa-chaoui",
+   "name": "ملحفة شاوية",
+   "style": "ملحفة",
+   "query_style": "ملحفة جزائرية",
+   "country": "dz",
+   "emoji": "🧕",
+   "meters": 4.0,
+   "video_id": "CRaN2CKo5QA",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "crepe": 88,
+    "linen": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "dz-evening-dress",
+   "name": "فستان سهرة للمناسبات",
+   "style": "قفطان جزائري",
+   "query_style": "فستان سهرة جزائرية",
+   "country": "dz",
+   "emoji": "💃",
+   "meters": 3.0,
+   "video_id": "7wetHD4UTQE",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "satin": 96,
+    "lace": 88,
+    "silk": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-haik",
+   "name": "حايك جزائري",
+   "hidden": true,
+   "style": "ملحفة",
+   "query_style": "حايك جزائري",
+   "country": "dz",
+   "emoji": "🧕",
+   "meters": 3.5,
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "wool": 96,
+    "cotton": 88,
+    "velvet": 80
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-burnoose",
+   "name": "برنوس نسائي",
+   "hidden": true,
+   "style": "كاراكو",
+   "query_style": "برنوس جزائري",
+   "country": "dz",
+   "emoji": "🧥",
+   "meters": 3.0,
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "wool": 96,
+    "velvet": 88
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "ma-caftan-randa",
+   "name": "قفطان بالراندة",
+   "style": "قفطان مغربي",
+   "query_style": "قفطان مغربي مغربية",
+   "country": "ma",
+   "emoji": "✨",
+   "meters": 3.5,
+   "video_id": "4jrYNZkWKtc",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "crepe": 96,
+    "satin": 88,
+    "cotton": 80
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "ma-caftan-sfifa",
+   "name": "قفطان بالصفيفة والعقاد",
+   "style": "قفطان مغربي",
+   "query_style": "قفطان مغربي مغربية",
+   "country": "ma",
+   "emoji": "✨",
+   "meters": 3.5,
+   "video_id": "2-9UfczDlcw",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "satin": 96,
+    "silk": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "ma-jalaba-randa",
+   "name": "جلابة بالراندة",
+   "style": "جلابة مغربية",
+   "query_style": "جلابة مغربية مغربية",
+   "country": "ma",
+   "emoji": "🌸",
+   "meters": 3.0,
+   "video_id": "NY1rCiQ7f4A",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 96,
+    "cotton": 88
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "ma-jalaba-chiffon",
+   "name": "جلابة شيفون صيفية",
+   "style": "جلابة مغربية",
+   "query_style": "جلابة مغربية مغربية",
+   "country": "ma",
+   "emoji": "🌸",
+   "meters": 3.0,
+   "video_id": "JQJb-NRgdeE",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "chiffon": 96,
+    "organza": 80
+   },
+   "weights": [
+    "light"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "ma-abaya",
+   "name": "عباية مغربية",
+   "style": "جلابة مغربية",
+   "query_style": "عباية مغربية مغربية",
+   "country": "ma",
+   "emoji": "🌙",
+   "meters": 3.5,
+   "video_id": "aR4Ie_f22PI",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "crepe": 96,
+    "chiffon": 88,
+    "cotton": 80
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "ma-gandoura",
+   "name": "كندورة مغربية بيتية",
+   "style": "جلابة مغربية",
+   "query_style": "كندورة مغربية",
+   "country": "ma",
+   "emoji": "🌼",
+   "meters": 2.5,
+   "video_id": "C6krikpPq38",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "crepe": 88,
+    "linen": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "ma-melhafa",
+   "name": "ملحفة مغربية صحراوية",
+   "style": "جلابة مغربية",
+   "query_style": "ملحفة مغربية",
+   "country": "ma",
+   "emoji": "🧕",
+   "meters": 4.0,
+   "video_id": "tQO1OXQJDOo",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "ma-takchita-wedding",
+   "name": "تكشيطة عروس فاخرة بالمضمة",
+   "hidden": true,
+   "style": "تكشيطة",
+   "query_style": "تكشيطة مغربية",
+   "country": "ma",
+   "emoji": "👑",
+   "meters": 4.0,
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "satin": 96,
+    "organza": 88,
+    "silk": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "ma-caftan-velvet",
+   "name": "قفطان مخمل شتوي",
+   "hidden": true,
+   "style": "قفطان مغربي",
+   "query_style": "قفطان مغربي مغربية",
+   "country": "ma",
+   "emoji": "✨",
+   "meters": 3.5,
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "velvet": 96,
+    "satin": 80
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "ma-farajia",
+   "name": "فرجية مغربية فوق القفطان",
+   "hidden": true,
+   "style": "قفطان مغربي",
+   "query_style": "فرجية مغربية",
+   "country": "ma",
+   "emoji": "🧥",
+   "meters": 3.0,
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "velvet": 96,
+    "satin": 88
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "eg-jalabiya-fallahi",
+   "name": "جلابية فلاحي",
+   "style": "جلابية بلدي",
+   "query_style": "جلابية مصرية بلدي",
+   "country": "eg",
+   "emoji": "🌼",
+   "meters": 3.0,
+   "video_id": "spMvQaiXl-0",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "eg-jalabiya-velvet",
+   "name": "جلابية مخمل شتوية",
+   "style": "جلابية بلدي",
+   "query_style": "جلابية مصرية بلدي",
+   "country": "eg",
+   "emoji": "🌼",
+   "meters": 3.0,
+   "video_id": "W1uUkiCWnLE",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "velvet": 96,
+    "satin": 80
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "eg-jalabiya-linen",
+   "name": "جلابية كتان صيفية",
+   "style": "جلابية بلدي",
+   "query_style": "جلابية مصرية بلدي",
+   "country": "eg",
+   "emoji": "🌼",
+   "meters": 3.0,
+   "video_id": "Fzl_3FlHpxA",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "linen": 96,
+    "cotton": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "eg-abaya-reception",
+   "name": "عباية استقبال",
+   "style": "جلابية بلدي",
+   "query_style": "عباية مصرية للاستقبال",
+   "country": "eg",
+   "emoji": "🏠",
+   "meters": 3.5,
+   "video_id": "Y8z6CaM88Xk",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 96,
+    "chiffon": 88,
+    "cotton": 80
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "eg-abaya-black",
+   "name": "عباية سوداء للخروج",
+   "style": "جلابية بلدي",
+   "query_style": "عباية مصرية",
+   "country": "eg",
+   "emoji": "🖤",
+   "meters": 3.5,
+   "video_id": "0-WOCGzalHg",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 96,
+    "cotton": 80
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "eg-dress-engagement",
+   "name": "فستان خطوبة",
+   "style": "فستان سواريه",
+   "query_style": "فستان سواريه مصرية",
+   "country": "eg",
+   "emoji": "💃",
+   "meters": 3.0,
+   "video_id": "ri3EyRsCfms",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "satin": 96,
+    "organza": 88,
+    "silk": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "eg-dress-simple",
+   "name": "فستان خروج بسيط",
+   "style": "فستان سواريه",
+   "query_style": "فستان مصري بسيط",
+   "country": "eg",
+   "emoji": "👗",
+   "meters": 2.5,
+   "video_id": "Nfj8yE_abRU",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "crepe": 96,
+    "cotton": 88
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "eg-jalabiya-saidi",
+   "name": "جلابية صعيدي",
+   "hidden": true,
+   "style": "جلابية بلدي",
+   "query_style": "جلابية مصرية بلدي",
+   "country": "eg",
+   "emoji": "🌼",
+   "meters": 3.0,
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "eg-jalabiya-sinai",
+   "name": "جلابية سيناوية مطرزة",
+   "hidden": true,
+   "style": "جلابية بلدي",
+   "query_style": "جلابية مصرية بلدي",
+   "country": "eg",
+   "emoji": "🌼",
+   "meters": 3.0,
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "eg-thobe",
+   "name": "توب مصري تراثي",
+   "hidden": true,
+   "style": "جلابية بلدي",
+   "query_style": "توب مصري",
+   "country": "eg",
+   "emoji": "🌺",
+   "meters": 3.0,
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "cotton": 96,
+    "lace": 88,
+    "linen": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "gulf-abaya-bishet",
+   "name": "عباية بشت",
+   "style": "عباية",
+   "query_style": "عباية خليجية",
+   "country": "gulf",
+   "emoji": "🖤",
+   "meters": 3.5,
+   "video_id": "P8GPgttzGk0",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 96,
+    "cotton": 80
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "gulf-abaya-farasha",
+   "name": "عباية فراشة",
+   "style": "عباية",
+   "query_style": "عباية خليجية",
+   "country": "gulf",
+   "emoji": "🖤",
+   "meters": 3.5,
+   "video_id": "SfiM6eRkkPo",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "crepe": 96,
+    "chiffon": 88,
+    "cotton": 80
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "gulf-abaya-kalosh",
+   "name": "عباية كلوش",
+   "style": "عباية",
+   "query_style": "عباية خليجية",
+   "country": "gulf",
+   "emoji": "🖤",
+   "meters": 3.5,
+   "video_id": "4Cn-kAw-Gog",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "crepe": 96,
+    "cotton": 80
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "gulf-abaya-colored",
+   "name": "عباية ملونة",
+   "style": "عباية",
+   "query_style": "عباية خليجية",
+   "country": "gulf",
+   "emoji": "🖤",
+   "meters": 3.5,
+   "video_id": "eJZVtUmAVM0",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "crepe": 96,
+    "linen": 88,
+    "cotton": 80
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "gulf-bisht-women",
+   "name": "بشت نسائي",
+   "style": "عباية",
+   "query_style": "بشت خليجي",
+   "country": "gulf",
+   "emoji": "🧥",
+   "meters": 3.0,
+   "video_id": "sUjiGwZkLuk",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "wool": 96,
+    "crepe": 88,
+    "velvet": 80
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "gulf-mukhawara",
+   "name": "مخورة إماراتية",
+   "style": "دراعة",
+   "query_style": "مخورة خليجية",
+   "country": "gulf",
+   "emoji": "🏠",
+   "meters": 3.0,
+   "video_id": "0AA_QzI-BxQ",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "gulf-jalabiya-reception",
+   "name": "جلابية استقبال خليجية",
+   "style": "دراعة",
+   "query_style": "جلابية خليجية",
+   "country": "gulf",
+   "emoji": "🌼",
+   "meters": 3.0,
+   "video_id": "tYVRyIE6e_o",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 96,
+    "chiffon": 88,
+    "cotton": 80
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "gulf-thobe-nashl",
+   "name": "ثوب نشل خليجي",
+   "hidden": true,
+   "style": "فستان سهرة",
+   "query_style": "ثوب نشل خليجي",
+   "country": "gulf",
+   "emoji": "👑",
+   "meters": 3.5,
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "chiffon": 96,
+    "organza": 80
+   },
+   "weights": [
+    "light"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "gulf-evening-chiffon",
+   "name": "فستان سهرة شيفون",
+   "hidden": true,
+   "style": "فستان سهرة",
+   "query_style": "فستان سهرة خليجية",
+   "country": "gulf",
+   "emoji": "💃",
+   "meters": 3.0,
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "chiffon": 96,
+    "organza": 80
+   },
+   "weights": [
+    "light"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-abaya-winter",
+   "name": "عباية شتوية صوف",
+   "style": "عباية شامية",
+   "query_style": "عباية شامية شامية",
+   "country": "levant",
+   "emoji": "🕊️",
+   "meters": 3.5,
+   "video_id": "TOOjZBw2Krw",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "wool": 96,
+    "velvet": 80
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-dress-velvet",
+   "name": "فستان مخمل شتوي",
+   "style": "فستان",
+   "query_style": "فستان شامية",
+   "country": "levant",
+   "emoji": "👗",
+   "meters": 2.5,
+   "video_id": "_acXWcQqEac",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "velvet": 96,
+    "satin": 80
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-dress-mahjaba",
+   "name": "فستان محجبات واسع",
+   "style": "فستان",
+   "query_style": "فستان شامية",
+   "country": "levant",
+   "emoji": "👗",
+   "meters": 2.5,
+   "video_id": "VlRY_ZVAU5w",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "crepe": 96,
+    "cotton": 80
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "levant-jalabiya-home",
+   "name": "جلابية بيتية شامية",
+   "style": "فستان",
+   "query_style": "جلابية شامية",
+   "country": "levant",
+   "emoji": "🌼",
+   "meters": 3.0,
+   "video_id": "chYQKiqIpKw",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "levant-dress-engagement",
+   "name": "فستان خطوبة",
+   "style": "فستان",
+   "query_style": "فستان شامية",
+   "country": "levant",
+   "emoji": "👗",
+   "meters": 2.5,
+   "video_id": "uI-jDCHhalM",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "satin": 96,
+    "lace": 88,
+    "silk": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-skirt-blouse",
+   "name": "طقم تنورة وبلوزة",
+   "style": "فستان",
+   "query_style": "طقم شامية",
+   "country": "levant",
+   "emoji": "👚",
+   "meters": 2.5,
+   "video_id": "m2tIJZWLeWE",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 96,
+    "cotton": 88
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-thobe-palestinian",
+   "name": "ثوب فلسطيني مطرز",
+   "hidden": true,
+   "style": "فستان",
+   "query_style": "ثوب شامي مطرز",
+   "country": "levant",
+   "emoji": "🌹",
+   "meters": 3.5,
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "linen": 96,
+    "cotton": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-thobe-jordanian",
+   "name": "ثوب أردني (مدرقة)",
+   "hidden": true,
+   "style": "فستان",
+   "query_style": "ثوب شامي مطرز",
+   "country": "levant",
+   "emoji": "🌹",
+   "meters": 3.5,
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 80
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-daraa",
+   "name": "دراعة شامية",
+   "hidden": true,
+   "style": "فستان",
+   "query_style": "دراعة شامية",
+   "country": "levant",
+   "emoji": "🏠",
+   "meters": 3.0,
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "crepe": 96,
+    "cotton": 88
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "levant-abaya-open",
+   "name": "عباية مفتوحة",
+   "hidden": true,
+   "style": "عباية شامية",
+   "query_style": "عباية شامية شامية",
+   "country": "levant",
+   "emoji": "🕊️",
+   "meters": 3.5,
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "crepe": 96,
+    "chiffon": 88,
+    "cotton": 80
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-blouse-tlemcen",
+   "name": "بلوزة المنصوج التلمسانية",
+   "style": "بلوزة وهرانية",
+   "query_style": "بلوزة المنصوج التلمسانية",
+   "country": "dz",
+   "emoji": "👗",
+   "meters": 2.5,
+   "video_id": "NL29ow1A-JQ",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "satin": 96,
+    "lace": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-serwal",
+   "name": "سروال تقليدي جزائري (مدوّر)",
+   "style": "ملحفة",
+   "query_style": "سروال تقليدي جزائري (مدوّر)",
+   "country": "dz",
+   "emoji": "👖",
+   "meters": 1.5,
+   "video_id": "r-oyjeKiLbE",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "crepe": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "dz-pyjama",
+   "name": "بيجامة نسائية قطنية",
+   "style": "ملحفة",
+   "query_style": "بيجامة نسائية قطنية",
+   "country": "dz",
+   "emoji": "🌙",
+   "meters": 2.5,
+   "video_id": "eX_2aG9CKKs",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "dz-abaya",
+   "name": "عباية جزائرية واسعة",
+   "style": "قفطان جزائري",
+   "query_style": "عباية جزائرية واسعة",
+   "country": "dz",
+   "emoji": "🧕",
+   "meters": 3.0,
+   "video_id": "-uLuK4Fx_Po",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 96,
+    "chiffon": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-gandoura-lace",
+   "name": "قندورة بالدانتيل للمناسبات",
+   "style": "قندورة",
+   "query_style": "قندورة بالدانتيل للمناسبات",
+   "country": "dz",
+   "emoji": "👗",
+   "meters": 3.0,
+   "video_id": "oUqU6h0Wrak",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "lace": 96,
+    "satin": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "ma-jalaba-hood",
+   "name": "جلابة مغربية بالقب (الهودي)",
+   "style": "جلابة مغربية",
+   "query_style": "جلابة مغربية بالقب (الهودي)",
+   "country": "ma",
+   "emoji": "🧥",
+   "meters": 3.0,
+   "video_id": "7Z8_qDLnC8s",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "cotton": 96,
+    "crepe": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "ma-serwal-qandrissi",
+   "name": "سروال قندريسي مغربي",
+   "style": "جلابة مغربية",
+   "query_style": "سروال قندريسي مغربي",
+   "country": "ma",
+   "emoji": "👖",
+   "meters": 1.5,
+   "video_id": "NeFi6k38ddg",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "ma-qamija",
+   "name": "قميجة مغربية",
+   "style": "قفطان مغربي",
+   "query_style": "قميجة مغربية",
+   "country": "ma",
+   "emoji": "👗",
+   "meters": 2.0,
+   "video_id": "nEBMTXtFrPw",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "crepe": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "ma-caftan-crepe",
+   "name": "قفطان كريب بسيط",
+   "style": "قفطان مغربي",
+   "query_style": "قفطان كريب بسيط",
+   "country": "ma",
+   "emoji": "✨",
+   "meters": 3.0,
+   "video_id": "t1nEIYkf1Wc",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "ma-pyjama",
+   "name": "بيجامة نسائية مغربية",
+   "style": "جلابة مغربية",
+   "query_style": "بيجامة نسائية مغربية",
+   "lang": "non_ar",
+   "country": "ma",
+   "emoji": "🌙",
+   "meters": 2.5,
+   "video_id": "bBXlGmxJzPU",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "satin": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "eg-isdal",
+   "name": "إسدال صلاة",
+   "style": "جلابية بلدي",
+   "query_style": "إسدال صلاة",
+   "country": "eg",
+   "emoji": "🧕",
+   "meters": 3.0,
+   "video_id": "L0yytvfL_Ns",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "crepe": 96,
+    "cotton": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "eg-pyjama",
+   "name": "بيجامة نسائية مصرية",
+   "style": "جلابية بلدي",
+   "query_style": "بيجامة نسائية مصرية",
+   "country": "eg",
+   "emoji": "🌙",
+   "meters": 2.5,
+   "video_id": "R17SW0knFu8",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "eg-nightgown",
+   "name": "قميص نوم قطني",
+   "style": "جلابية بلدي",
+   "query_style": "قميص نوم قطني",
+   "country": "eg",
+   "emoji": "🌙",
+   "meters": 2.0,
+   "video_id": "lDpFvDQmD9I",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "lace": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "eg-soiree-short",
+   "name": "فستان سواريه قصير",
+   "style": "فستان سواريه",
+   "query_style": "فستان سواريه قصير",
+   "country": "eg",
+   "emoji": "💃",
+   "meters": 2.0,
+   "video_id": "Ruine8D0Xuk",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "satin": 96,
+    "chiffon": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "eg-dress-cotton",
+   "name": "فستان قطني صيفي للخروج",
+   "style": "فستان سواريه",
+   "query_style": "فستان قطني صيفي للخروج",
+   "country": "eg",
+   "emoji": "👗",
+   "meters": 2.5,
+   "video_id": "A1CXIHkHvb0",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "eg-tunic",
+   "name": "تونك نسائي واسع",
+   "style": "جلابية بلدي",
+   "query_style": "تونك نسائي واسع",
+   "country": "eg",
+   "emoji": "👗",
+   "meters": 2.0,
+   "video_id": "hcMh69pV_Wo",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "crepe": 96,
+    "cotton": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "gulf-abaya-head",
+   "name": "عباية رأس خليجية",
+   "style": "عباية",
+   "query_style": "عباية رأس خليجية",
+   "country": "gulf",
+   "emoji": "🧕",
+   "meters": 3.5,
+   "video_id": "6axpoMCAifQ",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "gulf-abaya-work",
+   "name": "عباية دوام عملية بجيوب",
+   "style": "عباية",
+   "query_style": "عباية دوام عملية بجيوب",
+   "country": "gulf",
+   "emoji": "🧕",
+   "meters": 3.0,
+   "video_id": "996zTIOyKhU",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 96,
+    "linen": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "gulf-daraa-reception",
+   "name": "دراعة استقبال مطرزة",
+   "style": "دراعة",
+   "query_style": "دراعة استقبال مطرزة",
+   "country": "gulf",
+   "emoji": "👗",
+   "meters": 3.0,
+   "video_id": "YPg8XzpXu80",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "chiffon": 96,
+    "crepe": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "gulf-daraa-velvet",
+   "name": "دراعة مخمل شتوية",
+   "style": "دراعة",
+   "query_style": "دراعة مخمل شتوية",
+   "country": "gulf",
+   "emoji": "👗",
+   "meters": 3.0,
+   "video_id": "kLuOGVeXtSU",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "velvet": 96
+   },
+   "weights": [
+    "medium",
+    "heavy"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "gulf-evening-sequin",
+   "name": "فستان سهرة بالترتر",
+   "style": "فستان سهرة",
+   "query_style": "فستان سهرة بالترتر",
+   "country": "gulf",
+   "emoji": "💃",
+   "meters": 3.0,
+   "video_id": "PErjrNaeiwY",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "satin": 96,
+    "chiffon": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-palazzo",
+   "name": "بنطلون بالازو واسع",
+   "style": "فستان",
+   "query_style": "بنطلون بالازو واسع",
+   "country": "levant",
+   "emoji": "👖",
+   "meters": 1.5,
+   "video_id": "xhoB78HOZ38",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "crepe": 96,
+    "chiffon": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-blouse-satin",
+   "name": "بلوزة ساتان للسهرات",
+   "style": "فستان",
+   "query_style": "بلوزة ساتان للسهرات",
+   "country": "levant",
+   "emoji": "👗",
+   "meters": 1.5,
+   "video_id": "uEvPqvUyysw",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "satin": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-jilbab",
+   "name": "جلباب شامي للخروج",
+   "style": "عباية شامية",
+   "query_style": "جلباب شامي للخروج",
+   "country": "levant",
+   "emoji": "🧕",
+   "meters": 3.5,
+   "video_id": "qTKwFnfNwfM",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-dress-brocade",
+   "name": "فستان بروكار دمشقي",
+   "style": "فستان",
+   "query_style": "فستان بروكار دمشقي",
+   "country": "levant",
+   "emoji": "👗",
+   "meters": 3.0,
+   "video_id": "TcjQaRax2VM",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "satin": 96,
+    "silk": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-skirt-cloche",
+   "name": "تنورة كلوش",
+   "style": "فستان",
+   "query_style": "تنورة كلوش",
+   "country": "levant",
+   "emoji": "👗",
+   "meters": 2.0,
+   "video_id": "IqZoJ-ChGf8",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "crepe": 96,
+    "cotton": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-abaya-buttoned",
+   "name": "عباية بأزرار أمامية",
+   "style": "عباية شامية",
+   "query_style": "عباية بأزرار أمامية",
+   "country": "levant",
+   "emoji": "🧕",
+   "meters": 3.0,
+   "video_id": "_JGg3hEuSEg",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "crepe": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "levant-pyjama",
+   "name": "بيجامة نسائية شامية",
+   "style": "عباية شامية",
+   "query_style": "بيجامة نسائية شامية",
+   "lang": "non_ar",
+   "country": "levant",
+   "emoji": "🌙",
+   "meters": 2.5,
+   "video_id": "YUYxiKKEvQU",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "satin": 96,
+    "cotton": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "kids-dress-girl",
+   "name": "فستان بناتي بفيونكة",
+   "style": "يومي",
+   "query_style": "فستان بناتي بفيونكة",
+   "category": "kids",
+   "lang": "non_ar",
+   "country": "dz",
+   "emoji": "👧",
+   "meters": 1.5,
+   "video_id": "wa7OkSb3wCY",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "kids-school-smock",
+   "name": "مريلة مدرسة (طبلية)",
+   "style": "مدرسي",
+   "query_style": "مريلة مدرسة (طبلية)",
+   "category": "kids",
+   "country": "dz",
+   "emoji": "🎒",
+   "meters": 1.5,
+   "video_id": "m0XA2HGO62Y",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "kids-set-girl",
+   "name": "طقم بناتي (بلوزة وبنطلون)",
+   "style": "شتوي",
+   "query_style": "طقم بناتي (بلوزة وبنطلون)",
+   "category": "kids",
+   "country": "dz",
+   "emoji": "👧",
+   "meters": 1.5,
+   "video_id": "qmATRqR5a5c",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "kids-baby-dress",
+   "name": "فستان رضيعة",
+   "style": "مواليد",
+   "query_style": "فستان رضيعة",
+   "category": "kids",
+   "lang": "non_ar",
+   "country": "dz",
+   "emoji": "🍼",
+   "meters": 1.0,
+   "video_id": "UiWhfx4Zzvg",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "kids-pyjama",
+   "name": "بيجامة أطفال",
+   "style": "صيفي",
+   "query_style": "بيجامة أطفال",
+   "category": "kids",
+   "country": "dz",
+   "emoji": "🌙",
+   "meters": 1.5,
+   "video_id": "WuxQw36fgPw",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "kids-party-dress",
+   "name": "فستان عيد بناتي منفوش بالتول",
+   "style": "سهرة",
+   "query_style": "فستان عيد بناتي منفوش بالتول",
+   "category": "kids",
+   "country": "dz",
+   "emoji": "👸",
+   "meters": 2.0,
+   "video_id": "ZyKaA8F5bOQ",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "chiffon": 96,
+    "organza": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "kids-newborn-set",
+   "name": "طقم مواليد (بربتوز وسالوبيت)",
+   "style": "مواليد",
+   "query_style": "طقم مواليد (بربتوز وسالوبيت)",
+   "category": "kids",
+   "lang": "non_ar",
+   "country": "dz",
+   "emoji": "🍼",
+   "meters": 1.0,
+   "video_id": "rcCN1Uzjv60",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "kids-tulle-skirt",
+   "name": "تنورة بناتي بالتول",
+   "style": "مناسبات",
+   "query_style": "تنورة بناتي بالتول",
+   "category": "kids",
+   "country": "dz",
+   "emoji": "👧",
+   "meters": 1.0,
+   "video_id": "C8ef_SeyArI",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "organza": 96,
+    "chiffon": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "kids-overall",
+   "name": "سالوبيت أطفال",
+   "style": "رضيع",
+   "query_style": "سالوبيت أطفال",
+   "category": "kids",
+   "country": "dz",
+   "emoji": "👶",
+   "meters": 1.0,
+   "video_id": "DPdWlo5T7As",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "home-curtain-kitchen",
+   "name": "ستارة مطبخ قصيرة",
+   "style": "قصيرة",
+   "query_style": "ستارة مطبخ قصيرة",
+   "category": "home",
+   "country": "dz",
+   "emoji": "🪟",
+   "meters": 1.5,
+   "video_id": "B6GaOis2g70",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "home-cushion-zip",
+   "name": "غطاء خدادية بسوستة",
+   "style": "بسوستة",
+   "query_style": "غطاء خدادية بسوستة",
+   "category": "home",
+   "lang": "non_ar",
+   "country": "dz",
+   "emoji": "🛋️",
+   "meters": 0.5,
+   "video_id": "x6Anag2atZ8",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "home-fitted-sheet",
+   "name": "ملاية سرير بأستك (مطاط)",
+   "style": "بأستك",
+   "query_style": "ملاية سرير بأستك (مطاط)",
+   "category": "home",
+   "country": "dz",
+   "emoji": "🛏️",
+   "meters": 2.5,
+   "video_id": "tUkH7Qru1Zg",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "home-sheet-set",
+   "name": "طقم ملايات سرير",
+   "style": "طقم بأستك",
+   "query_style": "طقم ملايات سرير",
+   "category": "home",
+   "country": "dz",
+   "emoji": "🛏️",
+   "meters": 5.0,
+   "video_id": "LaeAdNzxTU8",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "home-table-runner",
+   "name": "مفرش طاولة (رانر)",
+   "style": "مرقّع",
+   "query_style": "مفرش طاولة (رانر)",
+   "category": "home",
+   "country": "dz",
+   "emoji": "🍽️",
+   "meters": 1.0,
+   "video_id": "S7CAiXMgXJ0",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "linen": 96,
+    "cotton": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "home-sofa-cover",
+   "name": "غطاء كنبة (أنتريه)",
+   "style": "ليكرا",
+   "query_style": "غطاء كنبة (أنتريه)",
+   "category": "home",
+   "country": "dz",
+   "emoji": "🛋️",
+   "meters": 6.0,
+   "video_id": "2YHTy1UQzlE",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "cotton": 96,
+    "crepe": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "home-apron",
+   "name": "مريلة مطبخ",
+   "style": "بجيوب",
+   "query_style": "مريلة مطبخ",
+   "category": "home",
+   "country": "dz",
+   "emoji": "👩‍🍳",
+   "meters": 1.0,
+   "video_id": "Ktc7R2JVSOA",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "home-tote-bag",
+   "name": "حقيبة قماش (توت باق)",
+   "style": "توت",
+   "query_style": "حقيبة قماش (توت باق)",
+   "category": "home",
+   "country": "dz",
+   "emoji": "👜",
+   "meters": 0.5,
+   "video_id": "b2hyYDeM-6Q",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "linen": 96,
+    "cotton": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "home-cushion-envelope",
+   "name": "غطاء خدادية بظرف",
+   "style": "ظرف",
+   "query_style": "غطاء خدادية بظرف",
+   "category": "home",
+   "country": "dz",
+   "emoji": "🛋️",
+   "meters": 0.5,
+   "video_id": "nqgYyA6IXQs",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "occasion-mermaid",
+   "name": "فستان سهرة حورية",
+   "style": "حورية",
+   "query_style": "فستان سهرة حورية",
+   "category": "occasion",
+   "lang": "non_ar",
+   "country": "dz",
+   "emoji": "🧜‍♀️",
+   "meters": 3.0,
+   "video_id": "KiJura7kM2g",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "satin": 96,
+    "chiffon": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "occasion-ballgown",
+   "name": "فستان سهرة منفوش (أميرة)",
+   "style": "منفوش",
+   "query_style": "فستان سهرة منفوش (أميرة)",
+   "category": "occasion",
+   "country": "dz",
+   "emoji": "👸",
+   "meters": 4.0,
+   "video_id": "L9KJUnnrZPg",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "organza": 96,
+    "satin": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "occasion-jumpsuit",
+   "name": "جمبسوت سهرة",
+   "style": "جمبسوت",
+   "query_style": "جمبسوت سهرة",
+   "category": "occasion",
+   "country": "dz",
+   "emoji": "👗",
+   "meters": 2.5,
+   "video_id": "jt2Tb9HEiS8",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 96,
+    "satin": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "occasion-wrap-dress",
+   "name": "فستان سهرة لف",
+   "style": "لف",
+   "query_style": "فستان سهرة لف",
+   "category": "occasion",
+   "country": "dz",
+   "emoji": "👗",
+   "meters": 2.5,
+   "video_id": "6qibU4vzg8g",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "satin": 96,
+    "crepe": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "occasion-hijab-gown",
+   "name": "فستان سهرة للمحجبات بأكمام",
+   "style": "محجبات",
+   "query_style": "فستان سهرة للمحجبات بأكمام",
+   "category": "occasion",
+   "country": "dz",
+   "emoji": "🧕",
+   "meters": 3.0,
+   "video_id": "bGuprohmU_M",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "satin": 96,
+    "crepe": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "occasion-henna",
+   "name": "قفطان ليلة الحنة",
+   "style": "قفطان",
+   "query_style": "قفطان ليلة الحنة",
+   "category": "occasion",
+   "country": "dz",
+   "emoji": "✨",
+   "meters": 3.5,
+   "video_id": "NR0-UVT0h9g",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "satin": 96,
+    "velvet": 88
+   },
+   "weights": [
+    "medium",
+    "heavy"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "occasion-graduation",
+   "name": "فستان تخرج",
+   "style": "تخرج",
+   "query_style": "فستان تخرج",
+   "category": "occasion",
+   "lang": "non_ar",
+   "country": "dz",
+   "emoji": "🎓",
+   "meters": 2.5,
+   "video_id": "fpPlQMdGm3c",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 96,
+    "satin": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "occasion-draped-satin",
+   "name": "فستان ساتان بدرابيه",
+   "style": "درابيه",
+   "query_style": "فستان ساتان بدرابيه",
+   "category": "occasion",
+   "country": "dz",
+   "emoji": "💃",
+   "meters": 2.5,
+   "video_id": "g9BCFKDriD4",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "satin": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-melhafa-sahraoui",
+   "name": "ملحفة صحراوية جزائرية",
+   "style": "ملحفة",
+   "query_style": "ملحفة صحراوية جزائرية",
+   "country": "dz",
+   "emoji": "🧕",
+   "meters": 4.0,
+   "video_id": "LouhAf0Esk4",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "linen": 92,
+    "cotton": 90,
+    "crepe": 84,
+    "chiffon": 76
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-gandoura-annabi",
+   "name": "قندورة عنابية",
+   "style": "قندورة",
+   "query_style": "قندورة عنابية",
+   "country": "dz",
+   "emoji": "👗",
+   "meters": 3.0,
+   "video_id": "4_zIfjBEhJM",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "velvet": 96,
+    "satin": 88
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "dz-gandoura-constantine",
+   "name": "قندورة قسنطينية",
+   "style": "قندورة",
+   "query_style": "قندورة قسنطينية",
+   "country": "dz",
+   "emoji": "👗",
+   "meters": 3.0,
+   "video_id": "6-Upgk32eas",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "velvet": 96,
+    "satin": 88
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "ma-caftan-short",
+   "name": "قفطان مغربي قصير عصري",
+   "style": "قفطان مغربي",
+   "query_style": "قفطان مغربي قصير",
+   "country": "ma",
+   "emoji": "✨",
+   "meters": 3.0,
+   "video_id": "7VNm_n3HIRI",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 96,
+    "satin": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "ma-gandoura-randa",
+   "name": "كندورة مغربية بالراندة",
+   "style": "جلابة مغربية",
+   "query_style": "كندورة مغربية بالراندة",
+   "country": "ma",
+   "emoji": "🌼",
+   "meters": 2.5,
+   "video_id": "TFngYYEq84k",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 96,
+    "cotton": 88
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "ma-takchita-velvet",
+   "name": "تكشيطة مخمل شتوية",
+   "style": "تكشيطة",
+   "query_style": "تكشيطة مخمل شتوية",
+   "country": "ma",
+   "emoji": "👑",
+   "meters": 4.0,
+   "video_id": "biTVdJcwO94",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "velvet": 96,
+    "satin": 88
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "eg-jalabiya-nubian",
+   "name": "جلابية نوبية ملونة",
+   "style": "جلابية بلدي",
+   "query_style": "جلابية نوبية ملونة",
+   "country": "eg",
+   "emoji": "🌼",
+   "meters": 3.0,
+   "video_id": "0IIZ-oIu-fo",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "gulf-jalabiya-kuwaiti",
+   "name": "جلابية كويتية مطرزة",
+   "style": "دراعة",
+   "query_style": "جلابية كويتية مطرزة",
+   "country": "gulf",
+   "emoji": "🌼",
+   "meters": 3.0,
+   "video_id": "ST0MNtDpraU",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "crepe": 96,
+    "chiffon": 88
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "gulf-jalabiya-ramadan",
+   "name": "جلابية رمضان خليجية",
+   "style": "دراعة",
+   "query_style": "جلابية رمضان خليجية",
+   "country": "gulf",
+   "emoji": "🌼",
+   "meters": 3.0,
+   "video_id": "N8e0yjSeKJQ",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "gulf-abaya-sport",
+   "name": "عباية رياضية (سبور)",
+   "style": "عباية",
+   "query_style": "عباية رياضية (سبور)",
+   "country": "gulf",
+   "emoji": "🧕",
+   "meters": 3.5,
+   "video_id": "PYLiMWwpFTg",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "crepe": 96,
+    "cotton": 88
+   },
+   "weights": [
+    "medium",
+    "light"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "kids-gargeean-dress",
+   "name": "فستان قرقيعان بناتي",
+   "style": "مناسبات",
+   "query_style": "فستان قرقيعان بناتي",
+   "category": "kids",
+   "country": "dz",
+   "emoji": "👧",
+   "meters": 1.5,
+   "video_id": "yW8_TG2Y4gc",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "chiffon": 96,
+    "organza": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "kids-boy-set",
+   "name": "طقم أولاد للعيد",
+   "style": "عيد",
+   "query_style": "طقم أولاد للعيد",
+   "category": "kids",
+   "country": "dz",
+   "emoji": "👦",
+   "meters": 1.5,
+   "video_id": "TPzdK1ITv-Q",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "kids-girls-abaya",
+   "name": "عباية بنات صغيرات",
+   "style": "عباية",
+   "query_style": "عباية بنات صغيرات",
+   "category": "kids",
+   "country": "dz",
+   "emoji": "👧",
+   "meters": 1.5,
+   "video_id": "_cekmGR7fD0",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "crepe": 96,
+    "chiffon": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "kids-boys-thobe",
+   "name": "ثوب / دشداشة أطفال",
+   "style": "يومي",
+   "query_style": "ثوب / دشداشة أطفال",
+   "category": "kids",
+   "country": "dz",
+   "emoji": "👦",
+   "meters": 1.5,
+   "video_id": "OU8x12Psxd0",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "kids-girls-jalabiya",
+   "name": "جلابة بناتي للعيد",
+   "style": "عيد",
+   "query_style": "جلابة بناتي للعيد",
+   "category": "kids",
+   "country": "dz",
+   "emoji": "👧",
+   "meters": 1.5,
+   "video_id": "Zgk88MptCfc",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "crepe": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "kids-winter-coat",
+   "name": "معطف / مانطو بناتي شتوي",
+   "style": "شتوي",
+   "query_style": "معطف / مانطو بناتي شتوي",
+   "category": "kids",
+   "country": "dz",
+   "emoji": "🧥",
+   "meters": 2.0,
+   "video_id": "aM63tfOdztw",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "wool": 96,
+    "velvet": 88
+   },
+   "weights": [
+    "heavy",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "kids-baby-romper",
+   "name": "سالوبيت رضيع (بربتوز)",
+   "style": "رضيع",
+   "query_style": "سالوبيت رضيع (بربتوز)",
+   "category": "kids",
+   "country": "dz",
+   "emoji": "👶",
+   "meters": 1.0,
+   "video_id": "dCxVLU0TOYE",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "kids-formal-jacket",
+   "name": "جاكيت بدلة أطفال رسمي",
+   "style": "رسمي",
+   "query_style": "جاكيت بدلة أطفال رسمي",
+   "category": "kids",
+   "country": "dz",
+   "emoji": "🧥",
+   "meters": 1.0,
+   "video_id": "CqXCMTpObWo",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "wool": 96,
+    "satin": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "home-curtain-eyelet",
+   "name": "ستارة بحلقات معدنية",
+   "style": "حلقات",
+   "query_style": "ستارة بحلقات معدنية",
+   "category": "home",
+   "country": "dz",
+   "emoji": "🪟",
+   "meters": 2.5,
+   "video_id": "0t4qEw8jto4",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "home-duvet-cover",
+   "name": "غطاء لحاف بسوستة",
+   "style": "بسوسة",
+   "query_style": "غطاء لحاف بسوستة",
+   "category": "home",
+   "country": "dz",
+   "emoji": "🛏️",
+   "meters": 2.5,
+   "video_id": "duhOg7AvII0",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "home-blackout-curtain",
+   "name": "ستارة بلاك أوت",
+   "style": "تعتيم",
+   "query_style": "ستارة بلاك أوت",
+   "category": "home",
+   "country": "dz",
+   "emoji": "🪟",
+   "meters": 2.5,
+   "video_id": "73ZbMwN2JXI",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "home-mattress-protector",
+   "name": "غطاء مرتبة واقي للماء",
+   "style": "واقي",
+   "query_style": "غطاء مرتبة واقي للماء",
+   "category": "home",
+   "country": "dz",
+   "emoji": "🛏️",
+   "meters": 2.5,
+   "video_id": "ae9l5-q9UpY",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "home-ruffle-cushion",
+   "name": "وسادة / مخدة بالكشكشة",
+   "style": "كشكشة",
+   "query_style": "وسادة / مخدة بالكشكشة",
+   "category": "home",
+   "country": "dz",
+   "emoji": "🛋️",
+   "meters": 0.5,
+   "video_id": "oxJpbWMwpAM",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "home-bedspread",
+   "name": "مفرش / غطاء سرير",
+   "style": "سرير",
+   "query_style": "مفرش / غطاء سرير",
+   "category": "home",
+   "country": "dz",
+   "emoji": "🛏️",
+   "meters": 2.5,
+   "video_id": "EPp_LqRKT20",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "home-fabric-organizer",
+   "name": "منظمات قماشية",
+   "style": "تنظيم",
+   "query_style": "منظمات قماشية",
+   "category": "home",
+   "country": "dz",
+   "emoji": "🧺",
+   "meters": 1.0,
+   "video_id": "a26OWnsWstE",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96,
+    "linen": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "home-washing-cover",
+   "name": "غطاء غسالة",
+   "style": "غطاء",
+   "query_style": "غطاء غسالة",
+   "category": "home",
+   "country": "dz",
+   "emoji": "🧺",
+   "meters": 1.5,
+   "video_id": "3tjO4X2AuhI",
+   "difficulty": "سهلة",
+   "hours": 3,
+   "fabrics": {
+    "cotton": 96
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": true
+  },
+  {
+   "id": "occasion-engagement",
+   "name": "فستان خطوبة فاخر",
+   "style": "خطوبة",
+   "query_style": "فستان خطوبة فاخر",
+   "category": "occasion",
+   "country": "dz",
+   "emoji": "💃",
+   "meters": 3.0,
+   "video_id": "a2pHHMpYPPI",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "satin": 96,
+    "organza": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "occasion-mother-of-bride",
+   "name": "فستان والدة العروس",
+   "style": "أم العروس",
+   "query_style": "فستان والدة العروس",
+   "category": "occasion",
+   "country": "dz",
+   "emoji": "👗",
+   "meters": 3.5,
+   "video_id": "u4ogfaaB9Zg",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "satin": 96,
+    "crepe": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "occasion-wedding-dress",
+   "name": "فستان زفاف",
+   "style": "زفاف",
+   "query_style": "فستان زفاف",
+   "category": "occasion",
+   "country": "dz",
+   "emoji": "👰",
+   "meters": 4.0,
+   "video_id": "E6NSYICi9g4",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "satin": 96,
+    "lace": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "embroidered",
+    "plain"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "occasion-puff-sleeve",
+   "name": "فستان سهرة بأكمام منفوخة",
+   "style": "أكمام منفوخة",
+   "query_style": "فستان سهرة بأكمام منفوخة",
+   "category": "occasion",
+   "country": "dz",
+   "emoji": "💃",
+   "meters": 3.0,
+   "video_id": "p7KzNt-DoMs",
+   "difficulty": "متقدمة",
+   "hours": 8,
+   "fabrics": {
+    "satin": 96,
+    "organza": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  },
+  {
+   "id": "occasion-off-shoulder",
+   "name": "فستان سهرة أوف شولدر",
+   "style": "أوف شولدر",
+   "query_style": "فستان سهرة أوف شولدر",
+   "category": "occasion",
+   "country": "dz",
+   "emoji": "💃",
+   "meters": 3.0,
+   "video_id": "sHjogUGq49s",
+   "difficulty": "متوسطة",
+   "hours": 5,
+   "fabrics": {
+    "satin": 96,
+    "chiffon": 88
+   },
+   "weights": [
+    "light",
+    "medium"
+   ],
+   "patterns": [
+    "plain",
+    "printed"
+   ],
+   "stretch_ok": false
+  }
+ ]
+}
