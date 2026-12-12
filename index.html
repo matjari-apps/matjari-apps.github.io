@@ -83,6 +83,31 @@ footer b{color:#6fd3ff}
   <p class="tag">تطبيقات أندرويد عملية، بالعربية — سبعة تطبيقات تنفعك كل يوم</p>
   <div class="chips"><span class="chip">⬇ تحميل مباشر من GitHub</span><span class="chip">📱 أندرويد 7 فأحدث</span><span class="chip">🌙 عربي بالكامل</span><span class="chip">🔢 <b>10</b> تحميلات حتى الآن</span></div>
 </header>
+<section style="max-width:860px;margin:26px auto 6px;padding:0 16px;text-align:center">
+<h2 style="font-size:26px;margin-bottom:6px">🎬 شاهد كيف تعمل تطبيقات متجري</h2>
+<p style="color:#a9bdd1;font-size:15px;margin-bottom:14px">كيف تحمّل التطبيق، وكيف تتخطى Play Protect، وكيف تشتغل التطبيقات السبعة — في دقيقتين</p>
+<div id="vidbox" style="position:relative;border-radius:22px;overflow:hidden;border:1px solid #3ddc8433;box-shadow:0 16px 40px #000a;background:#0a1220;aspect-ratio:16/9">
+<button id="vidplay" style="position:absolute;inset:0;width:100%;height:100%;background:linear-gradient(180deg,rgba(4,16,26,.35),rgba(5,8,15,.85));border:0;color:#fff;font-family:inherit;cursor:pointer">
+<span style="display:inline-block;width:84px;height:84px;line-height:84px;border-radius:50%;background:#3ddc84;color:#04150a;font-size:36px">▶</span>
+<span id="vidmsg" style="display:block;margin-top:14px;font-size:18px;font-weight:800">شغّل الفيديو التعريفي</span>
+</button>
+</div>
+</section>
+<script>
+document.getElementById('vidplay').addEventListener('click',async function(){
+ var msg=document.getElementById('vidmsg');msg.textContent='جارٍ تحميل الفيديو…';
+ try{
+  var parts=['video-part-00','video-part-01','video-part-02','video-part-03','video-part-04'];
+  var txt='';
+  for(var i=0;i<parts.length;i++){var r=await fetch(parts[i]);txt+=await r.text();}
+  var bin=atob(txt.trim());var bytes=new Uint8Array(bin.length);
+  for(var j=0;j<bin.length;j++)bytes[j]=bin.charCodeAt(j);
+  var url=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}));
+  document.getElementById('vidbox').innerHTML='<video src="'+url+'" controls autoplay playsinline style="width:100%;height:100%;display:block"></video>';
+ }catch(e){msg.textContent='تعذّر تحميل الفيديو، حاول مجدداً';}
+});
+</script>
+
 <main class="wrap">
 
   <section class="card c1">
