@@ -1,0 +1,39 @@
+{
+  "apps": {
+    "duroos": {
+      "version": 137,
+      "required": true,
+      "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/duroos.apk"
+    },
+    "bayti": {
+      "version": 137,
+      "required": true,
+      "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/bayti.apk"
+    },
+    "matbakhi": {
+      "version": 137,
+      "required": true,
+      "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/matbakhi.apk"
+    },
+    "qumashi": {
+      "version": 137,
+      "required": true,
+      "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/qumashi.apk"
+    },
+    "musaidi": {
+      "version": 137,
+      "required": true,
+      "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/musaidi.apk"
+    },
+    "masihi": {
+      "version": 137,
+      "required": true,
+      "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/masihi.apk"
+    },
+    "himayati": {
+      "version": 137,
+      "required": true,
+      "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/himayati.apk"
+    }
+  }
+}
