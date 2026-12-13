@@ -8,7 +8,7 @@
       "url": "https://matjari-apps.github.io/data/qumashi-v1.json"
     },
     "awladi": {
-      "version": 2,
+      "version": 3,
       "required": false,
       "url": "https://matjari-apps.github.io/data/awladi-v1.json"
     },

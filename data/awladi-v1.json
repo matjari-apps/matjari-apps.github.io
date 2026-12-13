@@ -1,6 +1,6 @@
 {
  "facade": "awladi",
- "version": 2,
+ "version": 3,
  "videos": {
   "1": [
    {
@@ -2546,6 +2546,571 @@
     "subject": "sport",
     "lesson": "الجري والقفز",
     "video": "FBy7Hk7XPYc"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أنا لست أنانيًا",
+    "video": "C-96hBb_9xo"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الوعد هو الوعد",
+    "video": "BIgRUp_u9HI"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الفراشة والنملة",
+    "video": "GMGhAvHdpjM"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "حول مائدة الطعام (فهم المنطوق)",
+    "video": "tTp36nu_WFY"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الاسم",
+    "video": "jJmfnMt1iB4"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "المذكر والمؤنث",
+    "video": "sLGvxgfbHQw"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "العيد",
+    "video": "G2Hfp7TMVAg"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "كبش العيد (فهم المنطوق)",
+    "video": "4MhTxKMff_4"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "ختان زهير",
+    "video": "mX-OEWIZJDw"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "التاجر والشهر الفضيل",
+    "video": "YNP1d1tsdpE"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "عند بائع الحلويات (فهم المنطوق)",
+    "video": "UOKDbrFAdME"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "جمع المذكر السالم",
+    "video": "V8kvtZkxly4"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "جمع التكسير",
+    "video": "vYBSWL4yxHw"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "خدمة الأرض",
+    "video": "D30DS9lp8Ww"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "عمر ياسف",
+    "video": "dPo_nfEahDo"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "عمر الصغير (فهم المنطوق)",
+    "video": "2hYRC4GTpg0"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "من أجلك يا جزائر",
+    "video": "uiwAcQqiEi0"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أحب وطني (فهم المنطوق)",
+    "video": "jm_bTmepkqM"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "العلم (فهم المنطوق)",
+    "video": "3ygytiJ15K4"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الفعل الماضي",
+    "video": "Y8_cj4DbV2A"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الفعل المضارع",
+    "video": "BOd5jOrXhBk"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "اسم المفعول",
+    "video": "rBzu_7_pxaA"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "طاحونة السي لونيس",
+    "video": "pTpswwMiWwQ"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الفصول الأربعة",
+    "video": "Mylj-vguX24"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "زيارة إلى أدرار (فهم المنطوق)",
+    "video": "rhLWstycwRY"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "جنينتي (فهم المنطوق)",
+    "video": "DY5lP5pP21s"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "كان وأخواتها",
+    "video": "SRNyESGXTUU"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أنشودة كرة القدم (محفوظات)",
+    "video": "LjMkPWaz4RA"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "آلة الإمزاد (فهم المنطوق)",
+    "video": "JpzptMGCBqU"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أنشودة المسرح (محفوظات)",
+    "video": "gMjWSzjvZf4"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "محمول جدتي",
+    "video": "LUx5zO9ddWQ"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "أنشودة الحاسوب (محفوظات)",
+    "video": "EpIx-wCdCHU"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "صاحبة اللغز السابع (فهم المنطوق)",
+    "video": "e6OalDHpfDU"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد من 0 إلى 99",
+    "video": "FLE0UmA7wcc"
+   },
+   {
+    "subject": "math",
+    "lesson": "التجميع بالعشرات والمئات",
+    "video": "BwwBlwZGNus"
+   },
+   {
+    "subject": "math",
+    "lesson": "العدد 1000",
+    "video": "EB_BTZUgKL0"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد من 0 إلى 9999 (1)",
+    "video": "v3LRzOPuLu4"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد من 0 إلى 9999 (2)",
+    "video": "DURqBalYNwc"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد من 0 إلى 9999 (3) مقارنة وترتيب",
+    "video": "rFYRInnAgQE"
+   },
+   {
+    "subject": "math",
+    "lesson": "الحصر بين عشرتين ومئتين متتاليتين",
+    "video": "-YnSDF_w4ac"
+   },
+   {
+    "subject": "math",
+    "lesson": "علاقات حسابية بين الأعداد (1)",
+    "video": "qVDAa5P5kwY"
+   },
+   {
+    "subject": "math",
+    "lesson": "الضعف والنصف",
+    "video": "5gTwhUCzh8k"
+   },
+   {
+    "subject": "math",
+    "lesson": "الحساب بتمعن",
+    "video": "0OcSOPyOJF4"
+   },
+   {
+    "subject": "math",
+    "lesson": "مفهوم الضرب: الضرب (1)",
+    "video": "0W9NAmaQr9E"
+   },
+   {
+    "subject": "math",
+    "lesson": "جدول الضرب في 6",
+    "video": "-ArrfojjOes"
+   },
+   {
+    "subject": "math",
+    "lesson": "جدول الضرب في 8",
+    "video": "u3OyjDNAkyw"
+   },
+   {
+    "subject": "math",
+    "lesson": "الضرب في 10 و100 و1000",
+    "video": "NCPaxFoW5u8"
+   },
+   {
+    "subject": "math",
+    "lesson": "الضرب (2): ضرب عدد في عدد من رقم واحد",
+    "video": "BEya30_Egp0"
+   },
+   {
+    "subject": "math",
+    "lesson": "الضرب (3): ضرب عدد في عدد من رقمين",
+    "video": "xtMga3x-Mqs"
+   },
+   {
+    "subject": "math",
+    "lesson": "القسمة: التجميع",
+    "video": "1TadxURA6FE"
+   },
+   {
+    "subject": "math",
+    "lesson": "القسمة: التوزيع",
+    "video": "IGvnlKdDpgo"
+   },
+   {
+    "subject": "math",
+    "lesson": "التنقل على مرصوفة",
+    "video": "wuhtLyKLeH0"
+   },
+   {
+    "subject": "math",
+    "lesson": "الاستقامية",
+    "video": "Mnh8MotApz8"
+   },
+   {
+    "subject": "math",
+    "lesson": "المستقيمات المتوازية والمتعامدة",
+    "video": "sq-iOSt2LnY"
+   },
+   {
+    "subject": "math",
+    "lesson": "المجسمات",
+    "video": "L4Ygp9rS9Z0"
+   },
+   {
+    "subject": "math",
+    "lesson": "الدائرة",
+    "video": "0sONPGLGKtQ"
+   },
+   {
+    "subject": "math",
+    "lesson": "خصائص المربع والمستطيل",
+    "video": "w96G1jQgo78"
+   },
+   {
+    "subject": "math",
+    "lesson": "منتصف قطعة مستقيمة",
+    "video": "zx1FAtkMrtg"
+   },
+   {
+    "subject": "math",
+    "lesson": "محور التناظر والإنشاء بالتناظر",
+    "video": "kGQnHE_2rng"
+   },
+   {
+    "subject": "math",
+    "lesson": "النقود: الدينار الجزائري",
+    "video": "vonWNfmK0Wg"
+   },
+   {
+    "subject": "math",
+    "lesson": "وحدات قياس الطول والتحويل",
+    "video": "Q-LARv-U-3I"
+   },
+   {
+    "subject": "math",
+    "lesson": "قياس المدد",
+    "video": "M0cUtAef6aU"
+   },
+   {
+    "subject": "math",
+    "lesson": "محيط المربع والمستطيل",
+    "video": "Rg3l4WO0FDc"
+   },
+   {
+    "subject": "math",
+    "lesson": "تنظيم المعطيات",
+    "video": "YJFGZhdAKMY"
+   },
+   {
+    "subject": "math",
+    "lesson": "مشكلات جمعية وطرحية",
+    "video": "ri7KgccWRtQ"
+   },
+   {
+    "subject": "math",
+    "lesson": "مشكلات جمعية وضربية",
+    "video": "dfe0PisgF6Q"
+   },
+   {
+    "subject": "math",
+    "lesson": "وضعيات إدماجية",
+    "video": "d8NwRzt5BMY"
+   },
+   {
+    "subject": "english",
+    "lesson": "أول حصة إنجليزية",
+    "video": "mUPS1CqNXAM"
+   },
+   {
+    "subject": "english",
+    "lesson": "أوامر القسم (School commands)",
+    "video": "-ck4bdVga3g"
+   },
+   {
+    "subject": "english",
+    "lesson": "الأرقام والعمر (How old are you?)",
+    "video": "M6bQXSy_mjM"
+   },
+   {
+    "subject": "english",
+    "lesson": "الأدوات المدرسية (School objects)",
+    "video": "pYZgZWZf0XM"
+   },
+   {
+    "subject": "english",
+    "lesson": "أغنية الأدوات المدرسية (In my school bag)",
+    "video": "1I5E_tf3jFM"
+   },
+   {
+    "subject": "english",
+    "lesson": "مكان الأشياء (in, on, under)",
+    "video": "FWaDBAEt6Vg"
+   },
+   {
+    "subject": "english",
+    "lesson": "المواد الدراسية وأيام الأسبوع",
+    "video": "SibfN2nrRgM"
+   },
+   {
+    "subject": "english",
+    "lesson": "تمرين استماع: أيام الأسبوع والمواد الدراسية",
+    "video": "HM9nlpQN1j4"
+   },
+   {
+    "subject": "english",
+    "lesson": "غرف المنزل (Rooms of the house)",
+    "video": "sDH5SoY8RT4"
+   },
+   {
+    "subject": "english",
+    "lesson": "أنشودة المنزل (In my house)",
+    "video": "k_7uy2z6AGY"
+   },
+   {
+    "subject": "english",
+    "lesson": "بجانب ومقابل (next to, opposite)",
+    "video": "SCoS7r--l_4"
+   },
+   {
+    "subject": "english",
+    "lesson": "مرحباً ببيتي الجديد (Welcome to my new home)",
+    "video": "JM4nQ_4U2Po"
+   },
+   {
+    "subject": "english",
+    "lesson": "أسماء الألعاب (Toys)",
+    "video": "h4HYBmk2iLY"
+   },
+   {
+    "subject": "english",
+    "lesson": "لعبتي المفضلة (My favourite toy)",
+    "video": "5ffgS2HQySk"
+   },
+   {
+    "subject": "english",
+    "lesson": "ملخص وحدة اللعب (My playtime)",
+    "video": "OD1qg-3n7X8"
+   },
+   {
+    "subject": "english",
+    "lesson": "مراجعة الألعاب وتمارين",
+    "video": "bKz9WiwGoGY"
+   },
+   {
+    "subject": "english",
+    "lesson": "الحيوانات الأليفة (Pets)",
+    "video": "c-fJNgUrWfY"
+   },
+   {
+    "subject": "english",
+    "lesson": "وصف الحيوانات (Describing pets)",
+    "video": "c7C3bC-HsSo"
+   },
+   {
+    "subject": "english",
+    "lesson": "أجزاء أجسام الحيوانات الأليفة",
+    "video": "y8suL5HeaeM"
+   },
+   {
+    "subject": "english",
+    "lesson": "أنشودة الحيوانات الأليفة وأجزاء جسمها",
+    "video": "dlZaKBoaFkg"
+   },
+   {
+    "subject": "english",
+    "lesson": "أدوات الحفلة (Party things)",
+    "video": "uZBOyoD2rMI"
+   },
+   {
+    "subject": "english",
+    "lesson": "حفلة عيد الميلاد (Birthday party)",
+    "video": "YHBs_Hqce9E"
+   },
+   {
+    "subject": "english",
+    "lesson": "أجزاء الوجه (Parts of the face)",
+    "video": "bPLuaJ9zvDk"
+   },
+   {
+    "subject": "english",
+    "lesson": "ملخص وحدة عيد ميلادي (My fancy birthday)",
+    "video": "0T83g0OHZxc"
+   },
+   {
+    "subject": "english",
+    "lesson": "النطق والمراجعة الختامية",
+    "video": "dtZ_BdYdDWY"
+   },
+   {
+    "subject": "english",
+    "lesson": "ملخص دروس الفصل الثالث",
+    "video": "A1V5nubzznU"
+   },
+   {
+    "subject": "english",
+    "lesson": "مراجعة شاملة لدروس الفصل الثاني",
+    "video": "s80qyjAZeKQ"
+   },
+   {
+    "subject": "english",
+    "lesson": "تمارين الفصل الأول مع الحل",
+    "video": "ZbXzWqWopxo"
+   },
+   {
+    "subject": "history",
+    "lesson": "التسلسل التاريخي: الحدث وأنواعه",
+    "video": "XwlqxUEm_5Y"
+   },
+   {
+    "subject": "history",
+    "lesson": "التسلسل التاريخي: المكان",
+    "video": "ozWu7oHNZ7k"
+   },
+   {
+    "subject": "history",
+    "lesson": "التسلسل التاريخي: الزمان (الماضي والحاضر)",
+    "video": "ZZ8kXYUU5_g"
+   },
+   {
+    "subject": "history",
+    "lesson": "الخط الزمني",
+    "video": "SOdQyZZN0Z4"
+   },
+   {
+    "subject": "history",
+    "lesson": "أحداث مألوفة",
+    "video": "wVqW6GW48KI"
+   },
+   {
+    "subject": "history",
+    "lesson": "مراجعة الفصل الأول",
+    "video": "qPr434wtXaE"
+   },
+   {
+    "subject": "history",
+    "lesson": "أنواع الآثار القديمة",
+    "video": "qfY6jeaSbDA"
+   },
+   {
+    "subject": "history",
+    "lesson": "الآثار والشخصيات التاريخية",
+    "video": "gCQ8gWSr2hw"
+   },
+   {
+    "subject": "history",
+    "lesson": "مراحل التاريخ القديم",
+    "video": "CBB4HOp_bzM"
+   },
+   {
+    "subject": "history",
+    "lesson": "قدم تعمير شمال إفريقيا",
+    "video": "4duiPUHG76M"
+   },
+   {
+    "subject": "history",
+    "lesson": "مراجعة الفصل الثاني",
+    "video": "_BIRliWnCGo"
+   },
+   {
+    "subject": "history",
+    "lesson": "مصادر المعلومة التاريخية",
+    "video": "-xCH3LkfHbE"
+   },
+   {
+    "subject": "history",
+    "lesson": "المعلومة التاريخية",
+    "video": "GKUNFETDLjc"
+   },
+   {
+    "subject": "history",
+    "lesson": "المكان والشخصية كموضوع للحدث التاريخي",
+    "video": "7HXo2CgVnMY"
+   },
+   {
+    "subject": "history",
+    "lesson": "تاريخ منطقتي",
+    "video": "McVoIWQEf-k"
+   },
+   {
+    "subject": "math",
+    "lesson": "الأعداد الزوجية والفردية",
+    "video": "mMl5J6f3yM8"
+   },
+   {
+    "subject": "math",
+    "lesson": "مفهوم الضرب",
+    "video": "0W9NAmaQr9E"
+   },
+   {
+    "subject": "math",
+    "lesson": "المجسمات: المكعب ومتوازي المستطيلات",
+    "video": "L4Ygp9rS9Z0"
    }
   ]
  }
