@@ -16,6 +16,11 @@
       "version": 1,
       "required": false,
       "url": "https://matjari-apps.github.io/data/matbakh-v1.json"
+    },
+    "jamali": {
+      "version": 1,
+      "required": false,
+      "url": "https://matjari-apps.github.io/data/jamali-v1.json"
     }
   }
 }
