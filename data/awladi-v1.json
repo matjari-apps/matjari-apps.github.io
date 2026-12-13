@@ -1,6 +1,6 @@
 {
  "facade": "awladi",
- "version": 1,
+ "version": 2,
  "videos": {
   "1": [
    {
@@ -2254,6 +2254,16 @@
     "subject": "science",
     "lesson": "مظاهر التنفس",
     "video": "ba9o0Qk23KM"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "نظافة الحي",
+    "video": "Ey4PGiUJx1w"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "السين وسوف",
+    "video": "RNj9Pdf_5D8"
    }
   ],
   "3": [
@@ -2404,11 +2414,6 @@
    },
    {
     "subject": "math",
-    "lesson": "الأعداد الزوجية والفردية",
-    "video": "cZsiFrG19RA"
-   },
-   {
-    "subject": "math",
     "lesson": "الجمع بالاحتفاظ",
     "video": "fY7qPK5JF4I"
    },
@@ -2499,11 +2504,6 @@
    },
    {
     "subject": "math",
-    "lesson": "مفهوم الضرب",
-    "video": "nC8sc5Hti1c"
-   },
-   {
-    "subject": "math",
     "lesson": "مقارنة الأعداد وترتيبها",
     "video": "xZffHrZ-pAA"
    },
@@ -2511,11 +2511,6 @@
     "subject": "math",
     "lesson": "مقارنة الكسور",
     "video": "XwMEMkbTado"
-   },
-   {
-    "subject": "science",
-    "lesson": "أجزاء النبتة ونموها",
-    "video": "pm9OZP0rSWE"
    },
    {
     "subject": "science",
