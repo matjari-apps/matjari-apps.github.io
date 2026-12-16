@@ -1,26 +1,26 @@
 {
-  "version": 1,
-  "pair_anchor": "3574598a2af209aa2ed2489f0a47cd6caa775ad1263befd5bcd81adbd4ec30be",
-  "facades": {
-    "qumashi": {
-      "version": 1,
-      "required": false,
-      "url": "https://matjari-apps.github.io/data/qumashi-v1.json"
-    },
-    "awladi": {
-      "version": 3,
-      "required": false,
-      "url": "https://matjari-apps.github.io/data/awladi-v1.json"
-    },
-    "matbakh": {
-      "version": 1,
-      "required": false,
-      "url": "https://matjari-apps.github.io/data/matbakh-v1.json"
-    },
-    "jamali": {
-      "version": 1,
-      "required": false,
-      "url": "https://matjari-apps.github.io/data/jamali-v1.json"
-    }
+ "version": 1,
+ "pair_anchor": "3574598a2af209aa2ed2489f0a47cd6caa775ad1263befd5bcd81adbd4ec30be",
+ "facades": {
+  "qumashi": {
+   "version": 1,
+   "required": false,
+   "url": "https://matjari-apps.github.io/data/qumashi-v1.json"
+  },
+  "awladi": {
+   "version": 4,
+   "required": false,
+   "url": "https://matjari-apps.github.io/data/awladi-v1.json"
+  },
+  "matbakh": {
+   "version": 1,
+   "required": false,
+   "url": "https://matjari-apps.github.io/data/matbakh-v1.json"
+  },
+  "jamali": {
+   "version": 1,
+   "required": false,
+   "url": "https://matjari-apps.github.io/data/jamali-v1.json"
   }
+ }
 }

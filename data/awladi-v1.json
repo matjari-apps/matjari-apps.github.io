@@ -1,6 +1,6 @@
 {
  "facade": "awladi",
- "version": 3,
+ "version": 4,
  "videos": {
   "1": [
    {
@@ -1067,6 +1067,11 @@
     "subject": "science",
     "lesson": "نباتات تعيش معنا (2)",
     "video": "Si1ld5bY9QQ"
+   },
+   {
+    "subject": "art",
+    "lesson": "التمييز بين الصوت الموسيقي وغير الموسيقي",
+    "video": "-IccHkPMzwA"
    }
   ],
   "2": [
@@ -2264,6 +2269,41 @@
     "subject": "arabic",
     "lesson": "السين وسوف",
     "video": "RNj9Pdf_5D8"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الجملة الاسمية: الخبر شبه جملة (الجار والمجرور)",
+    "video": "wP3DQUkx_sI"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الجملة الاسمية: الخبر جملة",
+    "video": "7VqwbQL0-Xw"
+   },
+   {
+    "subject": "arabic",
+    "lesson": "الضمائر المنفصلة مع النفي في المضارع",
+    "video": "d1fyNuQrkDw"
+   },
+   {
+    "subject": "civic",
+    "lesson": "المرافق العمومية",
+    "video": "i4VdLQinbUw"
+   },
+   {
+    "subject": "art",
+    "lesson": "الجملة الموسيقية الصاعدة والنازلة",
+    "video": "7pa3oxYGJi0"
+   },
+   {
+    "subject": "art",
+    "lesson": "عائلة الآلات الموسيقية",
+    "video": "V6a2UQqK7wM"
+   },
+   {
+    "subject": "art",
+    "lesson": "تمييز صوت آلة الطبل التقليدي",
+    "video": "LDwo6cRE4OQ"
    }
   ],
   "3": [
@@ -3111,6 +3151,21 @@
     "subject": "math",
     "lesson": "المجسمات: المكعب ومتوازي المستطيلات",
     "video": "L4Ygp9rS9Z0"
+   },
+   {
+    "subject": "civic",
+    "lesson": "حقوقي وواجباتي في المدرسة",
+    "video": "urcx9AGcY48"
+   },
+   {
+    "subject": "art",
+    "lesson": "رسم أشكال من الطبيعة",
+    "video": "k7z0_vYg1bY"
+   },
+   {
+    "subject": "sport",
+    "lesson": "التوازن والتنسيق",
+    "video": "1BpmHbUBpss"
    }
   ]
  }
