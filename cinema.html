@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سينما الحكايات — Cinema Tales | أفلام تُروى وتُعاش</title>
+<meta name="description" content="سينما الحكايات: واجهة سينمائية بألف غلاف ومكتبة 4116 فيلمًا داخل مملكة الحكايات. تصفح الأفلام وحمل المملكة لتشاهد كاملًا.">
+<link rel="canonical" href="https://matjari-apps.github.io/cinema.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="سينما الحكايات">
+<meta property="og:title" content="سينما الحكايات — حكايات تُروى.. وتُعاش">
+<meta property="og:description" content="4116 فيلمًا • ألف غلاف سينمائي • حمل مملكة الحكايات لتشاهد كاملًا">
+<meta property="og:url" content="https://matjari-apps.github.io/cinema.html">
+<meta property="og:image" content="https://matjari-apps.github.io/img/mamlaka.gif">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="سينما الحكايات — Cinema Tales">
+<meta name="twitter:description" content="4116 فيلمًا • ألف غلاف سينمائي • المشاهدة الكاملة داخل مملكة الحكايات">
+<meta name="twitter:image" content="https://matjari-apps.github.io/img/mamlaka.gif">
+<meta name="theme-color" content="#050505">
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Kufi Arabic","Segoe UI",system-ui,sans-serif;background:#050505;color:#f5efe2;line-height:1.55;overflow-x:hidden}
+body.lock{overflow:hidden}
+button{font:inherit;cursor:pointer;color:inherit;background:none;border:0}
+img{display:block}
+.wrap{max-width:1180px;margin:auto;padding:0 14px}
+/* ===== top ===== */
+.top{position:sticky;top:0;z-index:40;background:linear-gradient(180deg,#050505f5,#050505d9);backdrop-filter:blur(12px);border-bottom:1px solid #d4af3726}
+.toprow{display:flex;align-items:center;gap:16px;max-width:1180px;margin:auto;padding:10px 14px}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.reel{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#171106;background:radial-gradient(circle at 35% 30%,#ffe9a8,#d4af37 55%,#8a6410);box-shadow:0 6px 22px #d4af3755;animation:spinSlow 14s linear infinite}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+.logo b{display:block;font-size:19px;font-weight:900;color:#f3d27a;line-height:1.15}
+.logo small{display:block;font-size:11px;color:#cbbd93}
+nav.main{display:flex;gap:18px;margin-inline-start:8px}
+nav.main button{font-size:14.5px;font-weight:700;color:#e9e2d2;padding:6px 2px;border-bottom:2px solid transparent}
+nav.main button.on{color:#f3d27a;border-color:#d4af37}
+.sp{flex:1}
+.iconbtn{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#f3d27a}
+.iconbtn:hover{background:#ffffff14}
+.searchbar{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.searchbar.open{max-height:84px}
+.searchbar .in{max-width:1180px;margin:auto;padding:0 14px 14px}
+.searchbar label{display:flex;align-items:center;gap:10px;background:#14120d;border:1px solid #d4af3755;border-radius:999px;padding:11px 18px}
+.searchbar input{flex:1;background:none;border:0;outline:0;color:#fff;font:inherit;font-size:15px}
+.searchbar input::placeholder{color:#9c9176}
+/* ===== hero ===== */
+.hero{position:relative;margin:14px auto 0;max-width:1152px;border:1px solid #d4af3766;border-radius:18px;overflow:hidden;height:min(72svh,560px);min-height:430px;background:#0a0906;box-shadow:0 24px 60px #000c}
+@media(max-width:1180px){.hero{margin-inline:14px}}
+.hero .slide{position:absolute;inset:0;opacity:0;transition:opacity 1.1s ease}
+.hero .slide.on{opacity:1}
+.hero .slide img{width:100%;height:100%;object-fit:cover;animation:ken 9s ease-in-out infinite alternate}
+@keyframes ken{from{transform:scale(1)}to{transform:scale(1.09) translateX(-1.5%)}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,#0000 30%,#000a 78%),linear-gradient(180deg,#0006,#0000 35%,#0000 55%,#000d)}
+.hero .hc{position:absolute;right:0;left:0;bottom:0;padding:26px;z-index:3;text-align:right}
+.kicker{color:#f3d27a;font-weight:800;font-size:13.5px;letter-spacing:.4px}
+.kicker::before,.kicker::after{content:" — ";color:#d4af37}
+.hero h1{font-size:clamp(40px,9vw,76px);font-weight:900;line-height:1.15;color:#f7e3ac;text-shadow:0 4px 26px #000}
+.hero .tag{color:#f0e8d6;max-width:460px;text-shadow:0 2px 12px #000;font-size:15.5px}
+.hero .meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:13px;color:#e9dfc6;margin:12px 0 18px}
+.hero .meta .star{color:#ffc531;font-weight:900}
+.hbtns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:10px;padding:13px 24px;font-weight:900;font-size:15.5px;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
+.btn:active{transform:scale(.97)}
+.btn.gold{background:linear-gradient(180deg,#f3d27a,#c99b2e);color:#241a04;box-shadow:0 12px 30px #d4af3744}
+.btn.ghost{background:#0009;color:#fff;border:1.5px solid #ffffffaa;backdrop-filter:blur(6px)}
+.dots{position:absolute;bottom:16px;left:22px;display:flex;gap:6px;z-index:4}
+.dots i{width:8px;height:8px;border-radius:99px;background:#ffffff66;transition:all .4s}
+.dots i.on{width:26px;background:#d4af37}
+.exclusive{position:absolute;bottom:14px;right:26px;z-index:2;color:#e9dfc6;font-size:12.5px;display:none}
+/* ===== stats / chips ===== */
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 4px}
+.stat{flex:1;min-width:130px;background:linear-gradient(160deg,#171410,#0c0b08);border:1px solid #d4af3733;border-radius:16px;padding:14px;text-align:center}
+.stat b{display:block;font-size:23px;color:#f3d27a;font-weight:900}
+.stat span{font-size:12.5px;color:#bdb096}
+.chips{display:flex;gap:9px;overflow-x:auto;padding:16px 2px 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;border:1px solid #d4af3755;color:#e9dfc6;border-radius:999px;padding:8px 18px;font-weight:800;font-size:13.5px;background:#100f0b}
+.chips button.on{background:linear-gradient(180deg,#f3d27a,#c99b2e);color:#241a04;border-color:transparent}
+/* ===== rows / cards ===== */
+.sec{margin-top:26px;opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.sec.vis{opacity:1;transform:none}
+.sechead{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 2px}
+.sechead h2{font-size:20px;font-weight:900;color:#fff;border-bottom:2px solid #d4af37;padding-bottom:5px}
+.sechead button{color:#f3d27a;font-weight:800;font-size:13.5px;flex:none}
+.row{display:flex;gap:12px;overflow-x:auto;padding:16px 2px 10px;scrollbar-width:none;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+.row::-webkit-scrollbar{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:14px;padding:16px 2px 10px}
+.card{flex:none;width:150px;text-align:right;scroll-snap-align:start;transition:transform .22s ease}
+.grid .card{width:auto}
+.card:hover{transform:translateY(-5px) scale(1.03)}
+.ph{position:relative;display:block;border-radius:12px;overflow:hidden;aspect-ratio:2/3;background:#171410;border:1px solid #ffffff1f;box-shadow:0 14px 30px #000a}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .v1{filter:saturate(1.35) contrast(1.12) hue-rotate(-12deg);object-position:30% 50%}
+.ph .v2{filter:saturate(1.25) contrast(1.1) sepia(.28) hue-rotate(8deg);object-position:70% 40%;transform:scale(1.12)}
+.ph .v3{filter:saturate(1.4) contrast(1.15) hue-rotate(24deg) brightness(.96);object-position:50% 20%;transform:scale(1.18)}
+.ph .tint{position:absolute;inset:0;pointer-events:none}
+.ph .tint.v1{background:linear-gradient(200deg,#ff2e6322,#0000 45%,#000c)}
+.ph .tint.v2{background:linear-gradient(200deg,#d4af3733,#0000 45%,#000c)}
+.ph .tint.v3{background:linear-gradient(200deg,#1557e633,#0000 45%,#000c)}
+.ph .ptitle{position:absolute;right:0;left:0;bottom:0;padding:26px 10px 9px;background:linear-gradient(180deg,#0000,#000d);color:#f7e3ac;font-weight:900;font-size:14.5px;line-height:1.3;text-shadow:0 2px 8px #000}
+.ph .rank{position:absolute;top:8px;inset-inline-start:8px;background:linear-gradient(180deg,#f3d27a,#c99b2e);color:#241a04;font-weight:900;font-size:11px;border-radius:8px;padding:3px 8px;z-index:2}
+.ph .fresh{position:absolute;top:8px;inset-inline-end:8px;background:#e50914;color:#fff;font-weight:900;font-size:10.5px;border-radius:8px;padding:3px 8px;z-index:2}
+.card h3{font-size:14px;font-weight:800;color:#fff;margin:9px 2px 2px;line-height:1.35}
+.card p{font-size:12px;color:#bdb096;margin:0 2px}
+.empty{text-align:center;color:#bdb096;padding:44px 16px;font-size:15px}
+.morebtn{display:block;margin:14px auto 4px;border:1.5px solid #d4af37;color:#f3d27a;border-radius:999px;padding:11px 34px;font-weight:900}
+/* ===== banner / qr / footer ===== */
+.banner{margin-top:34px;border:1px solid #d4af3755;border-radius:16px;padding:26px;background:linear-gradient(90deg,#0c0b08 30%,#1d180ccc),radial-gradient(circle at 12% 50%,#d4af3744,#0000 55%);display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.banner h2{font-size:22px;font-weight:900;color:#fff}
+.banner p{color:#cbbd93;font-size:14px;margin-top:5px}
+.banner button{border:1.5px solid #d4af37;color:#f3d27a;border-radius:10px;padding:11px 24px;font-weight:900}
+.qrsec{margin-top:34px;background:linear-gradient(160deg,#171410,#0c0b08);border:1px solid #d4af3733;border-radius:22px;padding:28px 22px;text-align:center}
+.qrsec h2{font-size:20px;font-weight:900;color:#fff}
+.qrsec p{font-size:13.5px;color:#bdb096;margin:7px 0 16px}
+.qrbox{display:inline-block;background:#fff;border-radius:18px;padding:12px;line-height:0}
+.qrbox svg{width:164px;height:164px}
+.sharebtn{margin-top:18px;width:100%;max-width:420px;border-radius:999px;padding:15px;background:linear-gradient(180deg,#f3d27a,#c99b2e);color:#241a04;font-weight:900;font-size:16px}
+.foot{margin:36px 0 96px;text-align:center;color:#9c9176;font-size:13px;line-height:2}
+.foot b{color:#f3d27a;font-size:16px}
+/* ===== bottom nav ===== */
+.bnav{position:fixed;bottom:0;right:0;left:0;z-index:40;display:flex;background:#050505f2;backdrop-filter:blur(12px);border-top:1px solid #d4af3726;padding:7px 6px calc(7px + env(safe-area-inset-bottom))}
+.bnav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:700;color:#bdb096;padding:5px 0}
+.bnav button.on{color:#f3d27a}
+/* ===== modal gate ===== */
+.overlay{position:fixed;inset:0;z-index:60;background:#000c;backdrop-filter:blur(7px);display:none;align-items:center;justify-content:center;padding:18px}
+.overlay.open{display:flex}
+.modal{position:relative;width:100%;max-width:430px;max-height:92svh;overflow-y:auto;background:linear-gradient(170deg,#1a1710,#0a0906);border:1px solid #d4af3766;border-radius:26px;padding:22px;text-align:center;box-shadow:0 34px 90px #000;animation:pop .32s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:scale(.9) translateY(22px);opacity:0}}
+.modal .x{position:absolute;top:12px;inset-inline-end:12px;width:38px;height:38px;border-radius:50%;background:#ffffff1a;color:#fff;font-size:16px;z-index:2}
+.modal .poster{width:150px;aspect-ratio:2/3;object-fit:cover;border-radius:14px;margin:2px auto 14px;border:1px solid #d4af3755;box-shadow:0 18px 40px #000}
+.modal h2{font-size:24px;font-weight:900;color:#f7e3ac;line-height:1.3}
+.modal .real{margin:10px 0 4px;color:#e9dfc6;font-size:14.5px}
+.modal .real b{color:#fff}
+.modal .desc{color:#bdb096;font-size:13px;margin:6px 0 4px}
+.modal .stats2{display:flex;justify-content:center;gap:22px;margin:16px 0 4px}
+.modal .stats2 b{display:block;color:#f3d27a;font-size:19px}
+.modal .stats2 span{font-size:11.5px;color:#bdb096}
+.dlbtn{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:16px;border-radius:999px;padding:16px;background:linear-gradient(180deg,#f3d27a,#c99b2e);color:#241a04;font-weight:900;font-size:17px;text-decoration:none;box-shadow:0 14px 34px #d4af3744}
+.openbtn{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:11px;border-radius:999px;padding:14px;border:1.5px solid #d4af37;color:#f3d27a;font-weight:900;font-size:15px;text-decoration:none}
+.copybtn{margin-top:11px;color:#bdb096;font-weight:800;font-size:13.5px;text-decoration:underline}
+.modal .note{margin-top:14px;color:#9c9176;font-size:12px;line-height:1.8}
+.skel{flex:none;width:150px;aspect-ratio:2/3;border-radius:12px;background:linear-gradient(100deg,#171410 40%,#262118 50%,#171410 60%);background-size:200% 100%;animation:sh 1.3s infinite}
+@keyframes sh{to{background-position:-200% 0}}
+@media(max-width:760px){nav.main{display:none}.hero .hc{padding:20px}.card{width:132px}}
+@media(prefers-reduced-motion:reduce){.hero .slide img,.reel{animation:none}html{scroll-behavior:auto}.sec{transition:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="toprow">
+  <div class="logo"><span class="reel"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l6 3.5-6 3.5z" fill="currentColor" stroke="none"/></svg></span><span><b>سينما الحكايات</b><small>حكايات تُروى.. وتُعاش</small></span></div>
+  <nav class="main">
+   <button class="on" data-nav="home">الرئيسية</button>
+   <button data-nav="films">الأفلام</button>
+   <button data-nav="series">المسلسلات</button>
+   <button data-nav="cats">التصنيفات</button>
+   <button data-nav="about">من نحن</button>
+  </nav>
+  <span class="sp"></span>
+  <button class="iconbtn" id="searchBtn" aria-label="بحث"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+  <button class="iconbtn" id="shareTop" aria-label="مشاركة"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M18 8a3 3 0 10-2.8-4"/><path d="M6 15a3 3 0 100 6 3 3 0 000-6zM18 22a3 3 0 100-6 3 3 0 000 6zM8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+ </div>
+ <div class="searchbar" id="searchbar"><div class="in">
+  <label><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#f3d27a" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="ابحث عن فيلم بعنوانه أو تصنيفه..."></label>
+ </div></div>
+</header>
+
+<section class="hero" id="hero">
+ <div id="slides"></div>
+ <div class="shade"></div>
+ <div class="hc">
+  <div class="kicker">فيلم مميز</div>
+  <h1 id="heroTitle">أسطورة البحار</h1>
+  <p class="tag" id="heroTag">رحلة بحرية ملحمية في أعماق مجهولة حيث تُختبر الشجاعة وتُكشف أسرار لم تُحك من قبل.</p>
+  <div class="meta" id="heroMeta"><span class="star">★ مميز</span><span>مغامرة</span><span>•</span><span>4116 فيلمًا في المكتبة</span></div>
+  <div class="hbtns">
+   <a class="btn gold" id="heroDl" href="#"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>حمل المملكة لتشاهد كاملًا</a>
+   <button class="btn ghost" id="heroWatch"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>شاهد الآن</button>
+  </div>
+ </div>
+ <div class="dots" id="dots"></div>
+</section>
+
+<main class="wrap">
+ <div class="stats">
+  <div class="stat"><b>4116</b><span>فيلمًا في المكتبة</span></div>
+  <div class="stat"><b>1000</b><span>غلاف سينمائي</span></div>
+  <div class="stat"><b>47</b><span>تصنيفًا</span></div>
+  <div class="stat"><b>كل أسبوع</b><span>قصص جديدة</span></div>
+ </div>
+ <div class="chips" id="chips"></div>
+ <div id="main"><div class="sec vis"><div class="row"><div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div></div></div></div>
+
+ <section class="banner" id="about">
+  <div><h2>قصص جديدة كل أسبوع</h2><p>مكتبة متسعة من الأفلام الأصلية بجودة عالية وتجربة مشاهدة ممتعة داخل مملكة الحكايات.</p></div>
+  <button id="browseBtn">تصفح المكتبة ←</button>
+ </section>
+
+ <section class="qrsec">
+  <h2>شارك سينما الحكايات</h2>
+  <p>امسح الكود أو شارك الرابط، فيتصفح الأفلام ويحمل المملكة ليشاهد كاملًا</p>
+  <span class="qrbox"><svg xmlns="http://www.w3.org/2000/svg" width="198" height="198" class="segno"><g transform="scale(6)"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#171106" d="M2 2.5h7m1 0h4m4 0h5m1 0h7m-29 1h1m5 0h1m1 0h5m1 0h1m1 0h2m4 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m3 0h1m1 0h3m3 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h2m3 0h1m4 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m1 0h9m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m5 0h1m1 0h1m3 0h2m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m-20 1h1m1 0h2m1 0h3m1 0h1m2 0h1m1 0h1m1 0h3m3 0h1m2 0h1m1 0h2m-29 1h1m2 0h1m4 0h1m1 0h2m1 0h1m2 0h4m1 0h4m3 0h1m-29 1h2m1 0h2m1 0h4m2 0h1m1 0h1m2 0h1m5 0h2m1 0h2m-25 1h1m1 0h1m1 0h1m3 0h3m1 0h1m5 0h2m1 0h1m3 0h1m-28 1h1m2 0h1m1 0h3m3 0h3m2 0h1m2 0h1m4 0h2m-27 1h2m2 0h1m7 0h1m2 0h5m1 0h2m3 0h3m-27 1h1m3 0h2m1 0h1m1 0h4m3 0h2m2 0h1m3 0h3m-29 1h3m1 0h2m1 0h1m4 0h1m2 0h1m5 0h4m2 0h1m-27 1h1m3 0h2m2 0h1m1 0h3m1 0h1m2 0h1m2 0h1m2 0h2m1 0h1m-27 1h2m2 0h1m1 0h1m3 0h2m2 0h1m4 0h1m2 0h1m1 0h3m-28 1h1m2 0h1m2 0h2m2 0h1m3 0h5m2 0h4m1 0h1m-25 1h3m3 0h1m2 0h2m2 0h1m1 0h1m2 0h2m1 0h1m2 0h1m-26 1h1m2 0h3m1 0h1m2 0h1m2 0h1m1 0h2m1 0h8m-19 1h1m4 0h1m2 0h5m3 0h5m-29 1h7m1 0h1m1 0h2m4 0h1m1 0h3m1 0h1m1 0h2m1 0h1m-28 1h1m5 0h1m1 0h2m3 0h1m1 0h1m4 0h1m3 0h2m-26 1h1m1 0h3m1 0h1m2 0h1m2 0h1m4 0h1m2 0h5m1 0h3m-29 1h1m1 0h3m1 0h1m1 0h5m1 0h2m3 0h2m2 0h3m2 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m5 0h1m3 0h1m2 0h1m1 0h1m-29 1h1m5 0h1m3 0h1m3 0h1m1 0h1m3 0h1m1 0h4m1 0h1m-28 1h7m1 0h4m2 0h2m2 0h4m2 0h1m2 0h1"/></g></svg>
+</span><br>
+  <button class="sharebtn" id="shareBtn">مشاركة الرابط</button>
+ </section>
+
+ <footer class="foot"><b>سينما الحكايات</b><br>حكايات تُروى.. وتُعاش<br>منصة مستقلة لعرض أعمال سينمائية أصلية تليق بذوقك<br>المشاهدة الكاملة داخل مملكة الحكايات فقط</footer>
+</main>
+
+<nav class="bnav" id="bnav">
+ <button class="on" data-nav="home"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M3 11l9-8 9 8v9a2 2 0 01-2 2h-4v-7h-6v7H5a2 2 0 01-2-2z"/></svg>الرئيسية</button>
+ <button data-nav="films"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>الأفلام</button>
+ <button data-nav="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>بحث</button>
+ <button data-nav="cats"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg>التصنيفات</button>
+ <button data-nav="share"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>مشاركة</button>
+</nav>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="حمل مملكة الحكايات لتشاهد كاملًا">
+ <div class="modal">
+  <button class="x" id="closeBtn" aria-label="إغلاق">✕</button>
+  <img class="poster" id="mPoster" alt="">
+  <h2 id="mTitle">حمل مملكة الحكايات<br>لتشاهد كاملًا</h2>
+  <p class="real" id="mReal"></p>
+  <p class="desc" id="mDesc"></p>
+  <div class="stats2">
+   <div><b>4116</b><span>فيلمًا</span></div>
+   <div><b>47</b><span>تصنيفًا</span></div>
+   <div><b>846</b><span>جديد وحصري</span></div>
+  </div>
+  <a class="dlbtn" id="dlBtn" href="#"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>حمل مملكة الحكايات الآن</a>
+  <a class="openbtn" id="openBtn" href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>ثبتّ المملكة؟ افتح فيلمك مباشرة</a>
+  <button class="copybtn" id="copyBtn">انسخ اسم الفيلم الحقيقي</button>
+  <p class="note">ثبّت المملكة وافتحها وأكمل أذوناتها، ثم ارجع هنا واضغط «افتح فيلمك مباشرة» فيفتح فيلمك نفسه داخلها. ومن حملها من قبل يفتح فيلمه مباشرة.</p>
+ </div>
+</div>
+
+<script>
+const APK="https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/mamlaka.apk";
+const PAGE="https://matjari-apps.github.io/cinema.html";
+let ITEMS=[],VER=264,query="",cat="الكل",expanded=null,shown=60,heroItems=[],heroCur=0,current=null;
+const main=document.getElementById("main");
+const esc=s=>String(s||"").replace(/[&<>\"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s||"").toLowerCase().replace(/[ً-ٰٟ]/g,"").replace(/[إأآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي");
+function card(it,rank){
+ const v=it.v||0;
+ return `<button class="card" data-film="${esc(it.id)}" data-title="${esc(it.title)}">
+  <span class="ph">${rank?`<span class="rank">TOP ${rank}</span>`:""}${it.fresh?'<span class="fresh">جديد</span>':""}
+  <img loading="lazy" decoding="async" class="${v?"v"+v:""}" src="${esc(it.thumb)}" alt="${esc(it.title)}" onerror="this.onerror=null;this.src='img/mamlaka.gif'">
+  ${v?`<span class="tint v${v}"></span>`:""}
+  <span class="ptitle">${esc(it.title)}</span></span>
+  <h3>${esc(it.title)}</h3><p>${it.dur?esc(it.dur)+" • ":""}${esc(it.cat)}</p></button>`;
+}
+const ROWS=[
+ {key:"fresh",title:"أحدث الأفلام",pick:()=>ITEMS.filter(i=>i.kind==="original"&&i.fresh)},
+ {key:"best",title:"أفلام تستحق المشاهدة",pick:()=>ITEMS.filter(i=>i.kind==="original")},
+ {key:"global",title:"رائج عالميًا",pick:()=>ITEMS.filter(i=>i.v===1)},
+ {key:"top",title:"الأكثر مشاهدة اليوم",top:true,pick:()=>ITEMS.filter(i=>i.v===2)},
+ {key:"dragons",title:"تنانين ونار",pick:()=>ITEMS.filter(i=>i.v===3&&["التنانين","العمالقة والوحوش","الديناصورات"].includes(i.cat))},
+ {key:"knights",title:"فرسان وقلاع",pick:()=>ITEMS.filter(i=>i.v===3&&["الفرسان","الملوك والقلاع","الساموراي والنينجا","الفايكنج وأساطير الشمال"].includes(i.cat))},
+ {key:"seas",title:"بحار وقراصنة",pick:()=>ITEMS.filter(i=>i.v===3&&["القراصنة","حوريات البحر","أعماق البحار ووحوشها"].includes(i.cat))},
+ {key:"horror",title:"رعب وظلام",pick:()=>ITEMS.filter(i=>i.v===3&&["الأشباح والرعب","مصاصو الدماء والذئاب"].includes(i.cat))},
+ {key:"space",title:"فضاء وروبوتات",pick:()=>ITEMS.filter(i=>i.v===3&&["الفضاء والكواكب","الروبوتات","السفر عبر الزمن"].includes(i.cat))},
+ {key:"legends",title:"أساطير عربية وعالمية",pick:()=>ITEMS.filter(i=>i.v===3&&["الأساطير العربية","الأساطير العالمية","المومياوات والكنوز","المدن المفقودة"].includes(i.cat))},
+ {key:"magic",title:"سحر وغابات وأميرات",pick:()=>ITEMS.filter(i=>i.v===3&&["السحرة","الغابة السحرية","الأميرات","حكايات القلب"].includes(i.cat))},
+ {key:"adventure",title:"مغامرات لا تنتهي",pick:()=>ITEMS.filter(i=>i.v===3&&i.cat==="المغامرات")}
+];
+function observeSecs(){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add("vis")}),{threshold:.06});
+ document.querySelectorAll(".sec:not(.vis)").forEach(s=>io.observe(s));
+}
+function gridSection(title,list,total){
+ const slice=list.slice(0,shown);
+ return `<section class="sec vis"><div class="sechead"><h2>${esc(title)}</h2><button data-clear="1">عودة ‹</button></div>
+ <div class="grid">${slice.map(i=>card(i)).join("")}</div>
+ ${list.length>shown?`<button class="morebtn" data-more-grid="1">عرض المزيد (${shown} من ${list.length})</button>`:""}</section>`;
+}
+function render(){
+ const q=norm(query.trim());
+ if(q||cat!=="الكل"){
+  let hits=ITEMS.filter(i=>(cat==="الكل"||i.cat===cat)&&(!q||norm(i.title+" "+i.real+" "+i.cat).includes(q)));
+  main.innerHTML=hits.length?gridSection(q?"نتائج البحث":"تصنيف "+cat,hits)
+   :`<div class="empty">لا نتيجة هنا — جرّب كلمة أو تصنيفًا آخر</div>`;
+  return;
+ }
+ if(expanded){
+  const r=ROWS.find(x=>x.key===expanded);
+  if(r){main.innerHTML=gridSection(r.title,r.pick());return}
+ }
+ main.innerHTML=ROWS.map(r=>{
+  const list=r.pick();if(!list.length)return"";
+  return `<section class="sec" id="sec-${r.key}"><div class="sechead"><h2>${r.title}</h2><button data-more="${r.key}">عرض الكل ←</button></div>
+  <div class="row">${list.slice(0,24).map((i,n)=>card(i,r.top&&n<10?n+1:0)).join("")}</div></section>`;
+ }).join("");
+ observeSecs();
+}
+function renderChips(){
+ const cats=["الكل",...new Set(ITEMS.map(i=>i.cat))];
+ document.getElementById("chips").innerHTML=cats.map(c=>`<button data-cat="${esc(c)}" class="${c===cat?"on":""}">${esc(c)}</button>`).join("");
+}
+function hero(){
+ const wanted=["أسطورة البحار السبعة","عرش اللهب","جزيرة الكنز","ليلة بلا قمر","بوابة النجوم","حصن الأسطورة"];
+ heroItems=wanted.map(t=>ITEMS.find(i=>i.title===t)).filter(Boolean);
+ if(heroItems.length<3)heroItems=ITEMS.filter(i=>i.v===1).slice(0,6);
+ const slides=document.getElementById("slides"),dots=document.getElementById("dots");
+ slides.innerHTML=heroItems.map((f,i)=>`<div class="slide${i===0?" on":""}"><img src="${esc(f.thumb)}" alt="" onerror="this.onerror=null;this.src='img/mamlaka.gif'"></div>`).join("");
+ dots.innerHTML=heroItems.map((_,i)=>`<i class="${i===0?"on":""}"></i>`).join("");
+ const apply=()=>{
+  const f=heroItems[heroCur];if(!f)return;
+  document.getElementById("heroTitle").textContent=f.title;
+  document.getElementById("heroTag").textContent=f.desc||("حكاية سينمائية من "+f.cat+"، تشاهدها كاملة داخل مملكة الحكايات.");
+  document.getElementById("heroMeta").innerHTML=`<span class="star">★ مميز</span><span>${esc(f.cat)}</span><span>•</span><span>${f.dur?esc(f.dur)+" • ":""}4116 فيلمًا في المكتبة</span>`;
+  slides.querySelectorAll(".slide").forEach((s,i)=>s.classList.toggle("on",i===heroCur));
+  dots.querySelectorAll("i").forEach((d,i)=>d.classList.toggle("on",i===heroCur));
+ };
+ apply();
+ setInterval(()=>{heroCur=(heroCur+1)%heroItems.length;apply()},5200);
+ document.getElementById("heroWatch").onclick=()=>openGate(heroItems[heroCur]);
+}
+const overlay=document.getElementById("overlay");
+function openGate(it){
+ if(!it)return;current=it;
+ document.getElementById("mPoster").src=it.thumb;
+ document.getElementById("mTitle").textContent=it.title;
+ document.getElementById("mReal").innerHTML=`فيلمك في مملكة الحكايات بعنوانه الحقيقي:<br><b>«${esc(it.real)}»</b>`;
+ document.getElementById("mDesc").textContent=it.desc||("من تصنيف "+it.cat+(it.dur?" • "+it.dur:"")+" — المشاهدة الكاملة داخل المملكة.");
+ const dl=document.getElementById("dlBtn");dl.href=APK+"?v="+VER;dl.setAttribute("download","");
+ document.getElementById("openBtn").href="intent://film/"+encodeURIComponent(it.id)+"#Intent;scheme=cinematales;package=com.alkain.mamlaka;S.browser_fallback_url="+encodeURIComponent(PAGE)+";end";
+ overlay.classList.add("open");document.body.classList.add("lock");
+}
+function closeGate(){overlay.classList.remove("open");document.body.classList.remove("lock")}
+document.getElementById("closeBtn").onclick=closeGate;
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeGate()});
+document.getElementById("copyBtn").onclick=async()=>{
+ if(!current)return;
+ try{await navigator.clipboard.writeText(current.real);document.getElementById("copyBtn").textContent="نُسخ الاسم الحقيقي ✓"}
+ catch(e){prompt("انسخ اسم الفيلم الحقيقي",current.real)}
+};
+document.addEventListener("click",e=>{
+ const c=e.target.closest("[data-film]");
+ if(c){openGate(ITEMS.find(i=>i.id===c.dataset.film&&i.title===c.dataset.title)||ITEMS.find(i=>i.id===c.dataset.film));return}
+ const chip=e.target.closest("[data-cat]");
+ if(chip){cat=chip.dataset.cat;shown=60;expanded=null;renderChips();render();main.scrollIntoView({behavior:"smooth"});return}
+ const more=e.target.closest("[data-more]");
+ if(more){expanded=more.dataset.more;shown=60;render();main.scrollIntoView({behavior:"smooth"});return}
+ if(e.target.closest("[data-more-grid]")){shown+=60;render();return}
+ if(e.target.closest("[data-clear]")){expanded=null;cat="الكل";query="";document.getElementById("q").value="";shown=60;renderChips();render();return}
+});
+const searchbar=document.getElementById("searchbar"),qInput=document.getElementById("q");
+function toggleSearch(force){
+ const open=force!==undefined?force:!searchbar.classList.contains("open");
+ searchbar.classList.toggle("open",open);
+ if(open)setTimeout(()=>qInput.focus(),120);
+ else if(query){query="";qInput.value="";shown=60;render()}
+}
+document.getElementById("searchBtn").onclick=()=>toggleSearch();
+let deb;qInput.addEventListener("input",e=>{clearTimeout(deb);deb=setTimeout(()=>{query=e.target.value;shown=60;expanded=null;render();if(query.trim())main.scrollIntoView({behavior:"smooth"})},160)});
+async function share(){
+ const data={title:"سينما الحكايات — Cinema Tales",text:"4116 فيلمًا وألف غلاف سينمائي، حمل مملكة الحكايات لتشاهد كاملًا",url:PAGE};
+ if(navigator.share){try{await navigator.share(data)}catch(e){}}
+ else{try{await navigator.clipboard.writeText(PAGE);alert("نسخ الرابط: "+PAGE)}catch(e){prompt("انسخ الرابط",PAGE)}}
+}
+document.getElementById("shareBtn").onclick=share;
+document.getElementById("shareTop").onclick=share;
+document.getElementById("browseBtn").onclick=()=>{expanded="best";shown=60;render();main.scrollIntoView({behavior:"smooth"})};
+function navTo(n){
+ document.querySelectorAll("#bnav button").forEach(x=>x.classList.toggle("on",x.dataset.nav===n));
+ document.querySelectorAll("nav.main button").forEach(x=>x.classList.toggle("on",x.dataset.nav===n));
+ if(n==="home"){expanded=null;cat="الكل";query="";qInput.value="";shown=60;renderChips();render();scrollTo({top:0,behavior:"smooth"})}
+ if(n==="films"||n==="series"){expanded=n==="films"?"best":"global";shown=60;render();main.scrollIntoView({behavior:"smooth"})}
+ if(n==="cats")document.getElementById("chips").scrollIntoView({behavior:"smooth",block:"center"});
+ if(n==="search"){scrollTo({top:0,behavior:"smooth"});toggleSearch(true)}
+ if(n==="about")document.getElementById("about").scrollIntoView({behavior:"smooth"});
+ if(n==="share")share();
+}
+document.getElementById("bnav").addEventListener("click",e=>{const b=e.target.closest("button");if(b)navTo(b.dataset.nav)});
+document.querySelector("nav.main").addEventListener("click",e=>{const b=e.target.closest("button");if(b)navTo(b.dataset.nav)});
+async function load(){
+ document.getElementById("heroDl").href=APK+"?v="+VER;
+ const [d,ver]=await Promise.allSettled([
+  fetch("data/cinema-v1.json").then(r=>r.json()),
+  fetch("data/app-versions.json").then(r=>r.json())]);
+ if(ver.status==="fulfilled"&&ver.value.apps&&ver.value.apps.mamlaka){
+  VER=ver.value.apps.mamlaka.version;
+  document.getElementById("heroDl").href=APK+"?v="+VER;
+ }
+ if(d.status==="fulfilled"){ITEMS=d.value.items||[];renderChips();hero();render()}
+ else main.innerHTML='<div class="empty">تعذر تحميل الأفلام الآن — أعد فتح الصفحة بعد قليل</div>';
+}
+load();
+</script>
+</body>
+</html>
