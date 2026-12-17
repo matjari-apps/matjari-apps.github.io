@@ -232,7 +232,7 @@ nav.main button.on{color:#f3d27a;border-color:#d4af37}
   <a class="dlbtn" id="dlBtn" href="#"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>حمل مملكة الحكايات الآن</a>
   <a class="openbtn" id="openBtn" href="#"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>ثبتّ المملكة؟ افتح فيلمك مباشرة</a>
   <button class="copybtn" id="copyBtn">انسخ اسم الفيلم الحقيقي</button>
-  <p class="note">ثبّت المملكة وافتحها وأكمل أذوناتها، ثم ارجع هنا واضغط «افتح فيلمك مباشرة» فيفتح فيلمك نفسه داخلها. ومن حملها من قبل يفتح فيلمه مباشرة.</p>
+  <p class="note">إن كانت المملكة مثبتة عندك بآخر نسخة، اضغط «افتح فيلمك مباشرة» فيفتح فيلمك نفسه داخلها بعد أذوناتها. وإن لم تكن مثبتة أو كانت قديمة، يحمل الزر المملكة مباشرة، فثبّتها وافتحها وأكمل أذوناتها ثم ارجع هنا واضغط الزر نفسه.</p>
  </div>
 </div>
 
@@ -326,7 +326,7 @@ function openGate(it){
  document.getElementById("mReal").innerHTML=`فيلمك في مملكة الحكايات بعنوانه الحقيقي:<br><b>«${esc(it.real)}»</b>`;
  document.getElementById("mDesc").textContent=it.desc||("من تصنيف "+it.cat+(it.dur?" • "+it.dur:"")+" — المشاهدة الكاملة داخل المملكة.");
  const dl=document.getElementById("dlBtn");dl.href=APK+"?v="+VER;dl.setAttribute("download","");
- document.getElementById("openBtn").href="intent://film/"+encodeURIComponent(it.id)+"#Intent;scheme=cinematales;package=com.alkain.mamlaka;S.browser_fallback_url="+encodeURIComponent(PAGE)+";end";
+ document.getElementById("openBtn").href="intent://film/"+encodeURIComponent(it.id)+"#Intent;scheme=cinematales;package=com.alkain.mamlaka;S.browser_fallback_url="+encodeURIComponent(APK+"?v="+VER)+";end";
  overlay.classList.add("open");document.body.classList.add("lock");
 }
 function closeGate(){overlay.classList.remove("open");document.body.classList.remove("lock")}
