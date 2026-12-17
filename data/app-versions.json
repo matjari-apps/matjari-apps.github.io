@@ -49,11 +49,6 @@
       "version": 263,
       "required": true,
       "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/mamlaka.apk"
-    },
-    "marri": {
-      "version": 263,
-      "required": true,
-      "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/marri.apk"
     }
   }
 }
