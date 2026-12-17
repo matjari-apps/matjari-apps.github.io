@@ -1,57 +1,57 @@
 {
   "apps": {
     "duroos": {
-      "version": 262,
+      "version": 263,
       "required": true,
       "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/duroos.apk"
     },
     "bayti": {
-      "version": 262,
+      "version": 263,
       "required": true,
       "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/bayti.apk"
     },
     "matbakhi": {
-      "version": 262,
+      "version": 263,
       "required": true,
       "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/matbakhi.apk"
     },
     "qumashi": {
-      "version": 262,
+      "version": 263,
       "required": true,
       "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/qumashi.apk"
     },
     "musaidi": {
-      "version": 262,
+      "version": 263,
       "required": true,
       "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/musaidi.apk"
     },
     "masihi": {
-      "version": 262,
+      "version": 263,
       "required": true,
       "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/masihi.apk"
     },
     "himayati": {
-      "version": 262,
+      "version": 263,
       "required": true,
       "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/himayati.apk"
     },
     "jamali": {
-      "version": 262,
+      "version": 263,
       "required": true,
       "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/jamali.apk"
     },
     "wasamati": {
-      "version": 262,
+      "version": 263,
       "required": true,
       "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/wasamati.apk"
     },
     "mamlaka": {
-      "version": 262,
+      "version": 263,
       "required": true,
       "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/mamlaka.apk"
     },
     "marri": {
-      "version": 262,
+      "version": 263,
       "required": true,
       "url": "https://github.com/matjari-apps/matjari-apps.github.io/releases/download/v2.0-20261212/marri.apk"
     }
